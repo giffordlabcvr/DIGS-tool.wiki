@@ -1,9 +1,5 @@
 **Installing NCBI BLAST+ tools**
 
-The BLAST+ executables can be obtained from the following URL:
+The BLAST+ executables can be obtained [here][1].
 
-
-You can also put the [link URL][1] below the current paragraph like [this][2].
-
-   [1]: blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
-   [2]: http://another.url "A funky title"
+   [1]: ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/
