@@ -9,26 +9,19 @@ CONTENTS
 |   1.| [[ Installation and Setup]] |
 | 1.1 |	[[Downloading the DIGS tool]] |
 | 1.2 | [[Prerequisites: PERL, BLAST and MySQL]] |
+| 1.2.1 | [[PERL]] |
+| 1.2.2 | [[BLAST]] |
+| 1.2.3 | [[MySQL server]] |
+| 1.2.4 | [[MySQL GUI client]] |
+| 1.3 | [[Quick start overview]] |
 
-1.2.1	[[PERL]]
-
-1.2.2	[[BLAST]]
-
-1.2.3	[[MySQL server]]
-
-1.2.4	[[MySQL GUI client]]
-
-1.3	[[Quick start overview]]
-		
-2. Database-integrated genome screening (DIGS)
-
-2.1	[[Background]]
-
-2.2	[[Database-integrated genome screening - overview]]
-2.3	[[Creating a target genome directory]]
-2.4	[[Creating a reference sequence library & selecting probes]]
-2.5	[[Setting up a control file and executing BLAST screening]]
-2.5.1	[[SCREENDB block]]
+| 2. | Database-integrated genome screening (DIGS) |
+| 2.1 | [[Background]] |
+| 2.2 | [[Database-integrated genome screening - overview]] |
+| 2.3 | [[Creating a target genome directory]] |
+| 2.4 | [[Creating a reference sequence library & selecting probes]] |
+| 2.5 | [[Setting up a control file and executing BLAST screening]] |
+| 2.5.1 | [[SCREENDB block]] |
 2.5.2	[[SCREENSET block]]
 2.5.3	[[TARGETS block]]
 2.5.4	SCREENSQL block	12
