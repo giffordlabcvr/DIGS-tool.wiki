@@ -4,7 +4,7 @@
 
 The DIGS tool can be downloaded from (http://paleovirology.org.uk/) and is available as an open source repository on GitHub (https://github.com/robjgiff/DIGS-tool).
 
-1.2 Prerequisites: Perl, BLAST and MySQL
+**1.2 Prerequisites: Perl, BLAST and MySQL**
 
 The DIGS tool makes use of three preexisting technologies: the Perl programming language, the basic local alignment search tool (BLAST), and the MySQL relational database management system. DIGS can in theory be implemented on any system that runs these programs. However, this DIGS distribution and manual refer to installation on a LINUX platform, using the command line interface. 
 
