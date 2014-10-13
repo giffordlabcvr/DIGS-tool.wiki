@@ -6,7 +6,7 @@
 <i> **MRC-University of Glasgow Centre for Virus Research** </i>
 
 
-**CONTENTS**
+**[[Contents]]**
 ------------
 
 | DIGS Wiki Section     |    Description   |
