@@ -26,9 +26,9 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | *2.5.4* | [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
 | *2.5.5* | [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
 | 2.6 | [[Analyzing DIGS output and creating workflows]] |
-| *2.6.1* | [The DIGS screening database]() |
-| *2.6.2* | [Interrogation of the screening database] |
-| *2.6.3* | [Linking to external applications] |
+| *2.6.1* | [The DIGS screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
+| *2.6.2* | [Interrogation of the screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
+| *2.6.3* | [Linking to external applications](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
 | **3** | [[Worked examples]] |
 | 3.1 | 1.  [[Screening for remote homologs using protein probes]] |
 | 3.2 | 2.  [[Screening using nucleotide probes]] |
