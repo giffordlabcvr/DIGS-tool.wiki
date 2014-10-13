@@ -7,11 +7,11 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 |Section Number|Section Name|
 |---|---|	
 |   **1.** | [[Installation and Setup]] |
-| *1.1* |	[Downloading the DIGS tool](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
-| *1.2* | [Prerequisites: PERL, BLAST and MySQL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
-| 1.2.1 | [PERL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
-| 1.2.2 | [BLAST](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
-| 1.2.3 | [MySQL server](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
+| 1.1 |	[Downloading the DIGS tool](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
+| 1.2 | [Prerequisites: PERL, BLAST and MySQL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
+| *1.2.1* | [PERL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
+| *1.2.2* | [BLAST](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
+| *1.2.3* | [MySQL server](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | 1.2.4 | [MySQL GUI client](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | *1.3* | [[Quick start overview]] |
 | **2.** | [[Database-integrated genome screening (DIGS)]] |
@@ -26,9 +26,9 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 2.5.4 | [[SCREENSQL block]] |
 | 2.5.5 | [[Running a screen]] |
 | 2.6 | Analyzing DIGS output and creating workflows |
-| 2.6.1 | The DIGS screening database |
-| 2.6.2 | Interrogation of the screening database |
-| 2.6.3 | Linking to external applications |
+| *2.6.1* | The DIGS screening database |
+| *2.6.2* | Interrogation of the screening database |
+| *2.6.3* | Linking to external applications |
 | **3** | [[Worked examples]] |
 | 3.1 | 1.  Screening for remote homologs using protein probes |
 | 3.2 | 2.  Screening using nucleotide probes |
