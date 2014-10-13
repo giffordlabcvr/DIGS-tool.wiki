@@ -10,3 +10,12 @@ Decompress files as appropriate. DIGS will automatically format unformatted targ
 Keep the target genome directory organized and minimal. Remove any tar archives or compressed files before you run DIGS.
 
 To create a file that summarizes data in the target genomes directory, execute the pipeline.pl script using the –m=8 option:
+
+
+
+| Name | URL |
+|---|---|
+|NCBI genomes |	ftp://bio-mirror.net/biomirror/ncbigenomes/ |
+| Broad Institute genomes | http://www.broadinstitute.org/ftp/pub/assemblies/ |
+| Ensembl genomes	| ftp://ftp.ensembl.org/pub/release-67/fasta/ |
+| UCSC Goldenpath	| http://hgdownload.soe.ucsc.edu/goldenPath/ |
