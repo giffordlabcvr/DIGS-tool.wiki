@@ -10,7 +10,7 @@
 - [MySQL GUI client](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start overview](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 
-**[[Database-integrated genome screening (DIGS)]]**
+**[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
 - [Background](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
 - [Database-integrated genome screening - overview](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
