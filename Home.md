@@ -33,5 +33,5 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 3.1 | 1.  [[Screening for remote homologs using protein probes]] |
 | 3.2 | 2.  [[Screening using nucleotide probes]] |
 | 3.3 | 3.  [[Incorporating external data into a BLAST screen]] |
-		
+| 3.4 | 4.  [[Screening using a GLUE-formatted library]] |	
 
