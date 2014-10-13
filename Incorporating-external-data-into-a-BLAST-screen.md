@@ -1,4 +1,4 @@
-Example 3.3: incorporating external data into a BLAST screen
+**Example 3.3: incorporating external data into a BLAST screen**
 
 This worked example (i) illustrates the use of the DIGS pipeline to identify reverse transcriptase (RT) genes derived from endogenous retroviruses (ERVs) in the human genome, and (ii) shows how extra tables can be incorporated into screening databases to facilitate more sophisticated querying of screening results.
 
