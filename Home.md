@@ -1,9 +1,17 @@
-**The Database-Integrated Genome Screening (DIGS) Tool**
-------------------------------------------------------
+**User Guide for the Database-Integrated Genome Screening (DIGS) Tool, Version 1.0**
+------------------------------------------------------------------------------------
+
+**Robert J. Gifford**
+
+<i> **MRC-University of Glasgow Centre for Virus Research** </i>
+
 
 The database-integrated genome screening (DIGS) tool is a framework for performing automated in silico screening of whole genome sequence data. A PERL program is used to coordinate screening. Bidirectional BLAST similarity searches of target genome databases are performed, and output is captured in a MySQL database. 
 
+I created the DIGS tool for my own research in the area of ‘paleovirology’, and I have primarily used it to screen genome sequence databases for sequences derived from viruses. However, I expect it may have broader utility, and it has been developed with aim of saving others the effort of creating a similar system. 
+
 **CONTENTS**
+------------
 
 | DIGS Wiki Section     |    Description   |
 |---|---|
