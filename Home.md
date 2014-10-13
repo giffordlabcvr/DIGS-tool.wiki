@@ -15,8 +15,8 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 1.2.4 | [MySQL GUI client](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | 1.3 | [Quick start overview](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | **2.** | [[Database-integrated genome screening (DIGS)]] |
-| 2.1 | [[Background]] |
-| 2.2 | [[Database-integrated genome screening - overview]] |
+| 2.1 | [Background](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29) |
+| 2.2 | [Database-integrated genome screening - overview](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29) |
 | 2.3 | [[Creating a target genome directory]] |
 | 2.4 | [[Creating a reference sequence library & selecting probes]] |
 | 2.5 | [[Setting up a control file and executing BLAST screening]] |
