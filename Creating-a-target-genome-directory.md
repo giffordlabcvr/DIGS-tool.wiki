@@ -11,7 +11,7 @@ Keep the target genome directory organized and minimal. Remove any tar archives 
 
 To create a file that summarizes data in the target genomes directory, execute the pipeline.pl script using the –m=8 option:
 
-
+**Table 1.  Some common FTP sources for genome sequence data**
 
 | Name | URL |
 |---|---|
