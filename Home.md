@@ -20,11 +20,11 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 2.3 | [[Creating a target genome directory]] |
 | 2.4 | [[Creating a reference sequence library & selecting probes]] |
 | 2.5 | [[Setting up a control file and executing BLAST screening]] |
-| *2.5.1* | [[SCREENDB block]] |
-| *2.5.2* | [[SCREENSET block]] |
-| *2.5.3* | [[TARGETS block]] |
-| *2.5.4* | [[SCREENSQL block]] |
-| *2.5.5* | [[Running a screen]] |
+| *2.5.1* | [SCREENDB block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
+| *2.5.2* | [SCREENSET block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
+| *2.5.3* | [TARGETS block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
+| *2.5.4* | [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
+| *2.5.5* | [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
 | 2.6 | Analyzing DIGS output and creating workflows |
 | *2.6.1* | The DIGS screening database |
 | *2.6.2* | Interrogation of the screening database |
