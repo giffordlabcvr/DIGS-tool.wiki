@@ -5,16 +5,25 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 CONTENTS
 			
 1. Installation and Setup
+
 1.1	[[Downloading the DIGS tool]]
+
 1.2	[[Prerequisites: PERL, BLAST and MySQL]]
+
 1.2.1	[[PERL]]
+
 1.2.2	[[BLAST]]
+
 1.2.3	[[MySQL server]]
+
 1.2.4	[[MySQL GUI client]]
+
 1.3	[[Quick start overview]]
 		
-2. Database-integrated genome screening (DIGS)	6
+2. Database-integrated genome screening (DIGS)
+
 2.1	[[Background]]
+
 2.2	[[Database-integrated genome screening - overview]]
 2.3	[[Creating a target genome directory]]
 2.4	[[Creating a reference sequence library & selecting probes]]
@@ -30,11 +39,10 @@ CONTENTS
 2.6.3	Linking to external applications	16
 		
 		
-3. Worked examples		18
-3.1	1.  Screening for remote homologs using protein probes	18
-3.2	2.  Screening using nucleotide probes 	19
+3. Worked examples
+3.1	1.  Screening for remote homologs using protein probes
+3.2	2.  Screening using nucleotide probes
 3.3	3.  Incorporating external data into a BLAST screen
-   	20
 		
 4. Appendices	 	
 		
