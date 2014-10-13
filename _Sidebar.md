@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Contents]]**
+
 **[[Installation and Setup]]**
 
 - [Downloading the DIGS tool](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
