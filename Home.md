@@ -6,7 +6,7 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 
 |Section Number|Section Name|
 |---|---|	
-|   1.| [[ Installation and Setup]] |
+|   1.| **Installation and Setup** |
 | 1.1 |	[[Downloading the DIGS tool]] |
 | 1.2 | [[Prerequisites: PERL, BLAST and MySQL]] |
 | 1.2.1 | [[PERL]] |
