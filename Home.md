@@ -5,7 +5,7 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 
 **CONTENTS**
 
-| User Guide Section     |    Description   |
+| DIGS User Guide Section     |    Description   |
 |---|---|
 |||	
 |   **1.** | <b> [[Installation and Setup]] </b> |
