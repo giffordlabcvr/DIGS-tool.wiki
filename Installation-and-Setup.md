@@ -33,14 +33,13 @@ The DIGS framework is based on the use of a relational database management syste
 Information regarding the installation of MySQL on LINUX can be found here:
  http://dev.mysql.com/doc/refman/5.5/en/linux-installation.html
 
-1.2.4 MySQL GUI client
+*1.2.4 MySQL GUI client*
 
 A MySQL client with a graphical user interface (GUI) to is useful for interacting with the MySQL databases created in the DIGS framework.  ‘e.g. Sequel Pro’:  http://www.sequelpro.com/
 
 
 
-1.3  Quick start overview
-
+**1.3  Quick start overview**
 
 The list below breaks down the steps involved in moving from program set-up to active screening. 
 
