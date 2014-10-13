@@ -35,13 +35,3 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 3.3 | 3.  Incorporating external data into a BLAST screen |
 		
 
-
-**Pages**
-
-[[Downloading and Installing DIGS]]
-
-[[Installing BLAST]]
-
-[[Installing MySQL]]
-
-[[Setting Up and Running a Screen]]
