@@ -15,7 +15,7 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | *1.2.3* | [MySQL server](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | 1.2.4 | [MySQL GUI client](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
 | 1.3 | [Quick start overview](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) |
-| **2.** | [[Database-integrated genome screening (DIGS)]] |
+| **2.** | <b> [[Database-integrated genome screening (DIGS)]] </b> |
 | 2.1 | [Background](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29) |
 | 2.2 | [Database-integrated genome screening - overview](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29) |
 | 2.3 | [[Creating a target genome directory]] |
@@ -26,11 +26,11 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | *2.5.3* | [TARGETS block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
 | *2.5.4* | [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
 | *2.5.5* | [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) |
-| 2.6 | [[Analyzing DIGS output and creating workflows]] |
+| 2.6 |   [[Analyzing DIGS output and creating workflows]] |
 | *2.6.1* | [The DIGS screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
 | *2.6.2* | [Interrogation of the screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
 | *2.6.3* | [Linking to external applications](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) |
-| **3** | [[Worked examples]] |
+| **3** | <b> [[Worked examples]] </b> |
 | 3.1 | 1.  [[Screening for remote homologs using protein probes]] |
 | 3.2 | 2.  [[Screening using nucleotide probes]] |
 | 3.3 | 3.  [[Incorporating external data into a BLAST screen]] |
