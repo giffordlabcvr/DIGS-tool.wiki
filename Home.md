@@ -29,14 +29,11 @@ The database-integrated genome screening (DIGS) tool is a framework for performi
 | 2.6.1 | The DIGS screening database |
 | 2.6.2 | Interrogation of the screening database |
 | 2.6.3 | Linking to external applications |
-| 3 | Worked examples |
+| 3 | **Worked examples** |
 | 3.1 | 1.  Screening for remote homologs using protein probes |
 | 3.2 | 2.  Screening using nucleotide probes |
 | 3.3 | 3.  Incorporating external data into a BLAST screen |
 		
-4. Appendices	 	
-		
-Appendix I	Standard SQL Queries for use with screening databases	20
 
 
 **Pages**
