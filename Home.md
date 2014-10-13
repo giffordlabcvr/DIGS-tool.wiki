@@ -7,6 +7,8 @@
 
 **BACKGROUND**
 
+The database-integrated genome-screening (DIGS) tool provides a simple and highly adaptable framework for implementing bioinformatic workflows that utilize bidirectional BLAST in combination with a relational database.
+
 I created the DIGS tool for my own research in the area of ‘paleovirology’, and I have primarily used it to screen genome sequence databases for sequences derived from viruses. However, I expect it may have broader utility, and it has been developed with aim of saving others the effort of creating a similar system. 
 
 
