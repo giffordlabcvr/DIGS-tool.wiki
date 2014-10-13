@@ -1,7 +1,7 @@
-[[Home]]
+**[[Home]]**
 
-[[Installation and Setup]]
+**[[Installation and Setup]]**
 
-[[Database-integrated genome screening (DIGS)]]
+**[[Database-integrated genome screening (DIGS)]]**
 
-[[Worked examples]]
+**[[Worked examples]]**
