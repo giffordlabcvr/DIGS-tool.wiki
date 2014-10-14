@@ -6,7 +6,7 @@ The DIGS tool can be downloaded from the main [DIGS-tool repository page](https:
 
 **1.2 Prerequisites: Perl, BLAST and MySQL**
 
-The DIGS tool makes use of three preexisting technologies: the [Perl](https://www.perl.org/) programming language, the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system. DIGS can in theory be implemented on any system that runs these programs. However, this DIGS distribution and manual refer to installation on a [LINUX](http://en.wikipedia.org/wiki/Linux) platform, using the command line interface. 
+The DIGS tool makes use of three preexisting technologies: the [Perl](https://www.perl.org/) programming language, the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system. DIGS can in theory be implemented on any system that runs these programs. However, this DIGS distribution and manual refer to installation on a [LINUX](http://en.wikipedia.org/wiki/Linux) platform, using the [command line](http://linuxcommand.org/) interface. 
 
 However, installing DIGS on a networked LINUX server will make the DIGS framework accessible to users on other platforms via an SSH or MySQL client. On Macintosh systems, for example, the ‘Terminal’ and ‘SequelPro’ applications can be used to interact with the DIGS framework. 
 
