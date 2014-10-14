@@ -45,9 +45,9 @@ The list below breaks down the steps involved in moving from program set-up to a
 
   - Install programs and configure programs 
 
-     - a. Set  $DIGS environment variable
-     - b. Install Perl DBI.pm if not installed
-     - c. Create a MySQL user for DIGS
+     - Set  $DIGS environment variable
+     - Install Perl DBI.pm if not installed
+     - Create a MySQL user for DIGS
 
   - Create reference sequence library and set up target sequence databases
 
