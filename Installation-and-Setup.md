@@ -43,6 +43,7 @@ A MySQL client with a graphical user interface (GUI) to is useful for interactin
 
 The list below breaks down the steps involved in moving from program set-up to active screening. 
 
+
   - Install programs and configure programs 
 
      - Set  $DIGS environment variable
@@ -58,6 +59,7 @@ The list below breaks down the steps involved in moving from program set-up to a
   - Examine results of bidirectional BLAST
 
   - Update reference libraries and repeat steps 5+6 until desired or until ‘convergence’
+
 
 
 Step 1 and its sub-components are one-offs associated with initial set-up of the DIGS framework. 
