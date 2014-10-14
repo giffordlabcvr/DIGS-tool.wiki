@@ -2,7 +2,7 @@
 
 **1.1 Downloading the DIGS tool**
 
-The DIGS tool can be downloaded from (http://paleovirology.org.uk/) and is available as an open source repository on GitHub (https://github.com/robjgiff/DIGS-tool).
+The DIGS tool can be downloaded using the 'download zip' button to the bottom right of this page.
 
 **1.2 Prerequisites: Perl, BLAST and MySQL**
 
