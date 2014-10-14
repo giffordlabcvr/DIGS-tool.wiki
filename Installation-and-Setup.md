@@ -2,7 +2,7 @@
 
 **1.1 Downloading the DIGS tool**
 
-The DIGS tool can be downloaded using the 'download zip' button to the bottom right of this page.
+The DIGS tool can be downloaded from the main [DIGS-tool repository page](https://github.com/robjgiff/DIGS-tool) (use the 'download zip' button to the bottom right of the page).
 
 **1.2 Prerequisites: Perl, BLAST and MySQL**
 
