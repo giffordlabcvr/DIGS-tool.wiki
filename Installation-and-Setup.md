@@ -43,22 +43,21 @@ A MySQL client with a graphical user interface (GUI) to is useful for interactin
 
 The list below breaks down the steps involved in moving from program set-up to active screening. 
 
+  - 1.	Install programs and configure programs 
 
-1.	Install programs and configure programs 
+     - a.	Set  $DIGS environment variable
+     - b.	Install Perl DBI.pm if not installed
+     - c.	Create a MySQL user for DIGS
 
-a.	Set  $DIGS environment variable
-b.	Install Perl DBI.pm if not installed
-c.	Create a MySQL user for DIGS
+  - 2.	Create reference sequence library and set up target sequence databases
 
-2.	Create reference sequence library and set up target sequence databases
+  - 3.	Create control file and screening database
 
-3.	Create control file and screening database
+  - 4.	Run bidirectional BLAST
 
-4.	Run bidirectional BLAST
+  - 5.	Examine results of bidirectional BLAST
 
-5.	Examine results of bidirectional BLAST
-
-6.	Update reference libraries and repeat steps 5+6 until desired or until ‘convergence’
+  - 6.	Update reference libraries and repeat steps 5+6 until desired or until ‘convergence’
 
 
 Step 1 and its sub-components are one-offs associated with initial set-up of the DIGS framework. 
