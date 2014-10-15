@@ -6,12 +6,12 @@ The DIGS control file contains parameters for executing bidirectional BLAST and 
 Control files are structured as NEXUS style blocks (defined below) delineated by START and ENDBLOCK tokens. An annotated example of a DIGS control file is shown in Figure 5.  Not all parameters will need to be defined for every screen. Preconfigured control files, with corresponding probe and reference sequence libraries, are provided with the DIGS tool distribution as worked examples (see section 3).  
 
 
-*2.4.1  SCREENDB block*
+*2.5.1  SCREENDB block*
 
 Block used to define the DB connection details. These include the name of the screening database, and three parameters for connecting to MySQL; (i) server, (ii) user and (iii) password. The user should have CREATE, DROP, SELECT, ALTER, and DELETE privileges
 
 
-*2.4.2  SCREENSETS block*
+<i> 2.5.2  SCREENSETS block </i>
 
 This bock is used to set parameters for bidirectional BLAST. These include the paths to probe and reference libraries, thresholds for BLAST significance, and settings for consolidating multiple BLAST hits into single hits (see below). 
 
@@ -31,7 +31,7 @@ These redundancy modes allow hits to be improved by subsequent overlapping match
 The targets block should contains the paths to the target files in a directory hierarchy like that shown in Figure 3. The DIGS tools will process everything underneath the specified directory – for example, if only the top two levels  - ‘Mammalia/Homo_sapiens’ - are specified, the DIGS tool will screen all types and versions of the Homo sapiens genome. To screen an individual file, write the complete path to the file.
 
 
-**2.4.4  SCREENSQL block**
+<i> 2.4.4  SCREENSQL block </i>
 
 SQL statements for retrieving sequences in FASTA format may be specified here. If you do not intend to use the DIGS tool to retrieve sequences (e.g. if you prefer to retrieve data direct from the screening database using a MySQL client such as Sequel Pro), this section can be omitted from the control file.
 
