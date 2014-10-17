@@ -19,11 +19,11 @@
 - [Creating a target genome directory](https://github.com/robjgiff/DIGS-tool/wiki/Creating-a-target-genome-directory)
 - [[Creating a reference sequence library & selecting probes]]
 - [[Setting up a control file and executing BLAST screening]]
-  - <i> [SCREENDB block] </i>
-  - <i> [SCREENSET block] </i>
-  - <i> [TARGETS block] </i>
-  - <i> [SCREENSQL block] </i>
-  - <i> [Running a screen] </i>
+  - <i> [SCREENDB block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
+  - <i> [SCREENSET block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
+  - <i> [TARGETS block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
+  - <i> [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
+  - <i> [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
 - [[Analyzing DIGS output and creating workflows]]
   - <i> The DIGS screening database <i>
   - <i> Interrogation of the screening database <i>
