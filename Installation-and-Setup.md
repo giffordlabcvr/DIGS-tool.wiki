@@ -43,7 +43,7 @@ The list below breaks down the steps involved in moving from program set-up to a
 
   - Install programs and configure programs 
 
-     - Set  $DIGS environment variable
+     - Set $DIGS_HOME and $DIGS_GENOMES environment variables
      - Install Perl DBI.pm if not installed
      - Create a MySQL user for DIGS
 
@@ -56,7 +56,6 @@ The list below breaks down the steps involved in moving from program set-up to a
   - Examine results of bidirectional BLAST
 
   - Update reference libraries and repeat steps 5+6 until desired or until ‘convergence’
-
 
 
 Step 1 and its sub-components are one-offs associated with initial set-up of the DIGS framework. 
