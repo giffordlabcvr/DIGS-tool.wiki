@@ -1,3 +1,5 @@
+[[images/Probe+ReferenceFormat.png]]
+
 **2.4  Creating a reference sequence library and probe set for bidirectional BLAST**
 
 
