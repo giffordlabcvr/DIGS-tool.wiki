@@ -1,5 +1,3 @@
-**SECTION 1. INSTALLATION AND SETUP**
-
 **1.1 Downloading the DIGS tool**
 
 The DIGS tool can be downloaded from the main [DIGS-tool project page](http://giffordlabcvr.github.io/DIGS-tool/).
