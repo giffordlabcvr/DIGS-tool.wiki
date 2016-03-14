@@ -13,7 +13,7 @@ I originally created the DIGS tool for my own research in the area of ‘[paleov
 
 ### **How to use this guide**
 
-This guide presumes some basic familiarity with BLAST and command line programs. I suggest reading the introduction and installation pages first, and installing programs as necessary. At least a skim reading of section 2 is recommendable before attempting one of the worked examples in section 3.  The worked examples should provide a level of familiarity that allows the user to set up their own screening procedure - in parallel with a more careful reading of section 2. 
+This guide presumes some basic familiarity with BLAST and command line programs. I suggest reading the introduction and installation sections first, and installing programs as necessary. At least a skim reading of section 2 is advisable before attempting one of the worked examples in section 3. The worked examples should provide a level of familiarity that allows the user to set up their own screening procedure - in parallel with a more careful reading of section 2. 
 
 **DISCLAIMER**
 
