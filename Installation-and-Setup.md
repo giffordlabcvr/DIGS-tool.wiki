@@ -53,7 +53,7 @@ The list below breaks down the steps involved in moving from program set-up to a
 
   5. Examine results of bidirectional BLAST
 
-  6. Update reference libraries and repeat steps 4+5 using updated information (screening is heuristic and usually requires iteration)
+  6. Update reference libraries and repeat steps 4+5 using updated information (many DIGS projects are heuristic in nature and these typically will require iteration)
 
 
 Step 1 and its sub-components are one-offs associated with initial set-up of the DIGS framework. 
