@@ -1,6 +1,3 @@
-### **User Guide for the Database-Integrated Genome Screening (DIGS) Tool, Version 1.0**
-------------------------------------------------------------------------------------
-
 ### **Database-integrated genome-screening (DIGS)**
 
 Much of the content of genomes consists of poorly characterised '**dark matter**', such as [transposons](https://www.broadinstitute.org/education/glossary/transposable-elements), [pseudogenes](http://pseudogene.org/background.php), [endogenous viral elements (EVEs)](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001191) and obscure [non-coding DNA elements](http://www.pbs.org/newshour/rundown/junk-dna/). These sequences, even when non-functional, contain a wealth of **useful biological information** that can be explored by using [sequence similarity searches](http://www.ebi.ac.uk/Tools/sss/) in combination with strategically chosen reference sequence datasets.
