@@ -1,5 +1,3 @@
-[[images/ExploringGenomicLandscape.png]]
-
 **2.1 Background**
 
 Studying the structural and functional diversity of sequences in the context of their evolutionary relationships can often provide insights into biological phenomena. The basic local alignment search tool (BLAST) – a computer program that finds regions of local similarity between sequences - is a vital tool for this kind of research.
@@ -10,6 +8,7 @@ One variation of the basic BLAST search strategy is ‘bidirectional BLAST’. I
 
 Effectively implementing and managing a bidirectional BLAST-based ‘screen’ can be challenging. The database-integrated genome screening (DIGS) tool aims to provide a simple and adaptable framework for developing bioinformatic workflows that utilize bidirectional BLAST in combination with a relational database.
 
+[[images/ExploringGenomicLandscape.png]]
 
 **2.2.  Database-integrated genome screening - overview**
 	
