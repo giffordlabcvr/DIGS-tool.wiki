@@ -1,5 +1,6 @@
 **2.3  The target genomes directory**
 
+[[images/TargetFileDirectory.png]]
 
 The DIGS tool is designed for use with locally stored, FASTA formatted sequence data. Target sequence data should be stored in a directory tree with five levels, as shown below. The path to this directory is set using the  ‘$genome_use_path’ variable in the pipeline.pl script. 
 
