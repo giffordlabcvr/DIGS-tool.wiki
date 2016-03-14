@@ -14,8 +14,7 @@ An ideal computing environment for installing the DIGS framework is a shared LIN
 
 *1.2.1 Perl*
 
-Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](see http://dbi.Perl.org/) (database interface) module installed. 
-
+Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](see http://dbi.Perl.org/) (database interface) module installed. Installing the DBI module is usually straightforward. However, there are some well recognized issues using this Perl module on Macintosh computers. This guide includes a page dedicated to resolving these issues should they arise.
 
 *1.2.2. BLAST*
 
