@@ -3,7 +3,7 @@
 
 The DIGS control file contains parameters for executing bidirectional BLAST and for retrieving sequence data from screening databases. 
 
-Control files are structured as NEXUS style blocks (defined below) delineated by BEGIN and ENDBLOCK tokens. An annotated example of a DIGS control file is shown in Figure 5.  Not all parameters will need to be defined for every screen. Preconfigured control files, with corresponding probe and reference sequence libraries, are provided with the DIGS tool distribution as worked examples (see section 3).  
+Control files are structured as NEXUS style blocks (defined below) delineated by BEGIN and ENDBLOCK tokens. An annotated example of a DIGS control file is shown in Figure 5.  Not all parameters will need to be defined for every screen. 
 
 ```
 Begin SCREENDB;
