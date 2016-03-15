@@ -154,8 +154,10 @@ Check to see if it’s worked by firing up Sequel Pro and logging in with your M
 
 Familiarise yourself with the interface, and check this panel for the database. If it’s worked, it should be there.
 
-Now try and run a screen and let me know what happens. Most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
+Now read the rest of the manual, set up a genomes directory, format the genome (option 7), plus the rest of your screen. Of any errors you get, most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
 
 ```
 $ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclient.18.dylib
 ```
+
+If it's genome related, make sure your genome FASTAs are in a BLAST friendly format. Any more questions, drop me a line.
