@@ -26,5 +26,3 @@
 - [[Analyzing DIGS output and creating workflows]]
   - <i> [The DIGS screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) <i>
   - <i> [Interrogation of the screening database] <i>
-
-**[[Worked examples]]**
