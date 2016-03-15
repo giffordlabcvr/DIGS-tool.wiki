@@ -17,3 +17,4 @@
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-output)
 
+**[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
