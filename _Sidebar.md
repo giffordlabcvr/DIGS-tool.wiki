@@ -11,7 +11,9 @@
 - [Quick start overview](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Macintosh DBI installation](https://github.com/robjgiff/DIGS-tool/wiki/Mac-DBI)
 
+
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
+
 
 - [Background](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
 - [DIGS overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
@@ -24,4 +26,4 @@
   - <i> [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
   - <i> [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
 
-- [[The DIGS screening database]](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
+- [The DIGS screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
