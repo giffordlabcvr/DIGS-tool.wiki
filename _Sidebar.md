@@ -18,8 +18,5 @@
 - [The target genome directory](https://github.com/robjgiff/DIGS-tool/wiki/Creating-a-target-genome-directory)
 - [Reference sequences and probes](https://github.com/robjgiff/DIGS-tool/wiki/Reference-sequences-and-probes)
 - [Setting up a DIGS control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
-  - <i> [SCREENDB block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
-  - <i> [SCREENSET block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
-  - <i> [TARGETS block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-
 - [The DIGS screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
