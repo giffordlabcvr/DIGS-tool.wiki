@@ -1,4 +1,4 @@
-**2.5  Creating a control file and executing screening**
+**Creating a control file and executing screening**
 
 
 The DIGS control file contains parameters for executing bidirectional BLAST and for retrieving sequence data from screening databases. 
@@ -30,12 +30,12 @@ Mammals/Mus_musculus/complete/goldenpath_mm10  # Example path to a target genome
 ENDBLOCK;
 ```
 
-*2.5.1  SCREENDB block*
+**SCREENDB block**
 
 Block used to define the DB connection details. These include the name of the screening database, and three parameters for connecting to MySQL; (i) server, (ii) user and (iii) password. The user should have CREATE, DROP, SELECT, ALTER, and DELETE privileges
 
 
-<i> 2.5.2  SCREENSETS block </i>
+**SCREENSETS block**
 
 This bock is used to set parameters for bidirectional BLAST. These include the paths to probe and reference libraries, thresholds for BLAST significance, and settings for consolidating multiple BLAST hits into single hits (see below). 
 
@@ -50,7 +50,7 @@ In cases where one or more probe sequences share sequence similarity, set the re
 
 These redundancy modes allow hits to be improved by subsequent overlapping matches to the same region, contiguous hits to be consolidated into larger, more representative matches (see Figure 4). If using either one of these redundancy modes, it is also necessary to define rules/limits for how DIGS determines if a pair of adjacent/overlapping hits indicate one larger match, or two separate, but adjacent matches (e.g. a tandem repeat - see Figure 4.
 
-**2.4.3.  TARGETS block**
+**TARGETS block**
 
 The targets block should contains the paths to the target files in a directory hierarchy as shown on [this page](https://github.com/giffordlabcvr/DIGS-tool/wiki/Creating-a-target-genome-directory). The DIGS tools will include every FASTA file below the specified path as a target.
 
