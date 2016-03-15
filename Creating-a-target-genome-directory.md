@@ -7,11 +7,8 @@ Target databases should comprise FASTA formatted sequence files. The top two dir
 
 [[images/TargetFileDirectory.png]]
 
-The pipeline.pl script includes an option to automatically format unformatted target files for use with BLAST+ when executed (note that these files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta). Users seeking more control over the process may choose to format files manually using the makeblastdb program that is distributed with the BLAST+ package. 
+The pipeline.pl script includes an option to automatically format unformatted target files for use with BLAST+ when executed (note that these files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta). Users seeking more control over the process may choose to format files manually using the makeblastdb program that is distributed with the BLAST+ package.
 
-Keep the target genome directory organized and minimal. Remove any tar archives or compressed files before you run DIGS.
-
-To create a file that summarizes data in the target genomes directory, execute the pipeline.pl script using the –m=8 option:
 
 **Table 1.  Some common FTP sources for genome sequence data**
 
