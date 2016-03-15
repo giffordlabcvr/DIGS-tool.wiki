@@ -60,7 +60,7 @@ For example, if only the top two levels are specified, as follows:
 BEGIN TARGETS;
 Mammals/Mus_musculus/Homo_sapiens
 ENDBLOCK;
-`
+```
 
 All versions of the Homo sapiens genome stored under that path would be included. To screen an individual file, write the complete path to the file.
 
