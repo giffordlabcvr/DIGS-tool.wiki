@@ -8,7 +8,7 @@ Once the screening database is successfully created, a screen can be executed as
 ```
 ./pipeline –m=2 –i=[path to control file]
 ```
-
+Progress is written to the terminal, and can also be monitored by issuing SQL queries against the relevant screening database. A screen can be stopped at any time. The DIGS tool will begin again at the point it left off next time it is restarted.
 
 Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries. It may take several attempts to configure a pipeline to work to the intended purpose.
 
