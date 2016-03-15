@@ -13,11 +13,11 @@ Steps involved in installing and running DIGS
 
   2. Create reference sequence library and set up target sequence databases
 
-  3. Create control file and screening database
+  3. Create control file for a DIGS project
 
-  4. Run bidirectional BLAST
+  4. Run the DIGS screen based on the control file
 
-  5. Examine results of bidirectional BLAST
+  5. Interrogate the output of DIGS 
 
   6. Update reference libraries and repeat steps 4+5 using updated information 
 
@@ -28,4 +28,4 @@ Step 1 and its sub-components are one-offs associated with initial set-up of the
 
 Steps 2-3 refer to the set-up of an individual DIGS screen, and will need to be repeated for each distinct screen.
 
-Steps 4-6 encapsulate the actual DIGS process. Step 6 is optional, but since many DIGS projects are heuristic in nature, they commonly require iteration.
+Steps 4-6 encapsulate the actual DIGS process. Step 5 can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Step 6 is optional, but since many DIGS projects are heuristic in nature, they commonly require iteration.
