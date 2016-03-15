@@ -25,7 +25,12 @@ Once you’ve got these sorted, install MySQL. For the most part I followed the 
 
 So, download MySQL community server: https://dev.mysql.com/downloads/mysql/ (the .pkg), install as you would any other application in the GUI. Open preferences, at the bottom there should be a MySQL icon. Turn on MySQL. I check the option to start it up when my mac boots but up to you.
 
-Then, add this to your .profile: PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin” . This sets a default path to the mysql directories so you can use mysql more easily.
+Then, add this to your .profile: 
+
+```
+PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin” 
+```
+This sets a default path to the mysql directories so you can use mysql more easily.
 
 Now, to create your username and password. 
 
