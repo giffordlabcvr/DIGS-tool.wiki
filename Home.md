@@ -15,5 +15,5 @@ We originally created the DIGS tool for research in the area of ‘[paleovirolog
 
 **DISCLAIMER**
 
-This program may contain bugs, both apparent and less apparent ones. I do not accept responsibility for any problems that arise from use of this software. Use entirely at your own risk.  
+This program may contain bugs, both apparent and less apparent ones. We do not accept responsibility for any problems that arise from use of this software. Use entirely at your own risk.  
 
