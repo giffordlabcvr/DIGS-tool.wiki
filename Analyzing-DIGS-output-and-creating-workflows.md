@@ -5,7 +5,7 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 [[images/ScreeningDBschema.png]]
 
 
-| Field | Type | Description |
+| *Field* | *Type* | *Description* |
 |---|---|---|
 | Status table |  | Documents which BLAST searches have been performed |
 | Record_ID | INT | Automatically incremented primary key |
