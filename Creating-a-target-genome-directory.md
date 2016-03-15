@@ -6,6 +6,8 @@ The top two directory levels can be named anything. However, the bottom three le
 
 **Structure of the target genomes directory**
 
+&nbsp;
+
 [[images/TargetFileDirectory.png]]
 
 The pipeline.pl script includes an option to automatically format target FASTA files for use with BLAST+ when executed (note that these files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta). Users seeking more control over the process may choose to format files manually using the makeblastdb program that is distributed with the BLAST+ package.
