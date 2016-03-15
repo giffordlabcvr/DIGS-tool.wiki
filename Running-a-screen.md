@@ -32,5 +32,3 @@ To delete a screening database, execute pipeline.pl as follows:
 
 
 This will drop (delete) the screening database specified in the control file.
-
-The DIGS tool incorporates a variety of features designed to expedite the interrogation of data derived from BLAST-based screening. Section 3 includes worked examples designed to illustrate each of these approaches.
