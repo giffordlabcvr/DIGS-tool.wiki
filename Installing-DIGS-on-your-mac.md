@@ -124,7 +124,7 @@ pc231-222:~ tristandennis$ pipeline.pl -h
 
 ```
 
-First, install your environment variables. You can keep DIGS and your genomes directory anywhere you like (I keep them in Home), but you need to set the environment
+First, install your environment variables. You can keep DIGS and your genomes directory anywhere you like (I keep them in Home), but you need to set the environment variables to reflect this.
 
 
 Now you need to create your screening database, so first run as follows:
