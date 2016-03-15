@@ -33,7 +33,7 @@ mysql -u root -p
 ...to see if it’s worked. The writer on the website prefers to use a different account to root to admin databases, don’t know why but if you agree, you can too. Log in to mysql and type.
 
 ```
-mysql> grant all privileges on *.* to ‘your_username'@'localhost' identified by ‘your_password';
+mysql> GRANT ALL PRIVILEGES ON *.* to ‘username'@'localhost' IDENTIFIED BY ‘password';
 ```
 Now you need to install the perl module that interfaces the DIGS scripts with mysql. Start up CPAN (network of perl modules and content built into perl):  perl -MCPAN -e ‘shell’ . It may ask if you’re ready for manual installation. You can configure if you want but I always hit ‘no’, so it will do it automatically.
 
