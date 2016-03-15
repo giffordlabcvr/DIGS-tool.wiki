@@ -4,6 +4,38 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 
 [[images/ScreeningDBschema.png]]
 
+| Field | Type | Description |
+| Status table |  | Documents which BLAST searches have been performed |
+| Record_ID | INT | Automatically incremented primary key |
+| Probe_ID | VARCHAR | Unique identifier for probe used in the BLAST search |
+| Probe_name | VARCHAR | Name of probe sequence used in the BLAST search |
+| Probe_gene | VARCHAR | Name of probe gene used in the BLAST search |
+| Genome_ID | VARCHAR | Unique identifier for a set of target sequence files |
+| Organism | VARCHAR | Name of the organism (Latin binomial) BLAST searched |
+| Data_type | VARCHAR | Data type of the genome file that was BLAST searched |
+| Version | VARCHAR | Version details of the genome file that was BLAST searched |
+| Target_name | VARCHAR | Name of genome file that was BLAST searched |
+| Timestamp | | TIMESTAMP | Timestamp of the table entry |
+ |  | 
+BLAST results table |  | Captures results of 1st BLAST search | 
+Record_ID | INT | Automatically incremented primary key |
+Organism | VARCHAR | Organism name (Latin binomial) |
+Data_type | VARCHAR | Genome data type |
+Version | VARCHAR | Genome build version details |
+Target_name | VARCHAR | Name of genome data file containing the BLAST hit |
+Probe_name | VARCHAR | Name of probe sequence |
+Probe_gene | VARCHAR | Name of probe gene |
+Probe_type | VARCHAR | Type of probe sequence (amino acid or nucleotide) |
+Scaffold | VARCHAR | Name of scaffold/contig/chromosome containing the BLAST hit |
+Hit_length | INT | Len Length of the BLAST hit alignment |
+Orientation | ENUM | Orientation of the BLAST hit relative to the probe |
+Subject_start | INT | 5’ (start) position of BLAST hit within the scaffold |
+Subject_end | INT | 3’ (end) position of BLAST hit within the scaffold |
+Query_start | INT | 5’ (start) position of the BLAST hit within the probe sequence |
+Query_end | INT | 3’ (end) position of the BLAST hit within the probe sequence |
+Timestamp | TIMESTAMP | Timestamp of the table entry |
+
+
 Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries. It may take several attempts to configure a pipeline to work to the intended purpose.  The pipeline.pl script contains utility functions for flushing and deleting databases. Execute pipeline.pl as follows to flush data in the screening database specified in a control file.
 
 ```
