@@ -1,14 +1,5 @@
 **Tristan's guide to installing the DIGS tool on Mac**
 
-**NOTE**
-After making changes to your .profile, you need to either restart the terminal session, or use
-
-```
-source .profile
-```
-
-for the changes to take place!
-
 [Homebrew](http://brew.sh/) is really useful for installing packages - it does it automatically so you don’t have to fiddle around. It’s got quite a lot of useful stuff for science too.
 
 So the prerequisites are:
@@ -30,7 +21,13 @@ Then, add the following line to your .profile file:
 ```
 export PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin:$PATH"
 ```
-This sets a default path to the mysql directories so you can use mysql more easily.
+This sets a default path to the mysql directories so you can use mysql more easily.  **NOTE** - after making changes to your .profile, you need to either restart the terminal session, or execute the file using the 'source' command:
+
+```
+source .profile
+```
+
+...for the changes to take place!
 
 Now, to create your username and password. 
 
