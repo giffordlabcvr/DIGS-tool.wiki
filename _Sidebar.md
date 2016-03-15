@@ -24,3 +24,4 @@
   - <i> [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
   - <i> [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
 - [The DIGS screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
+- [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
