@@ -23,6 +23,5 @@
   - <i> [TARGETS block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
   - <i> [SCREENSQL block](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
   - <i> [Running a screen](https://github.com/robjgiff/DIGS-tool/wiki/Setting-up-a-control-file-and-executing-BLAST-screening) </i>
-- [[Analyzing DIGS output and creating workflows]]
-  - <i> [The DIGS screening database](https://github.com/robjgiff/DIGS-tool/wiki/Analyzing-DIGS-output-and-creating-workflows) <i>
-  - <i> [Interrogation of the screening database] <i>
+- [[The DIGS screening database]](https://github.com/robjgiff/DIGS-tool/wiki/The-screening-database) </i>
+
