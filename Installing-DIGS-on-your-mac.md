@@ -125,13 +125,15 @@ pc231-222:~ tristandennis$ pipeline.pl -h
 ```
 
 
-First you need to create your screening database, so pick -m=1. Check to see if it’s worked by firing up Sequel Pro and logging in with your MySQL credentials:
+First you need to create your screening database, so first run as follows:
 
+```
+./pipeline –m=1 –i=[path to control file]
+```
+
+Check to see if it’s worked by firing up Sequel Pro and logging in with your MySQL credentials:
 
 Familiarise yourself with the interface, and check this panel for the database. If it’s worked, it should be there.
-
-
-
 
 Now try and run a screen and let me know what happens. Most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
 
