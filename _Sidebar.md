@@ -9,7 +9,7 @@
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
 - [Core concepts](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
-- [DIGS overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
+- [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Genome sequence data](https://github.com/robjgiff/DIGS-tool/wiki/Creating-a-target-genome-directory)
 - [Reference sequences and probes](https://github.com/robjgiff/DIGS-tool/wiki/Reference-sequences-and-probes)
 - [The DIGS control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
