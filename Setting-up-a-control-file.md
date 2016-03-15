@@ -54,15 +54,3 @@ These redundancy modes allow hits to be improved by subsequent overlapping match
 
 The targets block should contains the paths to the target files in a directory hierarchy like that shown in Figure 3. The DIGS tools will process everything underneath the specified directory – for example, if only the top two levels  - ‘Mammalia/Homo_sapiens’ - are specified, the DIGS tool will screen all types and versions of the Homo sapiens genome. To screen an individual file, write the complete path to the file.
 
-
-<i> 2.4.4  SCREENSQL block </i>
-
-SQL statements for retrieving sequences in FASTA format may be specified here. If you do not intend to use the DIGS tool to retrieve sequences (e.g. if you prefer to retrieve data direct from the screening database using a MySQL client such as Sequel Pro), this section can be omitted from the control file.
-
-The first field ‘select list’ is a comma separated list of the Extracted table fields to appear in the sequence header. Sequence should also be the last value.
-
-The second field is ‘where statement’. Here an SQL ‘WHERE’ clause may be defined to limit queries.
-In practice, the text string entered here is appended to the SQL SELECT Statement. Thus ORDER BY and similar clauses may also be included as part of this text, so long as they represent viable SQL.
-
-Important – note that the colon character ‘:’ is used to separate the field-value pairs in this block.
-
