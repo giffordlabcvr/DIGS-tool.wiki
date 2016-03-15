@@ -34,7 +34,7 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 | Query_start | INT | 5’ (start) position of the BLAST hit within the probe sequence |
 | Query_end | INT | 3’ (end) position of the BLAST hit within the probe sequence |
 | Timestamp | TIMESTAMP | Timestamp of the table entry |
-| Extracted table |  | Contains extracted sequences from 1st BLAST, and results of 2nd BLAST |
+| **Extracted table** |  | Contains extracted sequences from 1st BLAST, and results of 2nd BLAST |
 | Record_ID | INT | Automatically incremented primary key |
 | BLAST_ID | INT | Record_ID of this hit in the BLAST_results table |
 | Organism | VARCHAR | Organism name (Latin binomial) |
