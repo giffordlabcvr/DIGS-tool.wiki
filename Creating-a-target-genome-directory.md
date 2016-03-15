@@ -13,6 +13,7 @@ The pipeline.pl script includes an option to automatically format target FASTA f
 Users seeking more control over the process may choose to format files manually using the makeblastdb program that is distributed with the BLAST+ package.
 
 **Structure of the target genomes directory**
+
 &nbsp;
 
 [[images/TargetFileDirectory.png]]
