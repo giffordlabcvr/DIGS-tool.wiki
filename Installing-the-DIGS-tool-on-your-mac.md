@@ -149,5 +149,6 @@ Now read the rest of the manual, set up a genomes directory, format the genome (
 ```
 $ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclient.18.dylib
 ```
+...although bear in mind that your 'libmysqlclient' file may have a different version number (you can find out using tab command completion).
 
 If it's genome related, make sure your genome FASTAs are in a BLAST friendly format. Any more questions, drop me a line.
