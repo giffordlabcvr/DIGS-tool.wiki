@@ -14,7 +14,7 @@
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
 - [Background](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
-- [Database-integrated genome screening - overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
+- [DIGS overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Creating a target genome directory](https://github.com/robjgiff/DIGS-tool/wiki/Creating-a-target-genome-directory)
 - [[Creating a reference sequence library & selecting probes]]
 - [[Setting up a control file and executing BLAST screening]]
