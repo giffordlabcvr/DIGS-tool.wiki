@@ -3,8 +3,10 @@
 The list below breaks down the steps involved in moving from program set-up to active screening. 
 
 ```
-  1. Install programs and configure programs 
+  1. Install and configure DIGS 
 
+     - Download the DIGS tool
+     - Install PERL, BLAST, and MySQL
      - Set $DIGS_HOME and $DIGS_GENOMES environment variables
      - Install Perl DBI.pm if not installed
      - Create a MySQL user for DIGS
