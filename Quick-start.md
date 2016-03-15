@@ -28,4 +28,4 @@ Step 1 and its sub-components are one-offs associated with initial set-up of the
 
 Steps 2-3 refer to the set-up of an individual DIGS screen, and will need to be repeated for each distinct screen.
 
-Steps 4-6 encapsulate the actual DIGS process. Step 5 can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Step 6 is optional, but since many DIGS projects are heuristic in nature, they commonly require iteration.
+Steps 4-6 encapsulate the actual DIGS process. Step 5 can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Step 6 is optional, but many DIGS projects are heuristic in nature, and these will commonly require iteration.
