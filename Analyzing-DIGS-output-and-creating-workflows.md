@@ -4,7 +4,6 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 
 [[images/ScreeningDBschema.png]]
 
-
 | **Field** | **Type** | **Description** |
 |---|---|---|
 | **Status table** |  | Documents which BLAST searches have been performed |
@@ -18,7 +17,6 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 | Version | VARCHAR | Version details of the genome file that was BLAST searched |
 | Target_name | VARCHAR | Name of genome file that was BLAST searched |
 | Timestamp | | TIMESTAMP | Timestamp of the table entry |
-
 | **BLAST results table** |  | Captures results of 1st BLAST search | 
 | Record_ID | INT | Automatically incremented primary key |
 | Organism | VARCHAR | Organism name (Latin binomial) |
