@@ -8,7 +8,7 @@
   - <i> [BLAST](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) </i> 
   - <i> [MySQL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) </i> 
 - [MySQL GUI client](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
-- [Quick start overview](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
+- [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Macintosh DBI installation](https://github.com/robjgiff/DIGS-tool/wiki/Mac-DBI)
 
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
