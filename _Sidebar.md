@@ -12,6 +12,6 @@
 - [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Genome data](https://github.com/robjgiff/DIGS-tool/wiki/Creating-a-target-genome-directory)
 - [Reference and probes](https://github.com/robjgiff/DIGS-tool/wiki/Reference-sequences-and-probes)
-- [The DIGS control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
-- [The DIGS screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
+- [Control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
+- [Screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
