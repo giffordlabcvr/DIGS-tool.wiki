@@ -8,7 +8,7 @@ BLAST takes a sequence as query input, and efficiently searches target databases
 
 [[images/ExploringGenomicLandscape.png]]
 
-The figure above illustrates the general principles of screening-based approaches to exploring genomic 'dark matter', drawing a comparison between the approaches by contemporary scientists to explore genomic diversity, and those used by explorers and naturalists to characterize biological diversity in unfamiliar lands. 
+The figure above illustrates the general principles of screening-based approaches to exploring genomic 'dark matter', drawing a comparison with approaches used in the past to characterize biological diversity. 
 
 **Why use the DIGS tool?**
 
