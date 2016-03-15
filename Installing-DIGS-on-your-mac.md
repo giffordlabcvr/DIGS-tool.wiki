@@ -126,6 +126,14 @@ pc231-222:~ tristandennis$ pipeline.pl -h
 
 First, install your environment variables. You can keep DIGS and your genomes directory anywhere you like (I keep them in Home), but you need to set the environment variables to reflect this.
 
+```
+export PATH="${PATH}:/Path_to_/DIGS/"
+export DIGS_HOME=/Path_to_/DIGS/          
+
+export PATH="${PATH}:/Path_to/Genomes/"
+export DIGS_GENOMES=/Path_to/Genomes/
+```
+
 
 Now you need to create your screening database, so first run as follows:
 
