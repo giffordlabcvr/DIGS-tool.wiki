@@ -34,7 +34,33 @@ The DIGS framework uses a MySQL screening database to capture data from bidirect
 | Query_start | INT | 5’ (start) position of the BLAST hit within the probe sequence |
 | Query_end | INT | 3’ (end) position of the BLAST hit within the probe sequence |
 | Timestamp | TIMESTAMP | Timestamp of the table entry |
-
+| Extracted table |  | Contains extracted sequences from 1st BLAST, and results of 2nd BLAST |
+| Record_ID | INT | Automatically incremented primary key |
+| BLAST_ID | INT | Record_ID of this hit in the BLAST_results table |
+| Organism | VARCHAR | Organism name (Latin binomial) |
+| Data_type | VARCHAR | Genome data type |
+| Version | VARCHAR | Genome build version details |
+| Target_name | VARCHAR | Name of genome data file containing BLAST hit |
+| Scaffold | VARCHAR | Name of scaffold/contig/chromosome containing BLAST hit |
+| Extract_start | INT | Start position of extracted sequence |
+| Extract_end | INT | End position of extracted sequence |
+| Sequence length | INT | Length of the extracted sequence |
+| Sequence | TEXT | Text string of the extracted sequence | 
+| Assigned_name | VARCHAR | Name of the best matching reference sequence from 2nd BLAST |
+| Assigned_gene | VARCHAR | Gene annotation of the best matching reference sequence from 2nd BLAST |
+| Bit_score | FLOAT | Bit score of the BLAST hit |
+| Identity | FLOAT | Percentage identity of BLAST hit | 
+| Coeff_e_value | FLOAT | Coefficient of the expect (e) value for the BLAST hit |
+| Exp_e_value | INT | Exponent (base e) of the expect (e) value for the BLAST hit |
+| Align_len | INT | Length of the BLAST hit alignment |
+| Mismatches | INT | Number of mismatches in the BLAST hit alignment |
+| Gap_openings | INT | Number of gap openings in the BLAST hit alignment |
+| Orientation | ENUM | Orientation of the BLAST hit relative to the probe |
+| Subject_start | INT | 5’ (start) position of BLAST hit within the reference sequence |
+| Subject_end | INT | 3’ (end) position of BLAST hit within the reference sequence |
+| Query_start | INT | 5’ (start) position of the BLAST hit within the probe sequence |
+| Query_end | INT | 3’ (end) position of the BLAST hit within the probe sequence |
+| Timestamp | TIMESTAMP | Timestamp of the table entry |
 
 Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries. It may take several attempts to configure a pipeline to work to the intended purpose.  The pipeline.pl script contains utility functions for flushing and deleting databases. Execute pipeline.pl as follows to flush data in the screening database specified in a control file.
 
