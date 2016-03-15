@@ -4,7 +4,7 @@
 
 - [DIGS tool components](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
-- [Mac installation](https://github.com/robjgiff/DIGS-tool/wiki/Installing-DIGS-on-your-mac)
+- [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
 
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
