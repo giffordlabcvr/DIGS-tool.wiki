@@ -32,12 +32,12 @@ mysql -u root -p
 
 ...to see if it’s worked. The writer on the website prefers to use a different account to root to admin databases, don’t know why but if you agree, you can too. Log in to mysql and type.
 
+```
 mysql> grant all privileges on *.* to ‘your_username'@'localhost' identified by ‘your_password';
-
+```
 Now you need to install the perl module that interfaces the DIGS scripts with mysql. Start up CPAN (network of perl modules and content built into perl):  perl -MCPAN -e ‘shell’ . It may ask if you’re ready for manual installation. You can configure if you want but I always hit ‘no’, so it will do it automatically.
 
 In the CPAN> prompt, type the following:
-
 
 ```
 cpan> get DBI
@@ -67,7 +67,6 @@ Now it’s time to use the developer tools you downloaded.
 make
 make test
 sudo make install
-
 ```
 
 The test may say it fails. Ignore this and if it becomes and issue later we can come back to it.
@@ -81,26 +80,35 @@ Next step is to get your genome. Again, up to you where you put it (I also keep 
 
 You now need to set environment variables for DIGS home and the genome directories- for more info try: http://www.codecoffee.com/tipsforlinux/articles/030.html - should look something like this in your .profile, replacing my file paths with yours.
 
+```
 export PATH="${PATH}:/Users/tristandennis/DIGS/"
 export DIGS_HOME=/Users/tristandennis/DIGS/          
 
 export PATH="${PATH}:/Users/tristandennis/Genomes/"
 export DIGS_GENOMES=/Users/tristandennis/Genomes/
+```
 
 Restart terminal and try to find them by typing $ and hitting tab until you get a list of available environment variables:
 
+```
 $DIGS_GENOMES 
 $DIGS_HOME 
+```
 
- Should be there.
+...should be there.
 
 Try navigating to them by cd’ing into them from the command line - you should be able to tab complete and enter the directories.
 
 Next step is to set up your screen. You will need a files of reference and probe sequences (in FASTA), and a control file. I’ve attached sample files for you to check out. Manual’s got more info too. Any more questions just hit me up.
 
-Once your files are in order, navigate to DIGS directory and check to see if pipeline.pl (the main DIGS script) works - ./pipeline.pl -h
+Once your files are in order, navigate to DIGS directory and check to see if pipeline.pl (the main DIGS script) works. Executing:
+
+```
+./pipeline.pl -h
+```
 
 Should give you this:
+
 ```
 pc231-222:~ tristandennis$ pipeline.pl -h
 
