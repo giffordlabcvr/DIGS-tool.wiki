@@ -83,7 +83,7 @@ make test
 sudo make install
 ```
 
-The test may say it fails. Ignore this and if it becomes and issue later we can come back to it.
+The test may say it fails. Ignore this for now - if it becomes an issue later we will come back to it.
 
 
 ################
