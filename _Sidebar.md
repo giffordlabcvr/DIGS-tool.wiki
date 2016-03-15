@@ -2,7 +2,7 @@
 
 **[[Installation and Setup]]**
 
-- [Setting up for DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
+- [Prerequisites](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Macintosh DBI issues](https://github.com/robjgiff/DIGS-tool/wiki/Mac-DBI)
 
