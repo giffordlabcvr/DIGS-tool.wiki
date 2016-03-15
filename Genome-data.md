@@ -4,14 +4,13 @@ The DIGS tool is designed for use with locally stored, FASTA formatted sequence 
 
 The top two directory levels can be named anything. However, the bottom three levels should contain directories with names pertaining to the organism name (Latin binomial with underscore – e.g. Homo_sapiens), data type and version of the sequence data files they contain*.
 
-The pipeline.pl script includes an option to automatically format target FASTA files for use with BLAST+ when executed (note that these files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta). To run this utility, execute the pipeline.pl script as follows:
+BLAST requires that FASTA files are indexed for similarity searches using the 'makeblastdb' program that is distributed with the BLAST+ package. This can be time-consuming when screening many separate files. The pipeline.pl script includes an option to automatically format target FASTA files for use with BLAST+ (note that for this to work, these files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta). To run this utility, execute the pipeline.pl script as follows:
 
 ```
 ./pipeline –m=7
 ```
 
-Users seeking more control over the process may choose to format files manually using the makeblastdb program that is distributed with the BLAST+ package.
-
+Users seeking more control over the process may choose to format files manually using the 'makeblastdb' program.
 **Structure of the target genomes directory**
 
 &nbsp;
