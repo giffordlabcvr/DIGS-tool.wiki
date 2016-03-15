@@ -3,7 +3,7 @@
 **[[Installation and Setup]]**
 
 - [Downloading the DIGS tool](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
-- [Prerequisites: PERL, BLAST and MySQL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
+- [Prerequisites](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
   - <i> [PERL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) </i> 
   - <i> [BLAST](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) </i> 
   - <i> [MySQL](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup) </i> 
