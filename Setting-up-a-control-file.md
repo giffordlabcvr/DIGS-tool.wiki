@@ -27,12 +27,12 @@ ENDBLOCK;
 
 **SCREENDB block**
 
-Block used to define the DB connection details. These include the name of the screening database, and three parameters for connecting to MySQL; (i) server, (ii) user and (iii) password. The user should have CREATE, DROP, SELECT, ALTER, and DELETE privileges
+Block used to define the DB connection details. These include the name of the screening database, and three parameters for connecting to MySQL; (i) server, (ii) user and (iii) password. Note that the user should have CREATE, DROP, SELECT, ALTER, and DELETE privileges
 
 
 **SCREENSETS block**
 
-This bock is used to set parameters for bidirectional BLAST. These include the paths to probe and reference libraries, thresholds for BLAST significance, and settings for consolidating multiple BLAST hits into single hits (see below). 
+This block is used to set paths and parameters for BLAST-based screening. These include the paths to probe and reference libraries, and thresholds for BLAST significance. 
 
 BLAST emphasizes local sequence similarity, and will often fragment a matching region of sequence into several contiguous hits. In addition, searches using similar probes will often result in redundant BLAST hits.  The DIGS tool can be configured to deal with these contingencies using settings in the ‘SCREENSETS’ block that determine how DIGS deals with overlapping and contiguous hits.
 
@@ -40,8 +40,8 @@ The most straightforward option is to ignore redundancy and capture every hit (r
 
 In cases where one or more probe sequences share sequence similarity, set the redundancy_mode variable to 2 or 3. 
 
-•	Mode 2: hits to probes that have the same gene name considered equivalent. 
-•	Mode 3, only hits arising from the same probe will be considered equivalent 
+- Mode 2: hits to probes that have the same gene name considered equivalent. 
+- Mode 3, only hits arising from the same probe will be considered equivalent 
 
 These redundancy modes allow hits to be improved by subsequent overlapping matches to the same region, contiguous hits to be consolidated into larger, more representative matches (see Figure 4). If using either one of these redundancy modes, it is also necessary to define rules/limits for how DIGS determines if a pair of adjacent/overlapping hits indicate one larger match, or two separate, but adjacent matches (e.g. a tandem repeat - see Figure 4.
 
