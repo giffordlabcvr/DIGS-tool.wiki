@@ -1,6 +1,6 @@
 *2.6.1  The DIGS screening database*
 
-The DIGS framework uses a MySQL screening database to capture data from bidirectional BLAST. The screening database schema is summarized below.
+The DIGS framework uses a MySQL screening database to capture data from bidirectional BLAST. The screening database schema is summarized in the figure and table below.
 
 [[images/ScreeningDBschema.png]]
 
