@@ -21,7 +21,7 @@ Then, add the following line to your .profile file:
 ```
 export PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin:$PATH"
 ```
-This sets a default path to the mysql directories so you can use mysql more easily.  **NOTE** - after making changes to your .profile, you need to either restart the terminal session, or execute the file using the 'source' command:
+This sets a default path to the mysql directories so you can use mysql more easily.  **NOTE** - after making changes to your '.profile' file, you need to either restart the terminal session, or execute the file using the 'source' command:
 
 ```
 source .profile
