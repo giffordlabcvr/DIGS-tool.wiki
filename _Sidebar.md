@@ -4,7 +4,7 @@
 
 - [Prerequisites](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
-- [Macintosh DBI issues](https://github.com/robjgiff/DIGS-tool/wiki/Mac-DBI)
+- [Mac installation](https://github.com/robjgiff/DIGS-tool/wiki/Mac-DBI)
 
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
