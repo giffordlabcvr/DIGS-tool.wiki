@@ -10,7 +10,12 @@ So the prerequisites are:
 
 3. Perl (inc. the DBI and DBD database interface packages). Perl should be installed on your mac by default - check by typing perl -v in terminal.
 
-4. Mac developer tools. These weren’t installed on my computer, but you may have them. (The make commands in particular). If you don’t, type this in to terminal: xcode-select —install  , this will install a basic developer toolkit that we need to get the software working. Should be around 130MB and takes a few mins to download and install.
+4. Mac developer tools. These weren’t installed on my computer, but you may have them. These are needed for the 'make' commands in particular. If you don’t have these installed, type this in to terminal: 
+
+```
+xcode-select —install
+```
+...this will install a basic developer toolkit that we need to get the software working. Should be around 130MB and takes a few mins to download and install.
 
 Once you’ve got these sorted, install MySQL. For the most part I followed the instructions on this webpage: http://bixsolutions.net/forum/thread-8.html
 
