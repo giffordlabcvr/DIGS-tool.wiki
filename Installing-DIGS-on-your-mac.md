@@ -92,14 +92,14 @@ So! You now have BLAST, MySQL and the correct PERL modules installed. Now, point
 
 Next step is to get your genome. Again, up to you where you put it (I also keep them in my home). Read the manual for info on how to create the correct directory structure, pretty straightforward.
 
-You now need to set environment variables for DIGS home and the genome directories- for more info try: http://www.codecoffee.com/tipsforlinux/articles/030.html - should look something like this in your .profile, replacing my file paths with yours.
+You now need to set environment variables for DIGS home and the genome directories- for more info try: http://www.codecoffee.com/tipsforlinux/articles/030.html - should look something like this in your .profile, replacing my file paths with yours. You can keep DIGS and your genomes directory anywhere you like (I keep them in Home), but you need to set the environment variables to reflect this.
 
 ```
-export PATH="${PATH}:/Users/tristandennis/DIGS/"
-export DIGS_HOME=/Users/tristandennis/DIGS/          
+export PATH="${PATH}:/Path_to_/DIGS/"
+export DIGS_HOME=/Path_to_/DIGS/          
 
-export PATH="${PATH}:/Users/tristandennis/Genomes/"
-export DIGS_GENOMES=/Users/tristandennis/Genomes/
+export PATH="${PATH}:/Path_to/Genomes/"
+export DIGS_GENOMES=/Path_to/Genomes/
 ```
 
 Restart terminal and try to find them by typing $ and hitting tab until you get a list of available environment variables:
@@ -137,18 +137,6 @@ pc231-222:~ tristandennis$ pipeline.pl -h
  -m=7  Format genome directory ($DIGS_GENOMES)
 
 ```
-
-First, install your environment variables. You can keep DIGS and your genomes directory anywhere you like (I keep them in Home), but you need to set the environment variables to reflect this.
-
-```
-export PATH="${PATH}:/Path_to_/DIGS/"
-export DIGS_HOME=/Path_to_/DIGS/          
-
-export PATH="${PATH}:/Path_to/Genomes/"
-export DIGS_GENOMES=/Path_to/Genomes/
-```
-
-
 Now you need to create your screening database, so first run as follows:
 
 ```
