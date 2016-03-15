@@ -1,10 +1,34 @@
-**2. 5  Creating a control file and executing screening**
+**2.5  Creating a control file and executing screening**
 
 
 The DIGS control file contains parameters for executing bidirectional BLAST and for retrieving sequence data from screening databases. 
 
 Control files are structured as NEXUS style blocks (defined below) delineated by START and ENDBLOCK tokens. An annotated example of a DIGS control file is shown in Figure 5.  Not all parameters will need to be defined for every screen. Preconfigured control files, with corresponding probe and reference sequence libraries, are provided with the DIGS tool distribution as worked examples (see section 3).  
 
+```
+Begin SCREENDB;
+    db_name=[your screening database name];
+    mysql_server=[localhost];
+    mysql_username=[your username];
+    mysql_password=[your password];
+ENDBLOCK;
+
+BEGIN SCREENSETS;
+    query_aa_fasta=[path to file with amino acid probes];
+    reference_aa_fasta=[path to file with amino acid references];
+    output_path=[path to output folder];
+    bit_score_min_tblastn=100;
+    seq_length_minimum=100;
+    redundancy_mode=2;
+    threadhit_probe_buffer=100;
+    threadhit_gap_buffer=100;
+    threadhit_max_gap=100;
+ENDBLOCK;
+
+BEGIN TARGETS;
+Mammals/Mus_musculus/complete/goldenpath_mm10  # Example path to a target genome
+ENDBLOCK;
+```
 
 *2.5.1  SCREENDB block*
 
