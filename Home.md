@@ -10,7 +10,7 @@ In **database-integrated genome-screening (DIGS)**, the output of sequence simil
 
 The DIGS tool provides a computational framework for implementing DIGS. The tool is written in [PERL](https://www.perl.org/). It uses the [Basic Local Alignment Search Tool (BLAST)](http://blast.ncbi.nlm.nih.gov/Blast.cgi) to perform sequence similarity searches, and the [MySQL](https://www.mysql.com/) RDBMS to capture results and track progress.
 
-I originally created the DIGS tool for my own research in the area of ‘[paleovirology](http://bioinformatics.cvr.ac.uk/paleovirology/site/html/posts/2013-04-15_what_is_paleovirology.html)’, and I have primarily used it to screen genome sequence databases for sequences derived from viruses. However, I expect it may have broader utility, and it has been developed with aim of saving others the effort of creating a similar system. 
+We originally created the DIGS tool for research in the area of ‘[paleovirology](http://bioinformatics.cvr.ac.uk/paleovirology/site/html/posts/2013-04-15_what_is_paleovirology.html)’, and have primarily used it to screen genome sequence databases for sequences derived from viruses. However, we expect it may have broader utility, and it has been developed with aim of saving others the effort of creating a similar system. 
 
 
 **DISCLAIMER**
