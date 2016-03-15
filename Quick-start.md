@@ -1,6 +1,6 @@
 **Quick start**
 
-The list below breaks down the steps involved in moving from program set-up to active screening. 
+Steps involved in installing and running DIGS
 
 ```
   1. Install and configure DIGS 
