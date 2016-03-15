@@ -28,7 +28,7 @@ So, download MySQL community server: https://dev.mysql.com/downloads/mysql/ (the
 Then, add this to your .profile: 
 
 ```
-PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin” 
+export PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin:$PATH"
 ```
 This sets a default path to the mysql directories so you can use mysql more easily.
 
