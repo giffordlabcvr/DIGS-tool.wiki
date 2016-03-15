@@ -10,8 +10,6 @@ BLAST requires that FASTA files are indexed for similarity searches using the 'm
 ./pipeline –m=7
 ```
 
-Users seeking more control over the process may prefer to format files manually using the 'makeblastdb' program.
-
 **Structure of the target genomes directory**
 
 &nbsp;
