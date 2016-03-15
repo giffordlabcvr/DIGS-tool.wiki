@@ -49,9 +49,7 @@ These redundancy modes allow hits to be improved by subsequent overlapping match
 
 **TARGETS block**
 
-The targets block should contains the paths to the target files in a directory hierarchy as shown on [this page](https://github.com/giffordlabcvr/DIGS-tool/wiki/Creating-a-target-genome-directory). The DIGS tools will include every FASTA file below the specified path as a target.
-
-For example, if only the top two levels are specified, as follows:
+The targets block should contains the paths to the target files in a directory hierarchy as shown on [this page](https://github.com/giffordlabcvr/DIGS-tool/wiki/Creating-a-target-genome-directory). The DIGS tools will include every FASTA file below the specified path as a target. For example, if only the top two levels are specified, as follows:
 
 ```
 BEGIN TARGETS;
@@ -59,5 +57,5 @@ Mammals/Mus_musculus/Homo_sapiens
 ENDBLOCK;
 ```
 
-All versions of the Homo sapiens genome stored under that path would be included. To screen an individual file, write the complete path to the file.
+...all versions of the Homo sapiens genome stored under that path would be included. To screen an individual file, write the complete path to the file.
 
