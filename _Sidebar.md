@@ -2,7 +2,7 @@
 
 **[[Installation and Setup]]**
 
-- [Prerequisites](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
+- [Components of the DIGS tool](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Mac installation](https://github.com/robjgiff/DIGS-tool/wiki/Installing-DIGS-on-your-mac)
 
