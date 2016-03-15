@@ -1,4 +1,4 @@
-The DIGS control file contains parameters and paths for DIGS. Control files are structured as NEXUS style blocks (defined below) delineated by BEGIN and ENDBLOCK tokens. An annotated example of a DIGS control file is shown below.  Note that not all parameters will need to be defined for every screen. 
+The DIGS control file contains parameters and paths for DIGS. Control files are structured as NEXUS style blocks  delineated by BEGIN and ENDBLOCK tokens. An annotated example of a DIGS control file is shown below.  Note that not all parameters will need to be defined for every screen. 
 
 ```
 Begin SCREENDB;
