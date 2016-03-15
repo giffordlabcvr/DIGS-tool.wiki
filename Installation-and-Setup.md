@@ -30,7 +30,7 @@ Information regarding the installation of MySQL on LINUX can be found [here](htt
 
 *1.2.4 MySQL GUI client*
 
-A MySQL client with a graphical user interface (GUI) to is useful for interacting with the MySQL databases created in the DIGS framework.  ‘e.g. Sequel Pro’:  http://www.sequelpro.com/
+A MySQL client with a graphical user interface (GUI) - e.g. [Sequel Pro](http://www.sequelpro.com) - is a useful tool for interacting with screening databases. 
 
 
 
