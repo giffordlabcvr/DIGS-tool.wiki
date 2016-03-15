@@ -18,9 +18,19 @@ So, download MySQL community server: https://dev.mysql.com/downloads/mysql/ (the
 
 Then, add this to your .profile: PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin” . This sets a default path to the mysql directories so you can use mysql more easily.
 
-Now, to create your username and password. mysqladmin -u root password NEW_ROOT_PASSWORD. 
+Now, to create your username and password. 
 
-Now log in to mysql: mysql -u root -p to see if it’s worked. The writer on the website prefers to use a different account to root to admin databases, don’t know why but if you agree, you can too. Log in to mysql and type.
+```
+mysqladmin -u root password NEW_ROOT_PASSWORD. 
+```
+
+Now log in to mysql: 
+
+```
+mysql -u root -p
+```
+
+...to see if it’s worked. The writer on the website prefers to use a different account to root to admin databases, don’t know why but if you agree, you can too. Log in to mysql and type.
 
 mysql> grant all privileges on *.* to ‘your_username'@'localhost' identified by ‘your_password';
 
@@ -28,25 +38,37 @@ Now you need to install the perl module that interfaces the DIGS scripts with my
 
 In the CPAN> prompt, type the following:
 
+
+```
 cpan> get DBI
 cpan> get DBD::mysql
 cpan> exit
+```
 
 This will retrieve the packages. Now ctl-C out of CPAN and install your packages:
 
+```
 sudo perl -MCPAN -e 'install DBI'
+```
 
 Sudo (the superuser) affords admin privileges, and you’ll need to type in the password associated with the admin user (you, I’m guessing). It should then install fine, and you’ll get an error message at the end if not.
 
 This is where the faff begins :) We’ve had mixed results with this step, but always got it work in the end. You need to build the DBD module yourself so it configures to your database settings. cd into the cpan directories: cd ~/.cpan/build and ls to find the dbd package. Mine looks like this: DBD-mysql-4.033-9Z3F8k
 
-Type perl Makefile.PL --testuser=‘your_mysql_username' --testpassword='YOUR_PASSWORD'
+Type:
+
+```
+perl Makefile.PL --testuser=‘your_mysql_username' --testpassword='YOUR_PASSWORD'
+```
 
 Now it’s time to use the developer tools you downloaded. 
 
+```
 make
 make test
 sudo make install
+
+```
 
 The test may say it fails. Ignore this and if it becomes and issue later we can come back to it.
 
