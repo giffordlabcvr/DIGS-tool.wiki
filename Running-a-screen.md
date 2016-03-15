@@ -10,7 +10,15 @@ Once the screening database is successfully created, a screen can be executed as
 ```
 
 
-Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries. It may take several attempts to configure a pipeline to work to the intended purpose.  The pipeline.pl script contains utility functions for flushing and deleting databases. Execute pipeline.pl as follows to flush data in the screening database specified in a control file.
+Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries. It may take several attempts to configure a pipeline to work to the intended purpose.
+
+For example, a screen may lead to the creation of a more refined reference sequence library, that incorporates a finer-grained classification of reference sequences, or includes novel references identified through the first round of screening. To update the contents of the Extracted table to reflect updates in the reference library, execute the pipeline.pl script as follows.
+
+```
+./pipeline –m=3 –i=[path to control file]
+```
+
+The pipeline.pl script can also be used to 'flush' (empty/reset) and delete databases. Execute pipeline.pl as follows to flush data a screening database.
 
 ```
 ./pipeline –m=4 –i=[path to control file]
