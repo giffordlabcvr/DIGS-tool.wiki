@@ -1,6 +1,6 @@
 **Tristan's guide to installing the DIGS tool on Mac**
 
-Homebrew’s really useful for installing packages - it does it automatically so you don’t have to fiddle around. It’s got quite a lot of useful stuff for science too.
+[Homebrew](http://brew.sh/) is really useful for installing packages - it does it automatically so you don’t have to fiddle around. It’s got quite a lot of useful stuff for science too.
 
 So the prerequisites are:
 
