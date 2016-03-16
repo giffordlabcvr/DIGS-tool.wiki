@@ -28,4 +28,4 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
 
 **Steps 2-3** refer to the set-up of individual DIGS projects, and will need to be repeated for each distinct screen.
 
-**Steps 4-6** encapsulate the actual DIGS process. Step 5 can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Step 6 is optional, but many DIGS projects are heuristic in nature, and these will commonly require iteration.
+**Steps 4-6** encapsulate the actual DIGS process. **Step 5** can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). **Step 6** is optional, but many DIGS projects are heuristic in nature, and these will commonly require iteration.
