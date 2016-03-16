@@ -4,7 +4,7 @@ Download the DIGS tool from the main [DIGS-tool project page](http://giffordlabc
 
 The DIGS tool makes use of three preexisting technologies: the [Perl](https://www.perl.org/) programming language, the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system (RDBMS). The tool can be installed on any system that runs these programs. Do bear in mind, however, that some details may vary across platforms.
 
-Installing DIGS on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [‘Terminal’](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [‘SequelPro’](http://sequelpro.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
+Installing the DIGS tool on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [‘Terminal’](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [‘SequelPro’](http://sequelpro.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
 
 An ideal computing environment for installing the DIGS tool is a shared LINUX server that has BLAST, PERL and MySQL installed. Some consideration should be given to disk space and processing capacity in relation to the size of the intended screen (i.e. in terms of the anticipated number of BLAST searches and the size of the target sequence databases).
 
