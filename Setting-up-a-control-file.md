@@ -51,9 +51,9 @@ The targets block should contains the paths to the target files in a directory h
 
 ```
 BEGIN TARGETS;
-Mammals/Mus_musculus/Homo_sapiens
+Mammals/
 ENDBLOCK;
 ```
 
-...all versions of the Homo sapiens genome stored under that path would be included. To screen an individual file, write the complete path to the file.
+...all types and versions of all genomes stored under the path '$DIGS_GENOMES/Mammals' would be included in the screen. To target a screen to an individual file, write the complete path to that file.
 
