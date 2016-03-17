@@ -32,7 +32,7 @@ The screening database schema is summarized below.
 | Data_type | VARCHAR | Data type of the genome file that was BLAST searched |
 | Version | VARCHAR | Version details of the genome file that was BLAST searched |
 | Target_name | VARCHAR | Name of genome file that was BLAST searched |
-| Timestamp | | TIMESTAMP | Timestamp of the table entry |
+| Timestamp | TIMESTAMP | | Timestamp of the table entry |
 | **BLAST results table** |  | Captures results of 1st BLAST search | 
 | Record_ID | INT | Automatically incremented primary key |
 | Organism | VARCHAR | Organism name (Latin binomial) |
