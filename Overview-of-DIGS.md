@@ -10,7 +10,10 @@ The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast
 
 **DIGS workflows**
 	
-The DIGS tool is designed to support exploratory, comparative analyses of genomes. These projects have a fundamentally heuristic nature, and consequently will commonly require iteration. An iterative DIGS workflow can be conceptually divided into two stages. In the first stage, paired BLAST screening is performed are performed. In the second, information recovered via screening  is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). Information recovered in stage two can then be incorporated into reference libraries and/or screening databases, and used to perform more powerful screens. 
+The DIGS tool is designed to support exploratory, comparative analyses of genomes. These projects have a fundamentally heuristic nature, and consequently will commonly require iteration. An iterative DIGS workflow can be conceptually divided into two stages. In the first stage, paired BLAST screening is performed are performed. In the second, information recovered via screening  is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). After further characterization in line with the objectives of the investigation, new information can  be incorporated into reference libraries and/or screening databases, and used to perform more powerful screens. 
 
+In the EVE-based example shown below, characterization entails inferring the evolutionary relationship of novel EVEs to exogenous viruses and to previously characterized EVEs. Once novel EVEs are characterized, they are incorporated into the reference library. The framework can be now be updated to reflect these changes, with newly characterized sequences included as references and (optionally) as probes. 
+
+The overall procedure can henceforth be reconfigured and reiterated as required, and can also be be elaborated, both by incorporating additional information into ancillary database tables (e.g. describing characteristics of the species whose genomes are being screened, or of the reference sequences being used in screening), and by developing project specific analysis modules.
 
 
