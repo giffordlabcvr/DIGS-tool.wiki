@@ -1,4 +1,4 @@
-**Genome screening in silico **
+**Database-Integrated Genome Screening**
 
 Similarity searches enable researchers to survey the immense landscape of sequence diversity and selectively recover similar – thus potentially related – sequences. The Basic Local Alignment Search Tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi))takes a sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
 
