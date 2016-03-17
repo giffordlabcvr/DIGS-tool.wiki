@@ -4,7 +4,7 @@ Similarity searches enable researchers to survey the immense landscape of sequen
 
 The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)) to perform sequence similarity searches. BLAST takes a nucleotide or polypeptide sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
 
-**Paired BLAST**. 
+**Use of 'paired BLAST' in DIGS** 
 
 [[images/DIGS-screen.png]]
 
