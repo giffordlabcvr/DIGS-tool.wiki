@@ -10,7 +10,7 @@ The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast
 
 **DIGS workflows**
 	
-The DIGS workflow can be conceptually divided into two stages. In the first stage, one or more paired BLAST screens are performed. In the second stage, information recovered via screening  is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). 
+The DIGS tool is designed to support exploratory, comparative analyses of genomes. These projects have a fundamentally heuristic nature, and consequently will commonly require iteration. An iterative DIGS workflow can be conceptually divided into two stages. In the first stage, paired BLAST screening is performed are performed. In the second, information recovered via screening  is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). Information recovered in stage two can then be incorporated into reference libraries and/or screening databases, and used to perform more powerful screens. 
 
 
 
