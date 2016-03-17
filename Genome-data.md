@@ -4,10 +4,7 @@ The DIGS tool is designed for use with locally stored, FASTA formatted sequence 
 
 The top two directory levels can be named anything. However, the bottom three levels should contain directories with names pertaining to the organism name (Latin binomial with underscore – e.g. Homo_sapiens), data type and version of the sequence data files they contain*.
 
-
 **Structure of the target genomes directory**
-
-&nbsp;
 
 [[images/TargetFileDirectory.png]]
 
