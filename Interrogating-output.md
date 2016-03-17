@@ -10,7 +10,7 @@ FROM Extracted
 GROUP BY Assigned_name
 ORDER BY Number DESC;
 ```
-This command should produce output similar to that shown below:
+This command, when entered into a MySQL client, should produce output similar to that shown below:
 ```
 +---------------+--------+
 | Assigned_name | Number |
