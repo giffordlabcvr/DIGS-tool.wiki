@@ -5,11 +5,25 @@ DIGS expedites the interrogation of data derived from BLAST-based screening. Dat
 The example below shows one way in which the output of DIGS can be summarized using SQL.
 
 ```
-SELECT DISTINCT Organism, Assigned_name, Assigned_gene, COUNT(*) AS Number 
+SELECT DISTINCT Assigned_name, COUNT(*) AS Number 
 FROM Extracted 
-GROUP BY Organism, Assigned_name, Assigned_gene
-ORDER BY Assigned_name, Number DESC;
-SELECT Record_ID, Sequence FROM Extracted
+GROUP BY Assigned_name
+ORDER BY Number DESC;
+```
+This command should produce output similar to that shown below:
+```
++---------------+--------+
+| Assigned_name | Number |
++---------------+--------+
+| BDV           |    156 |
+| MARV          |     80 |
+| Caprine_AAV   |     42 |
+| Avian_AAV     |     10 |
+| Bovine_AAV    |      8 |
+| AAV2          |      6 |
+| AMDV          |      4 |
++---------------+--------+
+7 rows in set (0.00 sec)
 ```
 
 **Analyzing DIGS output in external applications**
