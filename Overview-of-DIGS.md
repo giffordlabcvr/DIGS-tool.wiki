@@ -12,10 +12,9 @@ The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast
 	
 The DIGS tool is designed to support exploratory, comparative analyses of genomes. These projects have a fundamentally heuristic nature, and consequently will commonly require iteration. An iterative DIGS workflow can be conceptually divided into two stages. In the first stage, paired BLAST screening is performed. In the second, information recovered via screening is examined using the screening database (i.e. using structured query language (SQL)) or external applications (e.g. phylogenetic packages, statistical analysis software). Following this characterization, new information can be incorporated into reference libraries and/or screening databases, and used to perform a more powerful or precisely-targeted screen in the next iteration. 
 
-In the [endogenous viral element (EVE)](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001191)-based example shown below, characterization entails inferring the evolutionary relationships of newly identified EVEs to exogenous viruses and to previously characterized EVEs. Once novel EVEs have been characterized in this way, they are incorporated into the reference library. In the next iteration, the project will be updated to reflect these changes, with newly characterized sequences included as references and (optionally) as probes. 
-
 [[images/EVE-example.png]]
 
-The overall procedure can henceforth be reconfigured and reiterated as required, and can also be be elaborated, both by incorporating additional information into ancillary database tables (e.g. describing characteristics of the species whose genomes are being screened, or of the reference sequences being used in screening), and by developing project specific analysis modules.
+In the [endogenous viral element (EVE)](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1001191)-based example shown above, characterization entails inferring the evolutionary relationships of newly identified EVEs to exogenous viruses and to previously characterized EVEs. Once novel EVEs have been characterized in this way, they are incorporated into the reference library. In the next iteration, the project will be updated to reflect these changes, with newly characterized sequences included as references and (optionally) as probes. 
+
 
 
