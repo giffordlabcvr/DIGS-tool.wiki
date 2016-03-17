@@ -2,8 +2,6 @@
 
 DNA sequencing has advanced dramatically over recent years, leading to exponential increases in the volume of sequence data available for analysis. There are consequently unprecedented opportunities to generate new discoveries by mining these data *in silico*. One way that genome data can be mined is by using 'sequence similarity search' tools in combination with strategically chosen reference datasets. Comparative, bioinformatic analysis of sequences recovered using these approaches can drive discovery and provide far-reaching insights into biological phenomena.
 
-Similarity searches - such as those implemented in the Basic Local Alignment Search Tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)) enable researchers to survey the immense landscape of sequence diversity and selectively recover similar – thus potentially related – sequences.
-
 **Using sequence similarity searches and strategically chosen reference datasets to explore the genomic landscape.**
 
 [[images/ExploringGenomicLandscape.png]]
