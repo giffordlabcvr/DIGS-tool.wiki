@@ -6,7 +6,7 @@ Installing the DIGS tool on your Mac PC can be a convenient way to perform scree
 
 So the prerequisites are:
 
-1. BLAST, for the searches. Install this using homebrew if you’re inclined. If not, be sure that the directory containing your BLAST executables is in your path in .profile.
+1. BLAST, for the searches. Install this using homebrew if you’re inclined. If not, be sure that the directory containing your BLAST executables is in your path in your ['.profile'](http://www.theunixschool.com/2011/07/what-is-profile-file.html) file (note this may be called .bash_profile, or something else, depending on which shell you are using).
 
 2. MySQL plus a client. I use Sequel Pro (http://www.sequelpro.com/), but that’s up to you. SQL is pretty easy to learn, and the manual (attached PDF) has some basic commands. Codeacademy provides quite a useful tutorial for SQL general use - it’s free and very user friendly: https://www.codecademy.com/learn/learn-sql. This is a database management system where your data will be stored for you to retrieve and manipulate.
 
