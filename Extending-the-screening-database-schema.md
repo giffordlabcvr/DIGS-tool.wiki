@@ -1,4 +1,4 @@
-The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. In the example below, we upload a table that includes detailed taxonomy of sequences included in the reference library.
+The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. In the example below, we upload a table that includes detailed taxonomy of sequences included in the reference library. First, execute the pipeline.pl script using an control file and the '-m=6' option.
 
 ```
 rob$ ./pipeline.pl -i=ctl/eves.ctl -m=6
@@ -18,6 +18,36 @@ rob$ ./pipeline.pl -i=ctl/eves.ctl -m=6
 
 	 Please enter the path to the file with the table data and column headings
 
-	 : 
+	 : projects/EVES/All_EVE_references.txt
+
+
+	 The following column headers (i.e. table fields) were obtained
+
+		 Column 1: 'Superfamily'
+		 Column 2: 'State'
+		 Column 3: 'Family'
+		 Column 4: 'Genus'
+		 Column 5: 'Name'
+		 Column 6: 'Gene'
+
+	 Is this correct? (y/n): y
+
+		 1. Create new ancillary table
+		 2. Append data to existing ancillary table
+		 3. Flush existing ancillary table and upload fresh data
+		 4. Drop an ancillary table
+
+	 Choose an option (1/2/3/4): 1
+
+	 What is the name of the new table? : EVE_data
+
+	 Creating ancillary table 'EVE_data' in EVEs screening database
+	 Row count 1: uploading value 'Mononegavirales' to field 'Superfamily'
+	 Row count 1: uploading value 'Exogenous' to field 'State'
+	 Row count 1: uploading value 'Bornavirus' to field 'Family'
+	 Row count 1: uploading value 'Bornavirus' to field 'Genus'
+	 Row count 2: uploading value 'ABV' to field 'Name'
+	 Row count 2: uploading value 'M' to field 'Gene'
+         ...
 ```
 
