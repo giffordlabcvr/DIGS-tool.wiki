@@ -1,4 +1,8 @@
-The DIGS tool incorporates a variety of features designed to expedite the interrogation of data derived from BLAST-based screening.
+DIGS expedites the interrogation of data derived from BLAST-based screening. Data can be interrogated within the framework of the DIGS tool (i.e. by using structured query language (SQL)), or exported to external applications and examined therein.
+
+**Using SQL to interrogate DIGS output**
+
+The example below shows one way in which the output of DIGS can be summarized using SQL.
 
 ```
 SELECT DISTINCT Organism, Assigned_name, Assigned_gene, COUNT(*) AS Number 
