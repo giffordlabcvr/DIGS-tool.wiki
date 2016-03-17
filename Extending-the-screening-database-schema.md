@@ -50,4 +50,11 @@ rob$ ./pipeline.pl -i=ctl/eves.ctl -m=6
 	 Row count 2: uploading value 'M' to field 'Gene'
          ...
 ```
+This allows us to execute an SQL query that summarises hits based on data in the new table, for example:
 
+```
+SELECT Genus, COUNT(*) AS Number 
+FROM Extracted, EVE_data
+WHERE Extracted.Assigned_name = EVE_data.name
+GROUP BY Genus
+```
