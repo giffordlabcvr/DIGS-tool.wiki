@@ -34,7 +34,7 @@ Block used to define the DB connection details. These include the name of the sc
 
 **SCREENSETS block**
 
-This block is used to set paths and parameters for BLAST-based screening. These include the paths to probe and reference libraries, and thresholds for BLAST significance. 
+This block is used to set paths and parameters for BLAST-based screening. These include the paths to probe and reference libraries, and thresholds for BLAST significance. See [here](https://github.com/giffordlabcvr/DIGS-tool/wiki/Appendices) for a complete description of the parameters that can be specified in this block.
 
 **TARGETS block**
 
