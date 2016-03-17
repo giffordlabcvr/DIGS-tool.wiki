@@ -4,9 +4,11 @@ Similarity searches enable researchers to survey the immense landscape of sequen
 
 The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)) to perform sequence similarity searches. BLAST takes a nucleotide or polypeptide sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
 
+**'Paired BLAST' screening**. 
+
 [[images/DIGS-screen.png]]
 
-**Screening based on 'paired BLAST'**. The DIGS tool utilizes a screening approach based on two rounds of BLAST, a strategy we refer to here as 'paired BLAST'. In the first round, query sequences selected from the reference sequence library (the 'probes') are used to search target databases. In the second, sequence ‘hits’ identified by screening are extracted from genomes and assigned a genotype by BLAST comparison to the reference sequence set. This second step is included because probe sequences may cross-match to a wide range of homologous sequences in the initial BLAST screen. For example, consider a gene that has two paralogs, ‘X’ and ‘Y’.  Screening with a probe of type X may yield hits to both X and Y. Comparing each of these ‘hits’ to a library of representative reference sequences in the second BLAST step allows users to discriminate between which hits are more like X’s and which are more like Y’s.
+The DIGS tool utilizes a screening approach based on two rounds of BLAST, a strategy we refer to here as 'paired BLAST'. In the first round, query sequences selected from the reference sequence library (the 'probes') are used to search target databases. In the second, sequence ‘hits’ identified by screening are extracted from genomes and assigned a genotype by BLAST comparison to the reference sequence set. This second step is included because probe sequences may cross-match to a wide range of homologous sequences in the initial BLAST screen. For example, consider a gene that has two paralogs, ‘X’ and ‘Y’.  Screening with a probe of type X may yield hits to both X and Y. Comparing each of these ‘hits’ to a library of representative reference sequences in the second BLAST step allows users to discriminate between which hits are more like X’s and which are more like Y’s.
 
 **DIGS workflows**
 	
