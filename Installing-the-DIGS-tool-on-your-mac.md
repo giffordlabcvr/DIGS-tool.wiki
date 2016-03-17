@@ -1,5 +1,7 @@
 **Tristan's guide to installing the DIGS tool on Mac**
 
+Installing the DIGS tool on your Mac PC can be a convenient way to perform screens without the need for a network connection. Do bear in mind that you'll need to keep local copies of all the genomes you plan to screen, which may eat up a fair amount of disk space.  
+
 [Homebrew](http://brew.sh/) is really useful for installing packages - it does it automatically so you don’t have to fiddle around. It’s got quite a lot of useful stuff for science too.
 
 So the prerequisites are:
