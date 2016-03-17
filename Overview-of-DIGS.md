@@ -7,3 +7,10 @@ The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast
 [[images/DIGS-screen.png]]
 
 **Screening based on 'paired BLAST'**. The DIGS tool utilizes a screening approach based on two rounds of BLAST, a strategy we refer to here as 'paired BLAST'. In the first round, query sequences selected from the reference sequence library (the 'probes') are used to search target databases. In the second, sequence ‘hits’ identified by screening are extracted from genomes and assigned a genotype by BLAST comparison to the reference sequence set. This second step is included because probe sequences may cross-match to a wide range of homologous sequences in the initial BLAST screen. For example, consider a gene that has two paralogs, ‘X’ and ‘Y’.  Screening with a probe of type X may yield hits to both X and Y. Comparing each of these ‘hits’ to a library of representative reference sequences in the second BLAST step allows users to discriminate between which hits are more like X’s and which are more like Y’s.
+
+**DIGS workflows**
+	
+The DIGS workflow can be conceptually divided into two stages. In the first stage, one or more paired BLAST screens are performed. In the second stage, information recovered via screening  is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). 
+
+
+
