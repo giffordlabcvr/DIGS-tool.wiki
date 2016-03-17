@@ -23,4 +23,3 @@
 
 
 
-[[images/Ruddy-small.png]]
