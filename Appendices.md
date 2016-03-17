@@ -6,3 +6,21 @@
 | Broad Institute genomes | http://www.broadinstitute.org/ftp/pub/assemblies/ |
 | Ensembl genomes	| ftp://ftp.ensembl.org/pub/release-67/fasta/ |
 | UCSC Goldenpath	| http://hgdownload.soe.ucsc.edu/goldenPath/ |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[images/Ruddy-small.png]]
