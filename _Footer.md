@@ -1,0 +1,1 @@
+[[images/Ruddy-small.png]]
