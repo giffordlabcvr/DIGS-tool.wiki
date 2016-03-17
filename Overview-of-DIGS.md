@@ -1,4 +1,4 @@
-**Database-Integrated Genome Screening**
+**Database-Integrated Genome Screening (DIGS)**
 
 Similarity searches enable researchers to survey the immense landscape of sequence diversity and selectively recover similar – thus potentially related – sequences. In database-integrated genome-screening (DIGS), the output of similarity search-based genome 'screens' is captured in a relational database. This facilitates the implementation of automated screens that can be performed on a large scale, and allows for the interrogation and manipulation of output data using structured query language (SQL).
 
