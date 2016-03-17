@@ -1,4 +1,4 @@
-**Rules governing the way overlapping and redundant hits are handled in DIGS**
+**Rules governing how overlapping and redundant hits are handled in DIGS**
 
 [[images/Extract-rules.png]]
 
