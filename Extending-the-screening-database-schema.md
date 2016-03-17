@@ -70,7 +70,6 @@ GROUP BY Genus
 | Ebolavirus      |     88 |
 | Marburgvirus    |     30 |
 | Protoparvovirus |     44 |
-| UC_Filovirus    |     42 |
 +-----------------+--------+
-8 rows in set (0.01 sec)
+6 rows in set (0.01 sec)
 ```
