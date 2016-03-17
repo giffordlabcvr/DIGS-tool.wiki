@@ -1,3 +1,9 @@
+**Genome screening *in silico* **
+
+The Basic Local Alignment Search Tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi))takes a sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. Dramatic advances in the capacity to read genomic DNA sequences mean that BLAST searches are an increasingly vital component of in silico research, because they 
+
+
+
 **Database-integrated genome screening**
 	
 The DIGS workflow can be conceptually divided into two stages. In the first stage, one or more bidirectional BLAST searches are performed, with results being captured in a relational database (the ‘screening database’). In the second stage, information recovered via bidirectional BLAST is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). 
