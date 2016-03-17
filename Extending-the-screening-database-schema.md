@@ -1,4 +1,4 @@
-The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. In the example below, we upload a table that includes detailed taxonomy of sequences included in the reference library. First, execute the pipeline.pl script using an control file and the '-m=6' option.
+The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. In the example below, we upload a table that includes detailed taxonomy of sequences included in the reference library.
 
 ```
 rob$ ./pipeline.pl -i=ctl/eves.ctl -m=6
