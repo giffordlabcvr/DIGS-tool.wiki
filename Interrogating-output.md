@@ -2,7 +2,7 @@ The DIGS tool incorporates a variety of features designed to expedite the interr
 
 The extracted sequences can be obtained from the Extracted table using an SQL query.
 
-To convert from a two column text tab-delimited file (ID and sequence) to a fasta file, you can use the following Linux command:
+**Note**: To convert from a two column text tab-delimited file (ID and sequence) to a fasta file, you can use the following command:
 
 ```
 awk -vOFS='' '{print ">",$1,"\n",$2,"\n";}' two_column_sample_tab.txt > sample1.fa
