@@ -1,1 +1,1 @@
-[[images/Ruddy-small.png]]
+Database Integrated Genome Screening Tool
