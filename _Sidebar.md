@@ -16,6 +16,7 @@
 - [Screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
-- [Extending DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
+- [Redundant hits](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant-hits)
+- [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
