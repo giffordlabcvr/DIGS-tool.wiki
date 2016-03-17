@@ -1,4 +1,6 @@
-Before running a screen, first create the screening database (a one-off procedure), as follows:
+**Initial screening run**
+
+Before running a screen for the first time, create the screening database (a one-off procedure), as follows:
 
 ```
 ./pipeline –m=1 –i=[path to control file]
@@ -9,6 +11,8 @@ Once the screening database is successfully created, a screen can be executed as
 ./pipeline –m=2 –i=[path to control file]
 ```
 Progress is written to the terminal, and can also be monitored by issuing SQL queries against the relevant screening database. A screen can be stopped at any time. The next time the tool is restarted, it will initiate screening at the point it left off.
+
+**Iterating and refining DIGS**
 
 Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries.
 
