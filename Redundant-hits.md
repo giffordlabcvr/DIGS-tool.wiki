@@ -1,3 +1,14 @@
+BLAST emphasizes local sequence similarity, and will often fragment a matching region of sequence into several contiguous hits. In addition, searches using similar probes will often result in redundant BLAST hits.  The DIGS tool can be configured to deal with these contingencies using settings in the ‘SCREENSETS’ block that determine how DIGS deals with overlapping and contiguous hits.
+
+The most straightforward option is to ignore redundancy and capture every hit (redundancy_mode = 1). This will suffice when there is no similarity between distinct probe sequences. Under this setting no other hit processing parameters need be specified. 
+
+In cases where one or more probe sequences share sequence similarity, set the redundancy_mode variable to 2 or 3. 
+
+- Mode 2: hits to probes that have the same gene name considered equivalent. 
+- Mode 3, only hits arising from the same probe will be considered equivalent 
+
+These redundancy modes allow hits to be improved by subsequent overlapping matches to the same region, contiguous hits to be consolidated into larger, more representative matches (see Figure 4). If using either one of these redundancy modes, it is also necessary to define rules/limits for how DIGS determines if a pair of adjacent/overlapping hits indicate one larger match, or two separate, but adjacent matches.
+
 **Rules governing how overlapping and redundant hits are handled in DIGS**
 
 [[images/Extract-rules.png]]
