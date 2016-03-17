@@ -58,3 +58,19 @@ FROM Extracted, EVE_data
 WHERE Extracted.Assigned_name = EVE_data.name
 GROUP BY Genus
 ```
+...produces output as follows:
+
+```
++-----------------+--------+
+| Genus           | Number |
++-----------------+--------+
+| Amdovirus       |      8 |
+| Bornavirus      |    406 |
+| Dependovirus    |    682 |
+| Ebolavirus      |     88 |
+| Marburgvirus    |     30 |
+| Protoparvovirus |     44 |
+| UC_Filovirus    |     42 |
++-----------------+--------+
+8 rows in set (0.01 sec)
+```
