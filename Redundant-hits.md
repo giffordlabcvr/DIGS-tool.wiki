@@ -1,4 +1,4 @@
-**Rules governing hit consolidation in bidirectional BLAST screens.**
+**Rules governing the way overlapping and redundant hits are handled in DIGS**
 
 [[images/Extract-rules.png]]
 
