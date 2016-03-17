@@ -1,4 +1,12 @@
-The DIGS tool incorporates a variety of features designed to expedite the interrogation of data derived from BLAST-based screening. 
+The DIGS tool incorporates a variety of features designed to expedite the interrogation of data derived from BLAST-based screening.
+
+```
+SELECT DISTINCT Organism, Assigned_name, Assigned_gene, COUNT(*) AS Number 
+FROM Extracted 
+GROUP BY Organism, Assigned_name, Assigned_gene
+ORDER BY Assigned_name, Number DESC;
+SELECT Record_ID, Sequence FROM Extracted
+```
 
 **Analyzing DIGS output in external applications**
 
