@@ -1,6 +1,7 @@
 **Control file parameters for the DIGS tool**
 
 | Parameter | Definition |
+|---|---|
 | SCREENDB BLOCK |  |
 | db_name | Name of the a screening database for this screening run |
 | mysql_server: | MySQL server to use (e.g. 'localhost' if using local database) |
