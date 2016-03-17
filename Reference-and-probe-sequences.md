@@ -1,6 +1,6 @@
 **Creating a reference sequence library and probe set for bidirectional BLAST**
 
-DIGS requires a library of FASTA-formatted sequences to provide (i) **probes** for the first BLAST step, and (ii) **reference sequences** for ‘genotyping’ sequences in the second BLAST step. 
+DIGS requires a library of FASTA-formatted sequences to provide (i) **probes** for the first step pf paired BLAST, and (ii) **reference sequences** for the second step of paired BLAST. 
 
 [[images/FASTA-format.png]]
 
