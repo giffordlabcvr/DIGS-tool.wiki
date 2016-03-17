@@ -1,4 +1,4 @@
-**Background**
+**Sequence similarity search-based strategies for exploring genomic 'dark matter'**
 
 Studying the structural and functional diversity of sequences in the context of their evolutionary relationships can often provide insights into biological phenomena. The basic local alignment search tool (BLAST) – a computer program that finds regions of local similarity between sequences - is a vital tool for this kind of research.
 
