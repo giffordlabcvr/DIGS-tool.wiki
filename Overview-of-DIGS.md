@@ -14,6 +14,8 @@ The DIGS tool is designed to support exploratory, comparative analyses of genome
 
 In the EVE-based example shown below, characterization entails inferring the evolutionary relationship of novel EVEs to exogenous viruses and to previously characterized EVEs. Once novel EVEs are characterized, they are incorporated into the reference library. The framework can be now be updated to reflect these changes, with newly characterized sequences included as references and (optionally) as probes. 
 
+[[images/EVE-example.png]]
+
 The overall procedure can henceforth be reconfigured and reiterated as required, and can also be be elaborated, both by incorporating additional information into ancillary database tables (e.g. describing characteristics of the species whose genomes are being screened, or of the reference sequences being used in screening), and by developing project specific analysis modules.
 
 
