@@ -12,9 +12,13 @@ Databases can be restored as follows:
 mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 ```
 
-The screening database schema is summarized in the figure and table below.
+The screening database schema is summarized below.
+
+**Diagrammatic representation of the DIGS screening database schema**
 
 [[images/ScreeningDBschema.png]]
+
+**DIGS screening database field definitions**
 
 | **Field** | **Type** | **Description** |
 |---|---|---|
