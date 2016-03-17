@@ -8,7 +8,7 @@
 
 **[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
 
-- [Underlying concept](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)
+- [Underlying concept](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)
 - [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Genome data](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-data)
 - [References and probes](https://github.com/giffordlabcvr/DIGS-tool/wiki/Reference-and-probe-sequences)
