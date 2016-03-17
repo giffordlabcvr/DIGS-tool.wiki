@@ -1,15 +1,7 @@
-**Genome screening in *silico***
+**Genome screening in silico **
 
-The Basic Local Alignment Search Tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi))takes a sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. Dramatic advances in the capacity to read genomic DNA sequences mean that BLAST searches are an increasingly vital component of in silico research, because they 
+Similarity searches enable researchers to survey the immense landscape of sequence diversity and selectively recover similar – thus potentially related – sequences. The Basic Local Alignment Search Tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi))takes a sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
 
+[[images/DIGS-screen.png]]
 
-
-**Database-integrated genome screening**
-	
-The DIGS workflow can be conceptually divided into two stages. In the first stage, one or more bidirectional BLAST searches are performed, with results being captured in a relational database (the ‘screening database’). In the second stage, information recovered via bidirectional BLAST is examined, either via the screening database (i.e. using structured query language (SQL)), or using external applications (e.g. phylogenetic packages). 
-
-The DIGS framework is designed to support an iterative workflow, wherein information recovered in stage two is incorporated into reference libraries and/or screening databases, and used to refine search results in the next iteration. Section 3 contains several worked examples designed to illustrate this principle.
-
-The DIGS process is controlled via a PERL script, in the top-level of the DIGS directory, called ‘pipeline.pl’.
-
-A short text file called a ‘control file‘ is used to coordinate DIGS screening. 
+The DIGS tool utilizes a screening approach based on two rounds of BLAST. In the first, query sequences selected from the reference sequence library are used to search target databases. In the second, sequence ‘hits’ identified by screening are ‘genotyped’ by BLAST comparison to the reference sequence set. This second step is necessary because probe sequences may cross-match to a wide range of homologous sequences. For example, consider a gene that has two paralogs, ‘X’ and ‘Y’.  Screening with a probe of type X may yield hits to both X and Y. Comparing each of these ‘hits’ to a library of representative reference sequences allows users to discriminate between which hits are X’s and which are Y’s. 
