@@ -1,6 +1,6 @@
 **[DIGS Project Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
-**[DIGS Tool User Guide](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
+**[DIGS Tool Wiki](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 
 **[Installation and Setup](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-and-Setup)**
 
