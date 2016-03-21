@@ -1,4 +1,4 @@
-**[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
+**[DIGS Project Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
 **[User Guide Front Page](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 
