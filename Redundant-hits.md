@@ -2,7 +2,7 @@
 
 [[images/ExtractRulesFinal1.png]]
 
-The figure above shows a schematic view of a BLAST hit. The extracted sequence corresponds to the BLAST hit flanking buffer sequences (x). The start and end coordinates of the extracted sequence are shown as (a1) and (b1) for the probe, and (A1) and (B2) for the subject (the target scaffold). 
+The figure above shows a schematic view of a BLAST hit. The extracted sequence corresponds to the BLAST hit, plus flanking buffer sequences (x). The start and end coordinates of the extracted sequence are shown as (a1) and (b1) for the probe, and (A1) and (B2) for the subject (the target scaffold). 
 
 BLAST emphasizes local sequence similarity, and will often fragment a matching region of sequence into several contiguous hits. In addition, BLAST searches will often produce redundant or overlapping hits.
 
