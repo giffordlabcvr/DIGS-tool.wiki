@@ -6,7 +6,7 @@ BLAST, for example, can be used to '[genotype](http://www.ncbi.nlm.nih.gov/pubme
 
 However, BLAST is probably most commonly used as a kind of ‘search engine’ for retrieving similar (and thus potentially related) sequences from public databases. This is the basis of BLAST 'screens' that aim to explore poorly characterised genomic 'dark matter' - such as transposons, pseudogenes, endogenous viral elements (EVEs) and obscure non-coding DNA elements. These elements are not always annotated in public database, and annotations may in any case be relatively fluid as knowledge advances.
 
-DNA sequencing has advanced dramatically over recent years, leading to exponential increases in the volume of sequence data available for analysis. There are consequently unprecedented opportunities to generate new discoveries by by using 'sequence similarity search' tools in combination with strategically chosen reference datasets. The figure below illustrates the general principles of these approaches to exploring genomic 'dark matter', drawing a comparison with approaches used in the past to characterize biological diversity. 
+DNA sequencing has advanced dramatically over recent years, leading to exponential increases in the volume of sequence data available for analysis. There are consequently unprecedented opportunities to generate new discoveries by by using 'sequence similarity search' tools in combination with strategically chosen reference datasets. The figure below illustrates the general principles of these approaches to exploring genomic 'dark matter', drawing a comparison with the approaches used to characterize other kinds of biological diversity. 
 
 [[images/ExploringGenomicLandscape.png]]
 
