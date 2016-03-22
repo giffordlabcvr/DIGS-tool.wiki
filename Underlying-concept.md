@@ -1,6 +1,6 @@
 **Using sequence similarity searches and strategically chosen reference datasets to explore genomic 'dark matter'**
 
-Sequence similarity search tools, such as the basic local alignment search tool (BLAST), detect regions of local similarity between molecular sequences. These searches are in many ways relatively crude tools, and of course there are much more sophisticated approaches to comparative sequence analysis (e.g. phylogeny). Nevertheless, similarity searches remain among the most indispensable utilities for molecular sequence analysis.
+Sequence similarity search tools, such as the basic local alignment search tool (BLAST), detect regions of local similarity between molecular sequences. These searches are in many ways relatively crude tools, and there are much more sophisticated approaches to comparative sequence analysis (e.g. phylogeny). Nevertheless, similarity searches remain among the most indispensable utilities for molecular sequence analysis.
 
 BLAST, for example, is widely used as a kind of ‘search engine’ for retrieving similar (and thus potentially related) sequences from public databases. However, it can also be used to help characterize a gene or locus, identifying specific features at protein or nucleic acid level (e.g. conserved protein motifs, oligonucleotide primer sites, genomic sites flanking a transposon insertion). 
 
