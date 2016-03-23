@@ -23,7 +23,8 @@ BEGIN SCREENSETS;
 ENDBLOCK;
 
 BEGIN TARGETS;
-Mammals/Mus_musculus/complete/goldenpath_mm10/  # Example path to a target genome
+Mammals/Mus_musculus/complete/goldenpath_mm10/        # Example path to a target genome
+Mammals/Rattus_norvegicus/complete/goldenpath_rn6/    # Another example
 ENDBLOCK;
 ```
 
