@@ -19,6 +19,7 @@
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [Redundant hits](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant-hits)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
+- [Iterating and refining DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interating-DIGS)
 - [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
