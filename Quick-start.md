@@ -29,11 +29,11 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
 **Steps 2-3** refer to the set-up of individual DIGS projects, and will need to be repeated for each distinct screen.
 
 **Steps 4-6** encapsulate the actual DIGS process. **Step 5** can entail analysis within the screening database (i.e. using SQL), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Iterating on a DIGS project (**Step 6**) is optional. However, it is anticipated that many DIGS projects will be heuristic in nature, and these will commonly require iteration.
+&nbsp;
 
- &nbsp;
 **How long will it take to set up DIGS and run a screen?**
- &nbsp;
 
+&nbsp;
 **Step 1: installing the required components for DIGS**
 
 In principle this step should be straightforward, but there is some uncertainty as it depends on your platform and operating system. All of the components of DIGS (PERL, BLAST, MySQL) and well-established and widely used within bioinformatics, and in theory should be straightforward to install. A typical bioinformatics server will often have all of these programs installed already. If installations are required, they should only take a few minutes, especially for experienced bioinformaticians working on LINUX/UNIX operating systems.
