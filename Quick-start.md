@@ -34,7 +34,9 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
 
 **How long will it take to set up DIGS and run a screen?**
 
-**Step 1**: in principle this step should be straightforward, but there is some uncertainty as it depends on your platform and operating system. All of the components of DIGS (PERL, BLAST, MySQL) and well-established and widely used within bioinformatics, and in theory should be straightforward to install. A typical bioinformatics server will often have all of these programs installed already. If installations are required, they should only take a few minutes, especially for experienced bioinformaticians working on LINUX/UNIX operating systems.
+**Step 1: installing the required components for DIGS**
+
+In principle this step should be straightforward, but there is some uncertainty as it depends on your platform and operating system. All of the components of DIGS (PERL, BLAST, MySQL) and well-established and widely used within bioinformatics, and in theory should be straightforward to install. A typical bioinformatics server will often have all of these programs installed already. If installations are required, they should only take a few minutes, especially for experienced bioinformaticians working on LINUX/UNIX operating systems.
 
 Away from LINUX, things are less predicable. On Macintosh computers one PERL library (DBD::MySQL) does not come as standard, and may not work 'out-of-the-box'). We have created a [wiki page dedicated to addressing this issue](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac). Hopefully, these instructions will help resolve such issues, should they arise, within a few minutes.
 
@@ -42,10 +44,15 @@ So far, we have not attempted to install DIGS on a Windows computer, though this
 
 Before setting up your own, bespoke screening pipeline, you may want to test-run DIGS using some of the examples included in this repo.
 
-**Step 2**: setting up your DIGS screen - probes, references and targets. As much as you may want to get going with screening, it is vital to take some time here. At this point you will need to frame the question that you hope to answer through screening. Which target genomes and why? What kind of sequences are you looking for? Do you expect there to be cross-matching to other kinds of sequences that your are not interested in? 
+**Step 2: setting up your DIGS screen**
 
-**Step 3**: creating a control file. This should only take a few minutes. You can use the template example ('template.ctl') included in this repo.
+Setting up a screen means choosing probes, references and targets, and formatting these for use within DIGS. As much as you may want to get going with screening, it is vital to take some time here. At this point you will need to frame the question that you hope to answer through screening. Which target genomes and why? What kind of sequences are you looking for? Do you expect there to be cross-matching to other kinds of sequences that your are not interested in? 
 
-**Step 4**: running the screen. Similarity search based screening is a computationally intensive procedure, and can take hours to days to complete. The DIGS output will show how far along the screen is in terms of queries executed, but bear in mind that the length of time each query takes will depend on the size of the target file and the scarcity/abundance of sequences matching the probe in the target file. 
+**Step 3: creating a control file**
 
-**Step 4 & 6**: interrogating output and iterating DIGS. 
+This should only take a few minutes. You can use the template example ('template.ctl') included in this repo.
+
+**Step 4: running the screen**
+
+Similarity search based screening is a computationally intensive procedure, and can take hours to days to complete. The DIGS output will show how far along the screen is in terms of queries executed, but bear in mind that the length of time each query takes will depend on the size of the target file and the scarcity/abundance of sequences matching the probe in the target file. 
+
