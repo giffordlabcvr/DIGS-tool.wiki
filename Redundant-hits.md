@@ -1,5 +1,7 @@
 **How DIGS handles BLAST hits from the first round of paired BLAST (the ['search'](https://github.com/giffordlabcvr/DIGS-tool/wiki/Overview-of-DIGS) step)**
 
+Because BLAST emphasizes local similarity, it will often fragment a matching region of sequence into several contiguous hits. In the framework implemented in the DIGS tool, matches to an individual ‘probe’ that arise in first round of BLAST, and occur within a specified range of one another (the range can be configured in the DIGS control file) will be consolidated into a single contiguous sequence. This sequence will then be extracted and compared to the reference library in the second round of BLAST.
+
 [[images/ExtractRulesFinal1.png]]
 
 The figure above shows a schematic view of a BLAST hit. The extracted sequence corresponds to the BLAST hit, plus flanking buffer sequences (x). The start and end coordinates of the extracted sequence are shown as (a1) and (b1) for the probe, and (A1) and (B2) for the subject (the target scaffold).
