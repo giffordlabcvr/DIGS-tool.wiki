@@ -47,11 +47,12 @@ Mammals/
 ENDBLOCK;
 ```
 
-...all types and versions of all genomes stored under the path '$DIGS_GENOMES/Mammals' would be included in the screen. To target a screen to an individual file, write the complete path to that file. For example:
+...all types and versions of all genomes stored under the path '$DIGS_GENOMES/Mammals' would be included in the screen. To target a screen to individual files, write the complete path. For example:
 
 ```
 BEGIN TARGETS;
 Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrX.fa
+Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrY.fa
 ENDBLOCK;
 ```
 
