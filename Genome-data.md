@@ -1,4 +1,4 @@
-**Genome data for DIGS**
+**Organizing genome data for screening**
 
 The DIGS tool is designed for use with locally stored, FASTA formatted sequence data. Genome data should be stored in a directory tree with a specific structure. The path to this directory should be specified using the ‘$DIGS_GENOMES’ environment variable.  
 
@@ -12,6 +12,8 @@ In the above example, the file 'ChrX.fa' would be under the path:
 ```
 $DIGS_GENOMES/Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrX.fa
 ```
+
+**Indexing genome data for BLAST**
 
 BLAST requires that FASTA files are indexed for similarity searches using the 'makeblastdb' program that is distributed with the BLAST+ package. Because this can be time-consuming when screening many separate files, the pipeline.pl script includes an option to automatically format target FASTA files. Note that for this to work properly, FASTA files MUST be labeled with the appropriate file extensions (.fa, .fas, or .fasta).
 
