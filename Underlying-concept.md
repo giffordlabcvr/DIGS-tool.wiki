@@ -4,7 +4,7 @@ Sequence similarity search tools, such as the basic local alignment search tool 
 
 For example, BLAST can be used to '[genotype](http://www.ncbi.nlm.nih.gov/pubmed/16847407)' virus sequences, or to characterize loci by identifying specific features at protein or nucleic acid level (e.g. conserved protein motifs, oligonucleotide primer sites, genomic sites flanking a transposon insertion).
 
-However, BLAST is probably most commonly used as a kind of ‘search engine’ for retrieving similar (and thus potentially related) sequences from public databases. This is the basis of BLAST 'screens' that aim to explore poorly characterised genomic 'dark matter' - such as transposons, pseudogenes, endogenous viral elements (EVEs) and obscure non-coding DNA elements. These elements are not always annotated in public database, and annotations may in any case be relatively fluid as knowledge advances.
+More commonly, BLAST is used as a kind of ‘search engine’ for retrieving similar (and thus potentially related) sequences from public databases. This is the basis of BLAST 'screens' that aim to explore poorly characterised genes and genomic elements (e.g. pseudogenes, transposons). These elements are not always annotated in public database, and annotations may in any case be relatively fluid as knowledge is advancing rapidly.
 
 **Using sequence similarity searches and strategically chosen reference datasets to explore genomic 'dark matter'**
 
