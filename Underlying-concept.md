@@ -1,8 +1,8 @@
 **Sequence similarity search tools**
 
-Sequence similarity search tools, such as the basic local alignment search tool (BLAST), detect regions of local similarity between molecular sequences. These searches are in many ways relatively crude tools, and much more sophisticated approaches to comparative sequence analysis exist (e.g. phylogeny). Nevertheless, similarity searches remain among the most indispensable utilities for molecular sequence analysis, and can be deployed in a wide range of ways.
+Sequence similarity search tools, such as the basic local alignment search tool (BLAST), detect regions of local similarity between molecular sequences. In some respects, these searches are relatively crude tools, and there are certainly much more sophisticated approaches to comparative sequence analysis (e.g. phylogenetic analysis). However, sequence similarity searches have a wide variety of uses, and remain among the most indispensable utilities for molecular sequence analysis.
 
-BLAST, for example, can be used to '[genotype](http://www.ncbi.nlm.nih.gov/pubmed/16847407)' virus sequences, or to characterize loci by identifying specific features at protein or nucleic acid level (e.g. conserved protein motifs, oligonucleotide primer sites, genomic sites flanking a transposon insertion).
+For example, BLAST can be used to '[genotype](http://www.ncbi.nlm.nih.gov/pubmed/16847407)' virus sequences, or to characterize loci by identifying specific features at protein or nucleic acid level (e.g. conserved protein motifs, oligonucleotide primer sites, genomic sites flanking a transposon insertion).
 
 However, BLAST is probably most commonly used as a kind of ‘search engine’ for retrieving similar (and thus potentially related) sequences from public databases. This is the basis of BLAST 'screens' that aim to explore poorly characterised genomic 'dark matter' - such as transposons, pseudogenes, endogenous viral elements (EVEs) and obscure non-coding DNA elements. These elements are not always annotated in public database, and annotations may in any case be relatively fluid as knowledge advances.
 
