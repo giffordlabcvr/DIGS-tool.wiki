@@ -1,4 +1,4 @@
-**How DIGS handles BLAST hits from the first round of paired BLAST (the 'search' step)**
+**How DIGS handles BLAST hits from the first round of paired BLAST (the ['search'](https://github.com/giffordlabcvr/DIGS-tool/wiki/Overview-of-DIGS) step)**
 
 [[images/ExtractRulesFinal1.png]]
 
