@@ -1,6 +1,6 @@
 **Organizing genome data for screening**
 
-The DIGS tool is designed for use with locally stored, FASTA formatted sequence data. Genome data should be stored in a directory tree with a specific structure. The path to this directory should be specified using the ‘$DIGS_GENOMES’ environment variable.  
+The DIGS tool is designed for use with locally stored, FASTA formatted sequence data. Genome data should be stored in a directory tree with a specific structure. 
 
 [[images/TargetFileDirectory.png]]
 
