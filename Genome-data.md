@@ -8,7 +8,7 @@ The 'target genomes directory' should have five levels, as illustrated above. Th
 
 The bottom three levels should contain directories with names pertaining to the data type (i.e. low coverage, assembly), version, and organism name (Latin binomial with underscore – e.g. Homo_sapiens), of the sequence data files they contain*.
 
-In the above example, the file 'ChrX.fa' would be under the path:
+In the above example, the file 'chrX.fa' would be under the path:
 ```
 $DIGS_GENOMES/Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrX.fa
 ```
