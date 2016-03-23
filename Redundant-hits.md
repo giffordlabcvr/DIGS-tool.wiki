@@ -1,8 +1,10 @@
-**BLAST-based screens may generate many redundant or overlapping hits**
+**How DIGS handles BLAST hits from the first round of paired BLAST (the 'search' step)**
 
 [[images/ExtractRulesFinal1.png]]
 
 The figure above shows a schematic view of a BLAST hit. The extracted sequence corresponds to the BLAST hit, plus flanking buffer sequences (x). The start and end coordinates of the extracted sequence are shown as (a1) and (b1) for the probe, and (A1) and (B2) for the subject (the target scaffold). 
+
+**BLAST-based screens may generate many redundant or overlapping hits**
 
 BLAST emphasizes local sequence similarity, and will often fragment a matching region of sequence into several contiguous hits. In addition, BLAST searches will often produce redundant or overlapping hits.
 
