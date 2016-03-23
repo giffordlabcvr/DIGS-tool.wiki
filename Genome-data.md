@@ -6,7 +6,7 @@ The DIGS tool is designed for use with locally stored, FASTA formatted sequence 
 
 The 'target genomes directory' should have five levels, as illustrated above. The top directory level should be the path specified under the DIGS environment variable ($DIGS_GENOMES). The top two directory levels can be named anything. 
 
-The bottom three levels should contain directories with names pertaining to the data type (i.e. low coverage, assembly) version, and  organism name (Latin binomial with underscore – e.g. Homo_sapiens), of the sequence data files they contain*.
+The bottom three levels should contain directories with names pertaining to the data type (i.e. low coverage, assembly), version, and organism name (Latin binomial with underscore – e.g. Homo_sapiens), of the sequence data files they contain*.
 
 In the above example, the file 'ChrX.fa' would be under the path:
 ```
