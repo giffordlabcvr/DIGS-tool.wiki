@@ -8,6 +8,8 @@ For example, a screen may lead to the creation of a more refined reference seque
 ./pipeline –m=3 –i=[path to control file]
 ```
 
+**Refreshing and deleting DIGS databases**
+
 The pipeline.pl script can also be used to 'flush' (empty/reset) and delete databases. Execute pipeline.pl as follows to flush data a screening database.
 
 ```
