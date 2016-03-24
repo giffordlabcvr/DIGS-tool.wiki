@@ -34,8 +34,6 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
 
 **How long will it take to set up DIGS and run a screen?**
 
-&nbsp;
-
 *Step 1: installing the required components for DIGS*
 
 In principle this step should be straightforward, but there is some uncertainty as it depends on your platform and operating system. All of the components of DIGS (PERL, BLAST, MySQL) and well-established and widely used within bioinformatics, and in theory should be straightforward to install. A typical bioinformatics server will usually have most if not all of these programs installed already. If installations are required, they should only take a few minutes, especially for experienced bioinformaticians working on LINUX/UNIX operating systems.
