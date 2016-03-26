@@ -2,7 +2,7 @@
 
 Exploratory screening is a dynamic discovery process, and it is likely that early screening databases will be superseded by later ones that incorporate more refined probe sets and reference sequence libraries.
 
-For example, an initial screen may lead to the creation of a more refined reference sequence library that incorporates a finer-grained classification of reference sequences, or includes novel references identified through the first round of screening. Alternatively, it may become expedient to rename reference sequences at some point, to reflect new information.
+For example, an initial screen may lead to the creation of a more refined reference sequence library that incorporates a finer-grained classification of reference sequences, or includes novel references identified through the first round of screening.
 
 To update the contents of the Extracted table to reflect changes in the reference library, execute the pipeline.pl script as follows.
 
