@@ -13,7 +13,6 @@ mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 ```
 
 **Diagrammatic representation of the DIGS screening database schema**
-
 [[images/ScreeningDBschema.png]]
 The screening database schema is summarized above. Circles to the left of field names indicate fields that can be used as keys to link across tables in the core schema, or to ancillary tables added for specific projects. The shaded blue and pink background indicates the combination of fields that uniquely identifies (i) target genome files and (ii) reference and probe sequences used for screening, respectively.
 
