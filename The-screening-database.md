@@ -40,7 +40,7 @@ Records the details of BLAST searches that have been performed.
 
 **BLAST results table**
 
-Contains extracted sequences from 1st BLAST, and results of 2nd BLAST.
+Records the co-ordinates of loci in target sequence databases that contain overlapping or contiguous BLAST hits to one or more query sequences.
 
 | **Field** | **Type** | **Description** |
 |---|---|---|
