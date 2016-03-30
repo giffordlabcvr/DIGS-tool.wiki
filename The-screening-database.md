@@ -64,7 +64,7 @@ Records the co-ordinates of loci in target sequence databases that contain overl
 
 **Extracted table**
 
-Contains extracted sequences from 1st BLAST, and results of 2nd BLAST.
+Contains the extracted sequences of the loci specified in BLAST_results table, and results of the second round of paired BLAST, in which extracted sequences are 'genotyped' by BLAST comparison to the reference library.
 
 | **Field** | **Type** | **Description** |
 |---|---|---|
