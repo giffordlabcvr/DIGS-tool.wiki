@@ -11,6 +11,8 @@ Databases can be restored as follows:
 ```
 mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 ```
+&nbsp; 
+
 
 **Diagrammatic representation of the DIGS screening database schema**
 [[images/ScreeningDBschema.png]]
