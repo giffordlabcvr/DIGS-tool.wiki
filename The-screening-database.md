@@ -33,6 +33,10 @@ The screening database schema is summarized below.
 | Version | VARCHAR | Version details of the genome file that was BLAST searched |
 | Target_name | VARCHAR | Name of genome file that was BLAST searched |
 | Timestamp | TIMESTAMP |  Timestamp of the table entry |
+
+
+| **Field** | **Type** | **Description** |
+|---|---|---|
 | **BLAST results table** |  | Captures results of 1st BLAST search | 
 | Record_ID | INT | Automatically incremented primary key |
 | Organism | VARCHAR | Organism name (Latin binomial) |
@@ -50,6 +54,10 @@ The screening database schema is summarized below.
 | Query_start | INT | 5’ (start) position of the BLAST hit within the probe sequence |
 | Query_end | INT | 3’ (end) position of the BLAST hit within the probe sequence |
 | Timestamp | TIMESTAMP | Timestamp of the table entry |
+
+
+| **Field** | **Type** | **Description** |
+|---|---|---|
 | **Extracted table** |  | Contains extracted sequences from 1st BLAST, and results of 2nd BLAST |
 | Record_ID | INT | Automatically incremented primary key |
 | BLAST_ID | INT | Record_ID of this hit in the BLAST_results table |
