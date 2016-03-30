@@ -20,9 +20,12 @@ The screening database schema is summarized below.
 
 **DIGS screening database field definitions**
 
+**Status table**
+
+Records the details of BLAST searches that have been performed.
+
 | **Field** | **Type** | **Description** |
 |---|---|---|
-| **Status table** |  | Documents which BLAST searches have been performed |
 | Record_ID | INT | Automatically incremented primary key |
 | Probe_ID | VARCHAR | Unique identifier for probe used in the BLAST search |
 | Probe_name | VARCHAR | Name of probe sequence used in the BLAST search |
@@ -35,9 +38,12 @@ The screening database schema is summarized below.
 | Timestamp | TIMESTAMP |  Timestamp of the table entry |
 
 
+**BLAST results table**
+
+Contains extracted sequences from 1st BLAST, and results of 2nd BLAST.
+
 | **Field** | **Type** | **Description** |
 |---|---|---|
-| **BLAST results table** |  | Captures results of 1st BLAST search | 
 | Record_ID | INT | Automatically incremented primary key |
 | Organism | VARCHAR | Organism name (Latin binomial) |
 | Data_type | VARCHAR | Genome data type |
@@ -56,9 +62,12 @@ The screening database schema is summarized below.
 | Timestamp | TIMESTAMP | Timestamp of the table entry |
 
 
+**Extracted table**
+
+Contains extracted sequences from 1st BLAST, and results of 2nd BLAST.
+
 | **Field** | **Type** | **Description** |
 |---|---|---|
-| **Extracted table** |  | Contains extracted sequences from 1st BLAST, and results of 2nd BLAST |
 | Record_ID | INT | Automatically incremented primary key |
 | BLAST_ID | INT | Record_ID of this hit in the BLAST_results table |
 | Organism | VARCHAR | Organism name (Latin binomial) |
