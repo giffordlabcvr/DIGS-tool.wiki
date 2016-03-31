@@ -1,25 +1,12 @@
-**[DIGS Project Home](http://giffordlabcvr.github.io/DIGS-tool/)**
+**[DIGS Project Home](http://giffordlabcvr.github.io/gluetools/)**
 
-**[DIGS Tool Wiki Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
+**[DIGS Tool Wiki Home](https://github.com/giffordlabcvr/gluetools/wiki)**
 
-**[Installation and Setup](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-and-Setup)**
+**[Installation and Setup](https://github.com/giffordlabcvr/gluetools/wiki/Installation-and-Setup)**
 
-- [Requirements](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
-- [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
-- [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
+- [Requirements](https://github.com/robjgiff/gluetoolswiki/Installation-and-Setup)
 
-**[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
+**[GLUE](https://github.com/robjgiff/gluetools/wiki/GLUE)**
 
-- [Underlying concept](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)
-- [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
-- [Genome data](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-data)
-- [References and probes](https://github.com/giffordlabcvr/DIGS-tool/wiki/Reference-and-probe-sequences)
-- [Control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
-- [Handling redundant hits](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant-hits)
-- [Screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
-- [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
-- [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
-- [Iterating and refining DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interating-DIGS)
-- [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
+- [Underlying concept](https://github.com/giffordlabcvr/gluetools/wiki/Underlying-concept)
 
-**[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
