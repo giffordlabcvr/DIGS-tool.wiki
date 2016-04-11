@@ -8,7 +8,7 @@
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
 
-**[DIGS](https://github.com/robjgiff/DIGS-tool/wiki/Database-integrated-genome-screening-%28DIGS%29)**
+**[DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
 
 - [Underlying concept](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)
 - [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
