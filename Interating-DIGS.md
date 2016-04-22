@@ -15,13 +15,13 @@ To update the contents of the Extracted table to reflect changes in the referenc
 The pipeline.pl script can also be used to 'flush' (empty/reset) and delete databases. Execute pipeline.pl as follows to flush data a screening database.
 
 ```
-./pipeline –m=4 –i=[path to control file]
+./pipeline –m=5 –i=[path to control file]
 ```
 
 To delete a screening database, execute pipeline.pl as follows:
 
 ```
-./pipeline –m=5 –i=[path to control file]
+./pipeline –m=6 –i=[path to control file]
 ```
 
 
