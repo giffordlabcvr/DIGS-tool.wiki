@@ -20,7 +20,7 @@ BLAST requires that FASTA files are indexed for similarity searches using the 'm
 To run the DIGS tool's genome formatting utility, execute the pipeline.pl script as follows:
 
 ```
-./pipeline –m=7
+./pipeline –m=8
 ```
 
 
