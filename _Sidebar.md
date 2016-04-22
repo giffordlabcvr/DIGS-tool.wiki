@@ -19,7 +19,7 @@
 - [Screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
-- [Iterating and refining DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interating-DIGS)
+- [Iterating and refining DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
 - [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
