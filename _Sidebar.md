@@ -24,4 +24,4 @@
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
 
-- [Archiving & reloading databases](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)
+- [Archiving a database](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)
