@@ -23,3 +23,5 @@
 - [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
+
+- [Archiving & reloading databases](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)
