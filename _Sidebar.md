@@ -15,7 +15,7 @@
 - [Genome data](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-data)
 - [References and probes](https://github.com/giffordlabcvr/DIGS-tool/wiki/Reference-and-probe-sequences)
 - [Control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
-- [Redundan/overlaping hits](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant-hits)
+- [Redundant/overlaping hits](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant-hits)
 - [Screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
