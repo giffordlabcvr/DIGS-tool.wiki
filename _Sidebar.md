@@ -24,4 +24,5 @@
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
 
+- [Control file parameters]
 - [Archiving a database](https://github.com/giffordlabcvr/DIGS-tool/wiki/Archiving-screening-databases)
