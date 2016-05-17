@@ -17,10 +17,10 @@
 - [Control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 - [How BLAST hits are handled](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)
-- [The screening database](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
+- [The screening DB](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
-- [Iterating and refining DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
-- [Extending the schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
+- [Exploring with DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
+- [Extending the DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
 **[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
 
