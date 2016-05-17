@@ -2,4 +2,6 @@ Because BLAST emphasises local similarity, it will often fragment a matching reg
 
 DIGS can be run in three main 'modes':
 
-* mode 1: in this mode, all BLAST hits are treated as distinct, regardless of whether they overlap at all, are within close range of one another, or are entirely redundant.
+* mode 1: in this mode, all BLAST hits are treated as distinct, regardless of whether they overlap at all, are within close range of one another, or are entirely redundant. This mode is only suitable when the aim of using the DIGS tool is simply to establish the presence or absence of specific, relatively uncommon sequence.
+
+* mode 2:
