@@ -8,7 +8,7 @@
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
 
-**[DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
+**[DIGS - basics](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
 
 - [Underlying concept](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)
 - [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
@@ -16,6 +16,9 @@
 - [References and probes](https://github.com/giffordlabcvr/DIGS-tool/wiki/Reference-and-probe-sequences)
 - [Control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
 - [Running a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
+
+**[DIGS - details](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
+
 - [How BLAST hits are handled](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)
 - [The screening DB](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
