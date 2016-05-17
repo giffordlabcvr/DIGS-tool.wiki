@@ -1,1 +1,2 @@
-Because BLAST emphasizes local similarity, it will often fragment a matching region of sequence into several contiguous hits. The DIGS tool can be configured to deal with fragmented, overlapping and redundant hits using settings in the control file.
+Because BLAST emphasises local similarity, it will often fragment a matching region of sequence into several contiguous hits. The DIGS tool can be configured to deal with fragmented, overlapping and redundant hits using settings in the control file.
+
