@@ -10,8 +10,7 @@
 
 **[DIGS - basics](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
 
-- [Underlying concept](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)
-- [DIGS tool overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
+- [Overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Set up target sequence DBs](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-data)
 - [Set up reference sequences](https://github.com/giffordlabcvr/DIGS-tool/wiki/Reference-and-probe-sequences)
 - [Configure control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
