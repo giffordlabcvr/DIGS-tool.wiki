@@ -8,6 +8,7 @@
 | mysql_username | Name of user with CREATE, DROP, SELECT, ALTER, DELETE privileges |
 | mysql_password: | Password of the above user |
 
+
 **Control file parameters defined in the SCREENSETS block**
 
 | SCREENSETS BLOCK |  |
