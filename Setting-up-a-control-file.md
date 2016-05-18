@@ -41,7 +41,7 @@ The targets block should contains the paths to the target files in a directory h
 
 ```
 BEGIN TARGETS;
-Mammals/
+    Mammals/
 ENDBLOCK;
 ```
 
@@ -49,8 +49,8 @@ ENDBLOCK;
 
 ```
 BEGIN TARGETS;
-Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrX.fa
-Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrY.fa
+    Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrX.fa
+    Mammals/Homo_sapiens/Complete/ncbi_37.3_june_11/ChrY.fa
 ENDBLOCK;
 ```
 
