@@ -1,6 +1,6 @@
-Because BLAST emphasises local similarity, it will often fragment a matching region of sequence into several contiguous hits.
+DIGS screens will often generate redundant, overlapping & fragmented BLAST hits. Fragmented hits can occur because BLAST emphasizes local similarity, and will often fragment a matching region of sequence into several contiguous hits. Of course, this may also occur because a match is genuinely discontiguous.
 
-Furthermore, in DIGS, BLAST searches performed with different probes may generate overlapping or completely redundant BLAST hits.
+Overlapping or redundant BLAST hits arise when one or more probes in the query set are closely related, and therefore generate similar - though not necessarily identical - hits. 
 
 The DIGS tool can be configured to deal with these contingencies in different ways, using parameters specified in the control file.
 
