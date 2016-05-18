@@ -1,4 +1,4 @@
-**Control file parameters for the DIGS tool**
+**Control file parameters defined in the SCREENDB block**
 
 | Parameter | Definition |
 |---|---|
@@ -7,7 +7,11 @@
 | mysql_server: | MySQL server to use (e.g. 'localhost' if using local database) |
 | mysql_username | Name of user with CREATE, DROP, SELECT, ALTER, DELETE privileges |
 | mysql_password: | Password of the above user |
+
+**Control file parameters defined in the SCREENSETS block**
+
 | SCREENSETS BLOCK |  |
+|---|---|
 | query_aa_fasta* | Path to file with amino acid probe sequences |
 | query_na_fasta* | Path to file with nucleic acid probe sequences |
 | reference_aa_fasta ** | Path to file with amino acid reference sequences |
