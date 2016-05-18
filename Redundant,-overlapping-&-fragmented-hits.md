@@ -6,4 +6,4 @@ In the DIGS tool, there are three main 'modes':
 
 * mode 2: hits will be merged if they are in the same orientation, have the same value for 'assigned_gene' and are within a specified range of one another.
 
-* mode 2: hits will be merged if they are in the same orientation, have the same value for 'assigned_gene' and 'assigned_name' and are within a specified range of one another.
+* mode 3: hits will be merged if they are in the same orientation, have the same value for 'assigned_gene' and 'assigned_name' and are within a specified range of one another.
