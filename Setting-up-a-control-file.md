@@ -17,9 +17,7 @@ BEGIN SCREENSETS;
     bit_score_min_tblastn=100;
     seq_length_minimum=100;
     redundancy_mode=2;
-    threadhit_probe_buffer=100;
-    threadhit_gap_buffer=100;
-    threadhit_max_gap=100;
+    defragment_range=100;
 ENDBLOCK;
 
 BEGIN TARGETS;
