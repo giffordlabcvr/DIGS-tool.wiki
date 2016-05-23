@@ -1,3 +1,9 @@
+**How many hits in the extracted table?**
+
+```
+# How many hits in the extracted table?
+SELECT COUNT(*) AS Number_of_hits FROM Extracted;
+```
 
 **Which organisms have been screened?**
 
