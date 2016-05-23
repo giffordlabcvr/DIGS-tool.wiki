@@ -34,9 +34,7 @@ CONCAT('gene_id "',Assigned_name,'";') AS gene_id,
 CONCAT('gene_name "',Assigned_name,'";') AS gene_name,
 CONCAT('transcript_id "',Assigned_name,'";') AS transcript_id,
 CONCAT('tss_id "',Assigned_name,'";') AS tss_id
-
 FROM Extracted
-
 ORDER BY Scaffold, Extract_start;
 ```
 
