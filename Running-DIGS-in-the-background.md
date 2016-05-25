@@ -5,7 +5,7 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 * First, initiate the screen in the normal way to check that it gets underway as expected:
 
 ```
-./pipeline.pl -i ../projects/eve/eve_invertebrates.ctl -m=2
+./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2
 
 	######################################################################
 	#                                                                    #
@@ -16,7 +16,7 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 	#                                                                    #
 	######################################################################
 
-	  Connecting to DB:  EVE_invertebrates_2
+	  Connecting to DB:  EVE_vertebrates
 	  Reference library: 39411 amino acid sequences
 	  Probes:            37 amino acid sequences
 	  Targets:           127 target files
@@ -24,6 +24,6 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 
 	  Starting database-integrated genome screening
 
-          Screen: 1 (%0.02 done): 'Acromyrmex_echinatior' file 'chrUn.fa' with probe PCV_Cap
+          Screen: 1 (%0.02 done): 'Homo_sapiens' file 'chrUn.fa' with probe PCV_Cap
 		 # 0 newly identified hits
 ```
