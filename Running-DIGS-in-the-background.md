@@ -53,5 +53,7 @@ You will see the backgrounded command printed to the screen, looking something l
 tail vertebrate_screen.log 
 ```
 
-* If the log file shows the output of DIGS screening as expected, you can now log out of the server and leave the screen running in the background. When you do log out, you will get a warning about stopped jobs, which you can ignore.
+* If the log file shows the output of DIGS screening as expected, you can log out of the server and the screen will continue running.
+
+Note: when you do log out, you will get a warning about stopped jobs, which you can ignore.
 
