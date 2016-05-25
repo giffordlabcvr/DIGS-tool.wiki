@@ -1,6 +1,6 @@
 **Running DIGS in the Background**
 
-Genome screening can take hours, days or even weeks to complete. It is often convenient to run large-scale screens on a remote server. In order to not depend on a live connection to the server to keep the screen running, it can be made to run in the background. Below is a very brief guide to how to do this for those who - like me - are apt to forget these things. Normal procedure is as follows:
+Genome screening can take hours, days or even weeks to complete. It is often convenient to run large-scale screens on a remote server, that has a lot of compute power for running BLAST, and plenty of disk space for storing target genome sequences. So that we don't have to depend on a live connection to the server to keep the screen running, DIGS can be made to run 'in the background'. Below is a very brief guide to how to do this for those who - like me - are apt to forget these things. Normal procedure is as follows:
 
 * First, initiate the screen in the normal way to check that it gets underway as expected:
 
