@@ -1,6 +1,6 @@
 **Running DIGS in the Background**
 
-Genome screening can often take hours, days or even weeks to complete. It is often convenient to run large-scale screens on a remote server. In order to not depend on a live connection to the server to keep the screen running, it can be made to run in the background. Below is a very brief guide to how to do this for those who - like me - are apt to forget these things. Normal procedure is as follows:
+Genome screening can take hours, days or even weeks to complete. It is often convenient to run large-scale screens on a remote server. In order to not depend on a live connection to the server to keep the screen running, it can be made to run in the background. Below is a very brief guide to how to do this for those who - like me - are apt to forget these things. Normal procedure is as follows:
 
 * First, initiate the screen in the normal way to check that it gets underway as expected:
 
