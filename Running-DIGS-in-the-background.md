@@ -1,0 +1,28 @@
+**Running DIGS in the Background**
+
+Genome screening can often take hours, days or even weeks to complete. It is often convenient to run large-scale screens on a remote server. In order to not depend on a live connection to the server to keep the screen running, it can be made to run in the background. Below is a very brief guide to how to do this for those who - like me - are apt to forget these things. Normal procedure is as follows:
+
+* First, initiate the screen in the normal way to check that it gets underway as expected:
+
+```
+./pipeline.pl -i ../projects/eve/eve_invertebrates.ctl -m=2
+
+	######################################################################
+	#                                                                    #
+	#                              DIGS 1.1                              #
+	#                Database-Integrated Genome Screening                #
+	#                         Robert J. Gifford                          #
+	#                   <robert.gifford@glasgow.ac.uk>                   #
+	#                                                                    #
+	######################################################################
+
+	  Connecting to DB:  EVE_invertebrates_2
+	  Reference library: 39411 amino acid sequences
+	  Probes:            37 amino acid sequences
+	  Targets:           127 target files
+	  Searches to run    4427
+
+	  Starting database-integrated genome screening
+
+
+```
