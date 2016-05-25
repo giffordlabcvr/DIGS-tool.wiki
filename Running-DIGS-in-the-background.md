@@ -41,4 +41,9 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 bg
 ```
 
+You will see the backgrounded command printed to the screen, looking something like this:
 
+```
+[5]+ ./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log &
+
+```
