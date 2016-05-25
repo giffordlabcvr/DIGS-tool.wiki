@@ -22,7 +22,7 @@
 - [Extending the DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 - [Exploring with DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
 
-**[Appendices](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
+**[Tips & Tricks](https://github.com/robjgiff/DIGS-tool/wiki/Appendices)**
 
 - [Control file parameters](https://github.com/giffordlabcvr/DIGS-tool/wiki/Control-file-parameters-for-the-DIGS-tool)
 - [Archiving a database](https://github.com/giffordlabcvr/DIGS-tool/wiki/Archiving-screening-databases)
