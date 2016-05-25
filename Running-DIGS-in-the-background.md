@@ -35,6 +35,10 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 
 ```
 
+* Now press Control-Z to stop the screen again, and execute background command.
 
+```
+bg
+```
 
 
