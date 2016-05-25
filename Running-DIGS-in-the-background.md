@@ -27,3 +27,14 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
           Screen: 1 (%0.02 done): 'Homo_sapiens' file 'chrUn.fa' with probe PCV_Cap
 		 # 0 newly identified hits
 ```
+
+* That all seems fine, so press Control-Z to stop the screen, and execute the same command, but this time send the screen output to a file as follows:
+
+```
+./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log
+
+```
+
+
+
+
