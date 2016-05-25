@@ -24,6 +24,6 @@ Genome screening can often take hours, days or even weeks to complete. It is oft
 
 	  Starting database-integrated genome screening
 
-          Screen: 1 (%0.02 done): 'Acromyrmex_echinatior' file 'chrUn.fa' with probe Influenza-B-virus_PB1
+          Screen: 1 (%0.02 done): 'Acromyrmex_echinatior' file 'chrUn.fa' with probe PCV_Cap
 		 # 0 newly identified hits
 ```
