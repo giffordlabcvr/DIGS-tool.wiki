@@ -45,5 +45,13 @@ You will see the backgrounded command printed to the screen, looking something l
 
 ```
 [5]+ ./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log &
+```
+
+* To check if the screen is running as expected, inspect the log file, e.g using 'tail':
 
 ```
+tail vertebrate_screen.log 
+```
+
+* If the log file shows the output of DIGS screening as expected, you can now log out of the server and leave the screen running in the background. When you do log out, you will get a warning about stopped jobs, which you can ignore.
+
