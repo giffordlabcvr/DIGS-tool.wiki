@@ -9,3 +9,5 @@ Databases can be restored as follows:
 ```
 mysql -u root -p[root_password] [database_name] < dumpfilename.sql
 ```
+
+Note that you will have to create the database before your perform the above command.
