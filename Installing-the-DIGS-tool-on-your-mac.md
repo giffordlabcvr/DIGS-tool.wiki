@@ -17,7 +17,7 @@ So the prerequisites are:
 ```
 xcode-select —install
 ```
-...this will install a basic developer toolkit that we need to get the software working. Should be around 130MB and takes a few mins to download and install.
+...this will install a basic developer toolkit that we need to get the software working. Should be around 130MB and takes a few mins to download and install. Annoyingly, upon installation, your computer may set XCode as the default application for opening 'developer' files (e.g with .pl, .sh, .py .xml etc etc). You'll need to reconfigure according to your preference.
 
 Once you’ve got these sorted, install MySQL. For the most part I followed the instructions on this webpage: http://bixsolutions.net/forum/thread-8.html
 
