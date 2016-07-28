@@ -55,7 +55,7 @@ mysql> GRANT ALL PRIVILEGES ON *.* to ‘username'@'localhost' IDENTIFIED BY ‘
 ```
 Now you need to install the perl module that interfaces the DIGS scripts with mysql. Now we'll use CPAN -network of perl modules and content built into perl. I've always found it a bit of a nightmare to navigate, but I'm assured by my elders and betters that it's actually very useful for those using perl on a regular basis.
 
-So, start up CPAN:
+So, fire up CPAN:
 
 ```
 perl -MCPAN -e ‘shell’
@@ -126,7 +126,7 @@ $DIGS_HOME
 
 Try navigating to them by cd’ing into them from the command line - you should be able to tab complete and enter the directories.
 
-Next step is to set up your screen. You will need a files of reference and probe sequences (in FASTA), and a control file. I’ve attached sample files for you to check out. Manual’s got more info too. Any more questions just hit me up.
+Next step is to set up your screen. You will need a files of reference and probe sequences (in FASTA), and a control file. Read the relevant parts of this wiki for more information.
 
 Once your files are in order, navigate to DIGS directory and check to see if pipeline.pl (the main DIGS script) works. Executing:
 
@@ -134,7 +134,7 @@ Once your files are in order, navigate to DIGS directory and check to see if pip
 ./pipeline.pl -h
 ```
 
-Should give you this:
+Should give you something like this:
 
 ```
 pc231-222:~ tristandennis$ pipeline.pl -h
@@ -156,9 +156,9 @@ Now you need to create your screening database, so first run as follows:
 ./pipeline –m=1 –i=[path to control file]
 ```
 
-Check to see if it’s worked by firing up Sequel Pro and logging in with your MySQL credentials:
+Check to see if it’s worked by opening your SQL client and logging in with your MySQL credentials:
 
-Familiarise yourself with the interface, and check this panel for the database. If it’s worked, it should be there.
+Familiarise yourself with the interface, and check the top-left drop down menu for the database. If it’s worked, it should be there.
 
 Now read the rest of the manual, set up a genomes directory, format the genome (option 7), plus the rest of your screen. Of any errors you get, most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
 
@@ -167,4 +167,6 @@ $ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclien
 ```
 ...although bear in mind that your 'libmysqlclient' file may have a different version number (you can find out using tab command completion).
 
-If it's genome related, make sure your genome FASTAs are in a BLAST friendly format. Any more questions, drop me a line.
+If it's genome related, make sure your genome FASTAs are in a BLAST friendly format. (The format genome directory option included in the DIGS tool will handily format all your genome files for you).
+
+Any questions, send an email to t.dennis.1@research.gla.ac.uk
