@@ -1,8 +1,8 @@
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
-**[Installation and Setup](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-and-Setup)**
+**[Installing the DIGS tool](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-and-Setup)**
 
-- [Requirements](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
+- [Installation](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
 
