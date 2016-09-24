@@ -14,7 +14,7 @@
 - [Configure control file](https://github.com/giffordlabcvr/DIGS-tool/wiki/Setting-up-a-control-file)
 - [Run a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 
-**[DIGS - details]**
+**[DIGS - details](https://github.com/giffordlabcvr/DIGS-tool/wiki/Tips-&-Tricks)**
 
 - [How BLAST hits are handled](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)
 - [The screening DB](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
