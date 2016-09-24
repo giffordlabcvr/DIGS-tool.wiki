@@ -6,7 +6,7 @@
 - [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 - [Mac installation](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac)
 
-**[DIGS - basics](https://github.com/giffordlabcvr/DIGS-tool/wiki/Underlying-concept)**
+**[DIGS - basics]**
 
 - [Overview](https://github.com/robjgiff/DIGS-tool/wiki/Overview-of-DIGS)
 - [Set up target sequence DBs](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-data)
