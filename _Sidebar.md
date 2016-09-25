@@ -29,3 +29,5 @@
 - [Genome data sources](https://github.com/giffordlabcvr/DIGS-tool/wiki/Genome-sequence-data-sources)
 - [Useful SQL queries](https://github.com/giffordlabcvr/DIGS-tool/wiki/Standard-SQL-queries-for-DIGS-DBs)
 - [Run DIGS in the background](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-DIGS-in-the-background)
+- [Worked examples](https://github.com/giffordlabcvr/DIGS-tool/wiki/Worked-examples)
+
