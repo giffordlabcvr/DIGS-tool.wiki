@@ -7,7 +7,7 @@ Normal procedure is as follows:
 * First, initiate the screen in the normal way to check that it gets underway as expected:
 
 ```
-./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2
+./digs_tool.pl -i ../projects/eve/eve_vertebrates.ctl -m=2
 
 	######################################################################
 	#                                                                    #
@@ -33,7 +33,7 @@ Normal procedure is as follows:
 * That all seems fine, so press Control-Z to stop the screen, and execute the same command, but this time send the screen output to a file as follows:
 
 ```
-./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log
+./digs_tool.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log
 
 ```
 
@@ -46,7 +46,7 @@ bg
 You will see the backgrounded command printed to the screen, looking something like this:
 
 ```
-[5]+ ./pipeline.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log &
+[5]+ ./digs_tool.pl -i ../projects/eve/eve_vertebrates.ctl -m=2 > vertebrate_screen.log &
 ```
 
 * To check if the screen is running as expected, inspect the log file, e.g using 'tail':
