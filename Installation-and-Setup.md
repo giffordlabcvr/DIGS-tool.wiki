@@ -21,7 +21,7 @@ Perl is a high-level, general-purpose, interpreted programming language. The DIG
 The DIGS tool uses BLAST+, which can be obtained [here](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download).
 
 Please follow the installation instructions distributed with the BLAST+ package.
-Note: if the BLAST programs are installed, but not currently in your local path, you will need to set the correct path to a directory with the BLAST+ binaries under the $blast_bin_path variable in the pipeline.pl control script. 
+Note: if the BLAST programs are installed, but not currently in your local path, you will need to set the correct path to a directory with the BLAST+ binaries under the $blast_bin_path variable in the digs_tool.pl control script. 
 
 
 **MySQL server**
