@@ -153,7 +153,7 @@ pc231-222:~ tristandennis$ digs_tool.pl -h
 Now you need to create your screening database, so first run as follows:
 
 ```
-./pipeline –m=1 –i=[path to control file]
+./digs_tool.pl –m=1 –i=[path to control file]
 ```
 
 Check to see if it’s worked by opening your SQL client and logging in with your MySQL credentials:
