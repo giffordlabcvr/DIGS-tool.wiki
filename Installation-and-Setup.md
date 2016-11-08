@@ -1,5 +1,3 @@
-**The DIGS tool**
-
 The latest version of the DIGS tool can be obtained from the [DIGS-tool homepage](http://giffordlabcvr.github.io/DIGS-tool/).
 
 **Requirements**
