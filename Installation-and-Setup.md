@@ -24,9 +24,12 @@ The DIGS framework is based on the use of an [RDBMS](https://en.wikipedia.org/wi
 
 Information regarding the installation of MySQL on LINUX can be found [here](http://dev.mysql.com/doc/refman/5.5/en/linux-installation.html)
 
-**MySQL GUI client**
+**Where should I install DIGS**
 
-A MySQL client with a graphical user interface (GUI) - e.g. [Sequel Pro](http://www.sequelpro.com) - is a useful tool for interacting with screening databases. 
+DIGS can be installed on laptop, or a LINUX server. The latter option may be the more straightforward where there is ready access to a server that has BLAST, PERL and MySQL installed. Installing the DIGS tool on a networked server will also allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [‘Terminal’](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [‘SequelPro’](http://sequelpro.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases.  
+
+ 
+
 
 
 
