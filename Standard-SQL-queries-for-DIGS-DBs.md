@@ -50,5 +50,6 @@ ORDER BY Scaffold, Extract_start;
 #Create basic BED format from Extracted table
 select Scaffold, Extract_start, Extract_end, Assigned_gene, '.' as placeholder1, Orientation
 FROM Extracted
+ORDER BY Scaffold, Extract_start
 ```
 
