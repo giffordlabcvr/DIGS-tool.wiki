@@ -13,5 +13,3 @@ Once the database has been created, execute the following command:
 ```
 mysql -u username -p [password] [database_name] < dumpfilename.sql
 ```
-
-**Note**: you must create the database before you perform the above command.
