@@ -21,24 +21,23 @@ GROUP BY organism, assigned_name, assigned_gene
 ORDER BY assigned_name, number DESC;
 ```
 
-**Create GTF format from Extracted table**
+**Create GTF format from digs_results table**
 
 ```
-# Create GTF format from Extracted table
 SELECT 
-Scaffold, 
-Assigned_gene, 
-Extract_start, 
-Extract_end,  
+scaffold, 
+assigned_gene, 
+extract_start, 
+extract_end,  
 '.' as placeholder1, 
-Orientation,  
+orientation,  
 '.' as placeholder2,
-CONCAT('gene_id "',Assigned_name,'";') AS gene_id, 
-CONCAT('gene_name "',Assigned_name,'";') AS gene_name,
-CONCAT('transcript_id "',Assigned_name,'";') AS transcript_id,
-CONCAT('tss_id "',Assigned_name,'";') AS tss_id
-FROM Extracted
-ORDER BY Scaffold, Extract_start;
+CONCAT('gene_id "',assigned_name,'";') AS gene_id, 
+CONCAT('gene_name "',assigned_name,'";') AS gene_name,
+CONCAT('transcript_id "',assigned_name,'";') AS transcript_id,
+CONCAT('tss_id "',assigned_name,'";') AS tss_id
+FROM digs_results
+ORDER BY scaffold, extract_start;
 ```
 
 **Create basic BED format from Extracted table**
