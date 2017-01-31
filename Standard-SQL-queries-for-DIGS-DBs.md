@@ -1,27 +1,25 @@
-**How many hits in the extracted table?**
+**How many rows in the digs_results table?**
 
 ```
 # How many hits in the extracted table?
-SELECT COUNT(*) AS Number_of_hits FROM Extracted;
+SELECT COUNT(*) AS number_of_hits FROM digs_results;
 ```
 
 **Which organisms have been screened?**
 
 ```
-# Which organisms have been screened?
-SELECT DISTINCT Organism
-FROM Status
-ORDER BY Organism;
+SELECT DISTINCT organism
+FROM searches_performed
+ORDER BY organism;
 ```
 
 **Summarise DIGS results for each organism**
 
 ```
-# Summarise DIGS results for each organism
-SELECT Organism, Assigned_name, Assigned_gene, COUNT(*) AS Number 
-FROM   Extracted 
-GROUP BY Organism, Assigned_name, Assigned_gene
-ORDER BY Organism, Number DESC;
+SELECT DISTINCT organism, assigned_name, assigned_gene, COUNT(*) AS Number 
+FROM digs_results 
+GROUP BY organism, assigned_name, assigned_gene
+ORDER BY assigned_name, number DESC;
 ```
 
 **Create GTF format from Extracted table**
