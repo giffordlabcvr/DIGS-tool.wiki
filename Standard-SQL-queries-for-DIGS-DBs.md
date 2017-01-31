@@ -36,12 +36,12 @@ FROM digs_results
 ORDER BY scaffold, extract_start;
 ```
 
-**Create basic BED format from Extracted table**
+**Create basic BED format from digs_results table**
 
 ```
 #Create basic BED format from Extracted table
-SELECT Scaffold, Extract_start, Extract_end, Assigned_gene, '.' as placeholder1, Orientation
-FROM Extracted
-ORDER BY Scaffold, Extract_start
+SELECT scaffold, extract_start, extract_end, assigned_gene, '.' as placeholder1, orientation
+FROM results
+ORDER BY scaffold, extract_start
 ```
 
