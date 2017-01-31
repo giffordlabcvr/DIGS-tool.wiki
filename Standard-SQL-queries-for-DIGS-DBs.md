@@ -1,7 +1,6 @@
 **How many rows in the digs_results table?**
 
 ```
-# How many hits in the extracted table?
 SELECT COUNT(*) AS number_of_hits FROM digs_results;
 ```
 
