@@ -24,11 +24,7 @@ ORDER BY assigned_name, number DESC;
 **Create GTF format from digs_results table**
 
 ```
-SELECT 
-scaffold, 
-assigned_gene, 
-extract_start, 
-extract_end,  
+SELECT scaffold, assigned_gene, extract_start, extract_end,  
 '.' as placeholder1, 
 orientation,  
 '.' as placeholder2,
