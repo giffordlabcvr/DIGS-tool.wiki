@@ -14,9 +14,8 @@ BEGIN SCREENSETS;
     query_aa_fasta=[path to file with amino acid probes];
     reference_aa_fasta=[path to file with amino acid references];
     output_path=[path to output folder];
-    bit_score_min_tblastn=100;
+    bitscore_min_tblastn=100;
     seq_length_minimum=100;
-    redundancy_mode=2;
     defragment_range=100;
 ENDBLOCK;
 
