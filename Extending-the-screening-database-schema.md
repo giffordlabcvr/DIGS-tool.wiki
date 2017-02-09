@@ -1,7 +1,7 @@
-The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. In the example below, we upload a table that includes detailed taxonomy of sequences included in the reference library.
+The addition of new tables to the screening database allows additional data to be leveraged in SQL queries. Examples of the kinds of tables that might be added include include extra information about reference sequences, genomes, and chromosomes. The DIGS tool includes a utility function for adding new tables (which can also be done via a MySQL client). In the example below, we use this utiliyu upload a table that includes detailed taxonomy of sequences included in the reference library.
 
 ```
-rob$ ./digs_tool.pl -i=ctl/eves.ctl -m=7
+rob$ ./digs_tool.pl -i=ctl/eves.ctl -u=1
 
 	######################################################################
 	#                                                                    #
