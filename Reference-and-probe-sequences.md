@@ -1,6 +1,6 @@
 **Creating a reference sequence library**
 
-DIGS requires a library of FASTA-formatted sequences to provide (i) **probes** for the first step pf paired BLAST, and (ii) **reference sequences** for the second step of paired BLAST. 
+DIGS requires a library of FASTA-formatted **reference sequences** for the gene or genetic element under investigation. Probes for screening are selected from the reference library.
 
 [[images/FASTA-format.png]]
 
