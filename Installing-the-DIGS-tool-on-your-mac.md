@@ -137,17 +137,19 @@ Once your files are in order, navigate to DIGS directory and check to see if dig
 Should give you something like this:
 
 ```
-pc231-222:~ tristandennis$ digs_tool.pl -h
+	 ### DIGS version 1.13
+	 ### usage: ./digs_tool.pl m=[option] -i=[control file] -h=[help]
 
- Usage: /Users/tristandennis/DIGS/digs_tool.pl -m=[option] -i=[control file]
+	 ### Main functions
 
- -m=1  Create screening DB
- -m=2  Screen
- -m=3  Reassign
- -m=4  Flush screening DB
- -m=5  Drop screening DB
- -m=6  Manage ancillary tables
- -m=7  Format genome directory ($DIGS_GENOMES)
+	 -m=1  Prepare target files (index files for BLAST)
+	 -m=2  Do DIGS
+	 -m=3  Reassign loci
+	 -m=4  Defragment loci
+	 -m=5  Consolidate loci
+
+	 Genome path = '/Users/admdart/Genomes/'
+	 Run  ./digs_tool.pl -e to see information on utility functions
 
 ```
 Now you need to create your screening database, so first run as follows:
