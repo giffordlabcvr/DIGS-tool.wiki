@@ -153,7 +153,7 @@ Should give you something like this:
 
 ```
 
-Now set up a directory to contain the the target files for screening, as described [here](https://github.com/giffordlabcvr/DIGS-tool/wiki/Set-up-target-sequence-DBs).
+Now set up a directory to contain target files for screening (i.e. genome and/or transcriptome assemblies, PacBio reads) as described [here](https://github.com/giffordlabcvr/DIGS-tool/wiki/Set-up-target-sequence-DBs).
 
 Of any errors you get, most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
 
