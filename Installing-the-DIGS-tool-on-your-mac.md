@@ -2,7 +2,7 @@
 
 Installing the DIGS tool on your Mac PC can be a convenient way to perform screens without the need for a network connection. Do bear in mind that you'll need to keep local copies of all the genomes you plan to screen, which may eat up a fair amount of disk space.  
 
-[Homebrew](http://brew.sh/) is really useful for installing packages - it does it automatically so you don’t have to fiddle around. It’s got quite a lot of useful stuff for science too.
+[Homebrew](http://brew.sh/) is really useful for installing packages - it does it automatically so you don’t have to https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-the-DIGS-tool-on-your-mac/_editfiddle around. It’s got quite a lot of useful stuff for science too.
 
 So the prerequisites are:
 
@@ -51,7 +51,7 @@ mysql -u root -p
 ...to see if it’s worked. If you prefer to use a different account to root to administrate databases, log in to mysql and type.
 
 ```
-mysql> GRANT ALL PRIVILEGES ON *.* to ‘username'@'localhost' IDENTIFIED BY ‘password';
+mysql> GRANT ALL PRIVILEGES ON *.* to 'username'@'localhost' IDENTIFIED BY 'password';
 ```
 Now you need to install the perl module that interfaces the DIGS scripts with mysql. Now we'll use CPAN -network of perl modules and content built into perl. Start CPAN:
 
