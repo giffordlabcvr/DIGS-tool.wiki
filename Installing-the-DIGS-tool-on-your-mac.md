@@ -152,17 +152,10 @@ Should give you something like this:
 	 Run  ./digs_tool.pl -e to see information on utility functions
 
 ```
-Now you need to create your screening database, so first run as follows:
 
-```
-./digs_tool.pl –m=1 –i=[path to control file]
-```
+Now set up a directory to contain the the target files for screening, as described [here](https://github.com/giffordlabcvr/DIGS-tool/wiki/Set-up-target-sequence-DBs).
 
-Check to see if it’s worked by opening your SQL client and logging in with your MySQL credentials:
-
-Familiarise yourself with the interface, and check the top-left drop down menu for the database. If it’s worked, it should be there.
-
-Now read the rest of the manual, set up a genomes directory, format the genome (option 7), plus the rest of your screen. Of any errors you get, most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
+Of any errors you get, most likely you’ll get an error message about the format of your genome directory, or something about the DBI. If it’s DBI related, navigate back to the mysql-dbd directory and enter this command:
 
 ```
 $ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclient.18.dylib
