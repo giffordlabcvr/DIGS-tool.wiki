@@ -53,9 +53,7 @@ mysql -u root -p
 ```
 mysql> GRANT ALL PRIVILEGES ON *.* to ‘username'@'localhost' IDENTIFIED BY ‘password';
 ```
-Now you need to install the perl module that interfaces the DIGS scripts with mysql. Now we'll use CPAN -network of perl modules and content built into perl. I've always found it a bit of a nightmare to navigate, but I'm assured by my elders and betters that it's actually very useful for those using perl on a regular basis.
-
-So, fire up CPAN:
+Now you need to install the perl module that interfaces the DIGS scripts with mysql. Now we'll use CPAN -network of perl modules and content built into perl. Start CPAN:
 
 ```
 perl -MCPAN -e ‘shell’
