@@ -7,9 +7,14 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
 
      - Download the DIGS tool
      - Install PERL, BLAST, and MySQL
-     - Set $DIGS_HOME and $DIGS_GENOMES environment variables
-     - Install Perl DBI.pm if not installed
      - Create a MySQL user for DIGS
+     - Set environment variables
+          - $DIGS_HOME
+          - $DIGS_GENOMES 
+          - $DIGS_MYSQL_USER
+          - $DIGS_MYSQL_PASSWORD 
+    - Install Perl DBI.pm if not installed
+
 
   2. Create reference sequence library and set up target sequence databases
 
