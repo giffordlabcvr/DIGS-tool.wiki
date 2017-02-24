@@ -48,7 +48,7 @@ Now log in to mysql:
 mysql -u root -p
 ```
 
-...to see if it’s worked. The writer on the website prefers to use a different account to root to admin databases, don’t know why but if you agree, you can too. Log in to mysql and type.
+...to see if it’s worked. If you prefer to use a different account to root to administrate databases, log in to mysql and type.
 
 ```
 mysql> GRANT ALL PRIVILEGES ON *.* to ‘username'@'localhost' IDENTIFIED BY ‘password';
