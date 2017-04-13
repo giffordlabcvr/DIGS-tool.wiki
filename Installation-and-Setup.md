@@ -8,7 +8,7 @@ The tool can be installed on any system that runs these programs, but some detai
 
 **Perl**
 
-Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](http://dbi.Perl.org/) (database interface) module installed. Installing the DBI module is usually straightforward. However, there are some well recognized issues using this Perl module on Macintosh computers. This guide includes [instructions](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-DIGS-on-your-mac) for resolving these issues should they arise.
+Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](http://dbi.Perl.org/) (database interface) module installed. 
 
 **BLAST**
 
