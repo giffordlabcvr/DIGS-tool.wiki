@@ -5,7 +5,7 @@ rob$ ./digs_tool.pl -i=ctl/eves.ctl -u=1
 
 	######################################################################
 	#                                                                    #
-	#                              DIGS 1.1                              #
+	#                              DIGS 1.13                             #
 	#                Database-Integrated Genome Screening                #
 	#                         Robert J. Gifford                          #
 	#                   <robert.gifford@glasgow.ac.uk>                   #
@@ -39,9 +39,9 @@ rob$ ./digs_tool.pl -i=ctl/eves.ctl -u=1
 
 	 Choose an option (1/2/3/4): 1
 
-	 What is the name of the new table? : EVE_data
+	 What is the name of the new table? : eve_data
 
-	 Creating ancillary table 'EVE_data' in EVEs screening database
+	 Creating ancillary table 'eve_data' in EVEs screening database
 	 Row count 1: uploading value 'Mononegavirales' to field 'Superfamily'
 	 Row count 1: uploading value 'Exogenous' to field 'State'
 	 Row count 1: uploading value 'Bornavirus' to field 'Family'
@@ -53,9 +53,9 @@ rob$ ./digs_tool.pl -i=ctl/eves.ctl -u=1
 This allows us to execute an SQL query that summarises hits based on data in the new table, for example:
 
 ```
-SELECT Genus, COUNT(*) AS Number 
-FROM Extracted, EVE_data
-WHERE Extracted.Assigned_name = EVE_data.name
+SELECT Genus, COUNT(*) AS number 
+FROM digs_results, eve_data
+WHERE digs_results.assigned_name = eve_data.name
 GROUP BY Genus
 ```
 ...produces output as follows:
