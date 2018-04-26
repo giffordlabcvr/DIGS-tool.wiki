@@ -10,7 +10,7 @@ Steps involved in installing the DIGS tool and using it to perform DIGS:
      - Create a MySQL user for DIGS
      - Set environment variables
           - $DIGS_HOME
-          - $DIGS_GENOMES 
+          - $DIGS_GENOMES
           - $DIGS_MYSQL_USER
           - $DIGS_MYSQL_PASSWORD 
     - Install Perl DBI.pm if not installed
