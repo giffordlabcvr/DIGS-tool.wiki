@@ -47,8 +47,6 @@ Away from LINUX, things are less predicable. On Macintosh computers one PERL lib
 
 So far, we have not attempted to install DIGS on a Windows computer, though this is in theory possible, since all the required components including [BLAST](http://www.ncbi.nlm.nih.gov/books/NBK52637/), [MySQL](https://www.mysql.com/why-mysql/windows/) and [PERL](http://learn.perl.org/installing/windows.html) are available for this platform. If you have attempted this, we'd like to hear about your experience and support you if possible - send us an email!
 
-Before setting up your own, bespoke screening pipeline, you may want to test-run DIGS using some of the [examples included in this repo](https://github.com/giffordlabcvr/DIGS-tool/wiki/Worked-examples-using-DIGS).
-
 &nbsp;
 
 *Step 2: setting up your DIGS screen*
