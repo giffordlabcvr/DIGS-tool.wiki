@@ -1,4 +1,5 @@
 The latest version of the DIGS tool can be obtained from the [DIGS-tool homepage](http://giffordlabcvr.github.io/DIGS-tool/).
+
 Note: a [docker file for DIGS](https://github.com/giffordlabcvr/DIGS-tool/files/2075577/DIGS-tool_Dockerfile.zip) has been created by [Robert Herczeg](https://github.com/buco).
 
 
