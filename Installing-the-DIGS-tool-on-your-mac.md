@@ -162,4 +162,3 @@ $ sudo ln -s /usr/local/mysql/lib/libmysqlclient.18.dylib /usr/lib/libmysqlclien
 
 If it's genome related, make sure your genome FASTAs are in a BLAST friendly format. (The format genome directory option included in the DIGS tool will handily format all your genome files for you).
 
-Any questions, send an email to t.dennis.1@research.gla.ac.uk
