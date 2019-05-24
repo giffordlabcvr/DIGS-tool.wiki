@@ -1,6 +1,6 @@
 The latest version of the DIGS tool can be obtained from the [DIGS-tool homepage](http://giffordlabcvr.github.io/DIGS-tool/).
 
-In theory the DIGS tool can be installed on mac or  linux, but due to the ongoing issues using PERL and MySQL on macs (e.g. see [here](http://www.ensembl.info/2013/09/09/installing-perl-dbdmysql-and-ensembl-on-osx/) [here](http://www.dimasyusuf.com/installing-dbd-mysql-on-os-x-el-capitan/) and [here](https://josephhall.org/nqb2/index.php/dbdmysql_macosx)) I would not recommend attempting a mac install unless you are familiar with these issues, or else have a lot of time and patience.
+In theory the DIGS tool can be installed on mac or  linux, but due to the ongoing issues using PERL and MySQL on macs (e.g. see [here](http://www.ensembl.info/2013/09/09/installing-perl-dbdmysql-and-ensembl-on-osx/), [here](http://www.dimasyusuf.com/installing-dbd-mysql-on-os-x-el-capitan/), and [here](https://josephhall.org/nqb2/index.php/dbdmysql_macosx)) I would not recommend attempting a mac install unless you are familiar with these issues, or else have a lot of time and patience.
 
 Note: a [docker file for DIGS](https://github.com/giffordlabcvr/DIGS-tool/files/2075577/DIGS-tool_Dockerfile.zip) has been created by [Robert Herczeg](https://github.com/buco).
 
