@@ -16,7 +16,6 @@
 **[DIGS - details](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)**
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
 - [Extending the DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
-- [Exploring with DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
 
 **[Tips & Tricks](https://github.com/giffordlabcvr/DIGS-tool/wiki/Tips-&-Tricks)**
 
