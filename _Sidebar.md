@@ -14,9 +14,6 @@
 - [Run a screen](https://github.com/giffordlabcvr/DIGS-tool/wiki/Running-a-screen)
 
 **[DIGS - details](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)**
-
-- [How BLAST hits are handled](https://github.com/giffordlabcvr/DIGS-tool/wiki/Redundant,-overlapping-&-fragmented-hits)
-- [The screening DB](https://github.com/giffordlabcvr/DIGS-tool/wiki/The-screening-database)
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
 - [Extending the DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 - [Exploring with DIGS](https://github.com/giffordlabcvr/DIGS-tool/wiki/Iterating-DIGS)
