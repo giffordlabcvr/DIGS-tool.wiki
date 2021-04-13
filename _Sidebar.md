@@ -16,8 +16,3 @@
 - [Interrogating DIGS output](https://github.com/giffordlabcvr/DIGS-tool/wiki/Interrogating-DIGS-output)
 - [Extending the DB schema](https://github.com/giffordlabcvr/DIGS-tool/wiki/Extending-the-screening-database-schema)
 
-**[Tips & Tricks](https://github.com/giffordlabcvr/DIGS-tool/wiki/Tips-&-Tricks)**
-
-- [Control file reference](https://github.com/giffordlabcvr/DIGS-tool/wiki/Control-file-parameters-for-the-DIGS-tool)
-- [Archiving and restoring DBs](https://github.com/giffordlabcvr/DIGS-tool/wiki/Archiving-screening-databases)
-- [Useful SQL queries](https://github.com/giffordlabcvr/DIGS-tool/wiki/Standard-SQL-queries-for-DIGS-DBs)
