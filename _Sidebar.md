@@ -3,7 +3,6 @@
 **[Installing the DIGS tool](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-and-Setup)**
 
 - [Installation](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
-- [Quick start](https://github.com/robjgiff/DIGS-tool/wiki/Quick-start)
 
 **[DIGS - basics](https://github.com/giffordlabcvr/DIGS-tool/wiki/Overview-of-DIGS)**
 
