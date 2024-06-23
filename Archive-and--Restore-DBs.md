@@ -1,5 +1,3 @@
-# Archiving and Restoring Databases
-
 Database dump files can be generated using the `mysqldump` program (part of the MySQL distribution). For example:
 
 ```bash
