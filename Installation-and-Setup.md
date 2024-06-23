@@ -31,7 +31,7 @@ Information regarding the installation of MySQL on LINUX can be found [here](htt
 A MySQL client with a graphical user interface (GUI) - e.g. [Sequel Ace](https://sequel-ace.com/) - is a useful tool for interacting with screening databases. 
 
 
-## Breakdown of set-up steps:
+## Breakdown of Installation Steps:
 
 ### Step 1: Install and Configure DIGS
 
