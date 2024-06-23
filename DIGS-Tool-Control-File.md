@@ -1,5 +1,3 @@
-## Structure of the DIGS Control File
-
 Control files are structured as NEXUS-style blocks delineated by BEGIN and ENDBLOCK tokens.
 
 Below is an annotated example of a DIGS control file for a polypeptide-based screen:
