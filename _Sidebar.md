@@ -16,7 +16,7 @@
 1. **[[Target Database (tDB)]]**
 2. **[[Reference Sequence Library (RSL)]]**
 3. **[[Query Sequences (Probes)]]**
-4. **[[DIGS Tool Control File]]**
+4. **[[Control File]]**
 
 ## Process
 
