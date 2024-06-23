@@ -1,5 +1,3 @@
-## Quick Start
-
 To run the DIGS tool requires [PERL](https://www.perl.org/), [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) and [MySQL](https://dev.mysql.com/downloads/mysql/) (or a supported fork of MySQL such as MariaDB).
 
 Steps involved in installing the DIGS tool and using it to perform DIGS are as follows:
