@@ -2,31 +2,31 @@
 
 1. **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 2. **[[Introduction]]**
-3. **[[Getting-Started]]**
+3. **[[Getting Started]]**
 
 ## Components
 
-1. **[[Project-Database]]**
-2. **[[Target-Database-(tDB)]]**
-3. **[[Reference-Sequence-Library-(RSL)]]**
-4. **[[Selecting-Probes]]**
-5. **[[DIGS-Tool-Control-File]]**
+1. **[[Project Database]]**
+2. **[[Target Database (tDB)]]**
+3. **[[Reference Sequence Library (RSL)]]**
+4. **[[Selecting Probes]]**
+5. **[[DIGS Tool Control File]]**
 
 ## Process
 
-1. **[[Running-a-Screen]]**
+1. **[[Running a Screen]]**
 2. **[[Iteration]]**
 
 ## Extra
 
-1. **[[Archive-and-Restore-DBs]]**
+1. **[[Archive and Restore DBs]]**
 2. **[[Usage Examples]]**
-3. **[[Extend-Project-DB-Schema]]**
+3. **[[Extend Project DB Schema]]**
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
 6. **[[Disclaimer]]**
-7. **[[Example-SQL]]**
+7. **[[Example SQL]]**
 
 ## Development
 
-1. **[[Code-Summary]]**
+1. **[[Code Summary]]**
