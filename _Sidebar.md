@@ -24,18 +24,20 @@
 2. **[[Project Database]]**
 3. **[[Merging Contiguous Hits]]**
 4. **[[Database Querying]]**
-5. **[[Re‐Classify-Results]]**
-6. **[[Iteration]]**
+5. **[[Extend Project DB Schema]]**
+6. **[[Re‐Classify-Results]]**
+
+## Reference
+
+1. **[[Example SQL]]**
+2. **[[Archive and Restore DBs]]**
 
 ## Further Information
 
-2. **[[FAQ]]**
+1. **[[FAQ]]**
 2. **[[Usage Examples]]**
-4. **[[Archive and Restore DBs]]**
-4. **[[Extend Project DB Schema]]**
-5. **[[Example SQL]]**
-6. **[[NCBI taxonomy DB]]**
-7. **[[Mac-Installation]]**
+3. **[[NCBI taxonomy DB]]**
+4. **[[Mac-Installation]]**
 
 ## Development
 
