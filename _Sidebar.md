@@ -14,7 +14,7 @@
 ## Process
 
 1. **[[Running a Screen]]**
-2. **[[Merging]]**
+2. **[[Merging-Contiguous-Hits]]**
 3. **[[Example SQL]]**
 4. **[[Iteration]]**
 
