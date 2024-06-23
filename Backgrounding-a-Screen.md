@@ -1,5 +1,3 @@
-## Running a screen in the background
-
 Since similarity search-based screens can take hours or days to complete, you may want to run your screen 'in the background', particularly if you are running DIGS on a networked server that you connect to remotely. This can be done as follows. First start the digs_tool.pl as follows:
 
 ```
