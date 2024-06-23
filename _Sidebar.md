@@ -35,9 +35,8 @@
 ## Further Information
 
 1. **[[FAQ]]**
-2. **[[Usage Examples]]**
-3. **[[NCBI taxonomy DB]]**
-4. **[[Mac-Installation]]**
+2. **[[NCBI taxonomy DB]]**
+3. **[[Mac-Installation]]**
 
 ## Source Code
 
