@@ -4,7 +4,7 @@ The latest version of the DIGS tool can be obtained from the [DIGS-tool homepage
 
 In theory the DIGS tool can be installed on mac or  linux, but due to the ongoing issues using PERL and MySQL on macs (e.g. see [here](http://www.ensembl.info/2013/09/09/installing-perl-dbdmysql-and-ensembl-on-osx/), [here](http://www.dimasyusuf.com/installing-dbd-mysql-on-os-x-el-capitan/), and [here](https://josephhall.org/nqb2/index.php/dbdmysql_macosx)) I would not recommend attempting a mac install unless you are familiar with these issues, or else have a lot of time and patience.
 
-### Requirements
+## Requirements
 
 The DIGS tool requires [PERL](https://www.perl.org/), the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system (RDBMS). 
 
