@@ -5,6 +5,8 @@
 3. **[[Overview]]**
 4. **[[Installation and Setup]]**
 5. **[[Getting Started]]**
+6. **[[Exploration Phase]]**
+7. **[[Analysis Phase]]**
 
 ## Components
 
@@ -17,9 +19,9 @@
 
 1. **[[Running a Screen]]**
 2. **[[Project Database]]**
-3. **[[Merging-Contiguous-Hits]]**
+3. **[[Merging Contiguous Hits]]**
 4. **[[Example SQL]]**
-5. **[[Re‐Classify-Results]]**
+5. **[[Re-Classify Results]]**
 6. **[[Iteration]]**
 
 ## Extra
