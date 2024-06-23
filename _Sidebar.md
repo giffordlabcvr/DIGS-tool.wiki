@@ -26,9 +26,9 @@
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
 6. **[[Mac-Installation]]**
+7. **[[Disclaimer]]**
 
 ## Development
 
 1. **[[Code Summary]]**
 
-## [[Disclaimer]]
