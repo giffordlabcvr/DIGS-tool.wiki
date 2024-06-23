@@ -14,6 +14,7 @@ and run the digs_tool.pl script using your project control file and the -m=3 opt
 as shown here:
 
 
+```
 ./digs_tool.pl -m=3 -i ../projects/eve/erv_1_lenti.ctl 
 
 
@@ -24,7 +25,7 @@ Reference library: 59 amino acid sequences
 
 
 Enter a WHERE statement to limit reaasign (Optional) : WHERE assigned_name = 'RELIK'
-
+```
 
 The option to limit the reassign via a WHERE statement is presented.
 This can save time when the aim is to reassign only a subset of hits 
