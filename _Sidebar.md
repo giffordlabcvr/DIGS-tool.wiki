@@ -2,21 +2,16 @@
 
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
-**[[Introduction]]**
-
-**[[Getting-Started]]**
+1. **[[Introduction]]**
+2. **[[Getting-Started]]**
 
 ## Components
 
-**[[Project-Database]]**
-
-**[[Target-Database-(tDB)]]**
-
-**[[Reference-Sequence-Library-(RSL)]]**
-
-**[[Selecting-Probes]]**
-
-**[[DIGS-Tool-Control-File]]**
+1. **[[Project-Database]]**
+3. **[[Target-Database-(tDB)]]**
+4. **[[Reference-Sequence-Library-(RSL)]]**
+5. **[[Selecting-Probes]]**
+6. **[[DIGS-Tool-Control-File]]**
 
 ## Process
 
