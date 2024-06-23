@@ -5,7 +5,7 @@ The DIGS tool is designed for screening local sequence databases. This 'target d
 ```
 target_database/species_group/species_name/data_type/version/file_name.fasta
 ```
-The top directory level should be the path to the tDB specified under the DIGS environment variable ($DIGS_GENOMES).
+The top directory level should be the path to the tDB specified under the DIGS environment variable `$DIGS_GENOMES`.
 
 [[images/TargetFileDirectory.png]]
 
