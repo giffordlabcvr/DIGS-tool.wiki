@@ -1,4 +1,4 @@
-## DIGS Tool Documentation
+## DIGS Tool
 
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
@@ -10,6 +10,10 @@
 
 **[[Project-Database]]**
 
+**[[Target-Database-(tDB)]]**
+
 **[[Reference-Sequence-Library-(RSL)]]**
 
 **[[Selecting-Probes]]**
+
+
