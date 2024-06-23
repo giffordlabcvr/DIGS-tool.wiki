@@ -8,18 +8,18 @@
 
 ## Components
 
-1. **[[Project Database]]**
-2. **[[Target Database (tDB)]]**
-3. **[[Reference Sequence Library (RSL)]]**
-4. **[[Selecting Probes]]**
-5. **[[DIGS Tool Control File]]**
+1. **[[Target Database (tDB)]]**
+2. **[[Reference Sequence Library (RSL)]]**
+3. **[[Selecting Probes]]**
+4. **[[DIGS Tool Control File]]**
 
 ## Process
 
 1. **[[Running a Screen]]**
-2. **[[Merging-Contiguous-Hits]]**
-3. **[[Example SQL]]**
-4. **[[Iteration]]**
+2. **[[Project Database]]**
+3. **[[Merging-Contiguous-Hits]]**
+4. **[[Example SQL]]**
+5. **[[Iteration]]**
 
 ## Extra
 
