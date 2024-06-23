@@ -25,7 +25,7 @@
 5. **[[Re‐Classify-Results]]**
 6. **[[Iteration]]**
 
-## Extra
+## Further Information
 
 2. **[[FAQ]]**
 2. **[[Usage Examples]]**
