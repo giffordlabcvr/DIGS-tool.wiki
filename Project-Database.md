@@ -1,8 +1,4 @@
 
-DIGS
-Database-Integrated Genome Screening
-Home Background DIGS Manual Download GitHub
-DIGS project database schema
 
 DIGS project databases have a core schema consisting of five tables. Of these, only three core tables are relevant to the typical DIGS user, the remaining two (indicated in grey) are used internally by the DIGS tool and can be ignored under ordinary circumstances.
 
