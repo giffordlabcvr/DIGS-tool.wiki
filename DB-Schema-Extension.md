@@ -1,5 +1,3 @@
-# Extending the Database Schema of a DIGS Project
-
 Adding new tables to the screening database allows you to leverage additional data in SQL queries. Examples of such tables might include extra information about reference sequences, genomes, and chromosomes. The DIGS tool includes a utility function for adding new tables. This can also be done via a MySQL client, but the console-based functions provided by the DIGS tool may be useful for quick management of DIGS screening databases from the terminal.
 
 In the example below, we use this utility to add a table that includes detailed taxonomy of sequences included in the reference library.
