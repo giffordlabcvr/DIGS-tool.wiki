@@ -1,13 +1,3 @@
-
-### Input Data Components
-
-1. **Target Database (TDb):** A collection of whole genome sequence or transcriptome assemblies serving as the target for similarity searches.
-2. **Query Sequences (Probes):** Input sequences for similarity searches of the Target Database.
-3. **Reference Sequence Library (RSL):** Represents the genetic diversity associated with the genome feature(s) under investigation.
-
-## Database-Integrated Genome Screening (DIGS)
-
-
 ## Screening genomes in silico
 
 Sequence similarity search tools, such as the Basic Local Alignment Search Tool (BLAST), are essential for biological sequence analysis. These tools detect regions of local similarity between molecular sequences and are invaluable for various purposes. They can be used to characterize a locus in detail, helping to identify the coordinates of specific sequence features at the protein or nucleic acid level (e.g., conserved protein motifs, oligonucleotide primer sites). 
