@@ -39,9 +39,9 @@ Steps involved in installing the DIGS tool and using it to perform DIGS are as f
 
 2. **Install required software**:
 
-    - PERL
-    - BLAST
-    - MySQL
+    - [PERL](https://www.perl.org/)
+    - [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+    - [MySQL](https://dev.mysql.com/downloads/mysql/)
 
 3. **Set environment variables**:
 
