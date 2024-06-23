@@ -1,4 +1,4 @@
 
-[[images/UserGuideCover.png]]
+[[./images/UserGuideCover.png]]
 
 
