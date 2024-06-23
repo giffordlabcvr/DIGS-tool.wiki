@@ -1,3 +1,2 @@
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 - [Installation](https://github.com/robjgiff/DIGS-tool/wiki/Installation-and-Setup)
-- [Set up target sequences](https://github.com/giffordlabcvr/DIGS-tool/wiki/Set-up-target-sequence-DBs)
