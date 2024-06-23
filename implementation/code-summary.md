@@ -1,5 +1,6 @@
-### DIGS
+## DIGS
 
+```
 modules/DIGS/Pipeline.pm:# Subroutine:  new
 modules/DIGS/Pipeline.pm:# Subroutine:  run_digs_function
 modules/DIGS/Pipeline.pm:# Subroutine:  create_screening_db
@@ -65,10 +66,11 @@ modules/DIGS/DB.pm:# Subroutine:  retrieve_sequences
 modules/DIGS/DB.pm:# Subroutine:  drop_screening_db
 modules/DIGS/DB.pm:# Subroutine:  flush_screening_db 
 
+```
 
-### Interface
+## Interface
 
-
+```
 modules/Interface/BLAST.pm:# Subroutine:  new
 modules/Interface/BLAST.pm:# Subroutine:  BLAST - used with PIPELINE screens
 modules/Interface/BLAST.pm:# Subroutine:  parse_tab_format_results
@@ -84,9 +86,11 @@ modules/Interface/MySQLtable.pm:# Subroutine:  update
 modules/Interface/MySQLtable.pm:# Subroutine:  delete_rows
 modules/Interface/MySQLtable.pm:# Subroutine:  flush
 modules/Interface/MySQLtable.pm:# Subroutine:  reset_primary_key
+```
 
-### Base
+## Base
 
+```
 modules/Base/Console.pm:# Subroutine:  new
 modules/Base/Console.pm:# Subroutine:  refresh_console
 modules/Base/Console.pm:# Subroutine:  show_about_box 
@@ -130,7 +134,7 @@ modules/Base/Sequence.pm:# Subroutine:  extract_subsequence
 modules/Base/Sequence.pm:# Subroutine:  get_translations 
 modules/Base/Sequence.pm:# Subroutine:  get_codon_list
 modules/Base/Sequence.pm:# Subroutine:  codon2aa
-
+```
 
 
 
