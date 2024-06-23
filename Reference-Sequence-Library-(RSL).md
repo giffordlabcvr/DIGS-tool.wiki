@@ -1,3 +1,5 @@
+DIGS is a **project-based framework** in which investigations are centered around a **genome feature** of interest. Any genome feature can be investigated in principle, so long as it contains sufficient sequence conservation to be reliably detected in a similarity search.
+
 DIGS requires a library of FASTA-formatted **reference sequences** for the gene or genetic element under investigation. Probes for screening are selected from the reference library.
 
 The '**reference sequence library**' is a curated set of sequences relevant to the genome feature under investigation. Usually, this will consist of:
