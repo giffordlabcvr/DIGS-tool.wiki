@@ -7,6 +7,8 @@ target_database/species_group/species_name/data_type/version/file_name.fasta
 ```
 The top directory level should be the path to the tDB specified under the DIGS environment variable ($DIGS_GENOMES).
 
+[[images/TargetFileDirectory.png]]
+
 This directory should contain sub-directories that organise tDB files by species group (e.g. plants, animals, mammals, insects). The group names are up to the user.
 
 Within the 'species group' directory, tDB files are grouped according to the species from which they were generated. We advise the use of Latin binomial species names (e.g. homo_sapiens).
