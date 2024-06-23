@@ -34,13 +34,9 @@ Steps involved in installing the DIGS tool and using it to perform DIGS are as f
 
 ### Step 1: Install and Configure DIGS
 
-1. **[Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool **:
-   ```
-   sh
-   git clone https://github.com/username/DIGS.git
-   cd DIGS
-   ```
-   
+1. **[Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool**
+
+
 2. **Install required software**:
 
     - PERL
