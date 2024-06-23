@@ -25,6 +25,7 @@
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
 6. **[[Disclaimer]]**
+7. **[[Example-SQL]]**
 
 ## Development
 
