@@ -1,8 +1,7 @@
 ## DIGS Tool
 
-1. **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
-2. **[[Introduction]]**
-3. **[[Getting Started]]**
+1. **[Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
+2. **[[Getting Started]]**
 
 ## Components
 
