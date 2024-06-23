@@ -24,7 +24,7 @@
 3. **[[Extend-Project-DB-Schema]]**
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
-6. **[[[Disclaimer]]**
+6. **[[Disclaimer]]**
 
 ## Development
 
