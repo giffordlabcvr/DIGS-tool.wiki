@@ -1,45 +1,36 @@
 ## Quick Start
 
-**Quick start**
+To run the DIGS tool requires [PERL](https://www.perl.org/), [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) and [MySQL](https://dev.mysql.com/downloads/mysql/) (or a supported fork of MySQL such as MariaDB).
 
-Steps involved in installing the DIGS tool and using it to perform DIGS:
+Steps involved in installing the DIGS tool and using it to perform DIGS are as follows:
 
-```
-  1. Install and configure DIGS 
+1. Install and configure DIGS
+    - [Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool
+    - Install [PERL](https://www.perl.org/), [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) and [MySQL](https://dev.mysql.com/downloads/mysql/)
+    - Install Perl `DBI` and `DBD::MySQL` packages (if they are not already installed)
+    - Set `$DIGS_HOME` and `$DIGS_GENOMES` environment variables
+        - `$DIGS_HOME` = path to DIGS tool directory
+        - `$DIGS_GENOMES` = path to the top level of the target database (tDB) directory (see below)
+    - Create a MySQL user for DIGS
+    - Set `$DIGS_MYSQL_USER` and `$DIGS_MYSQL_PASSWORD` environment variables
 
-     - Download the DIGS tool
-     - Install PERL, BLAST, and MySQL
-     - Create a MySQL user for DIGS
-     - Set environment variables
-          - $DIGS_HOME
-          - $DIGS_GENOMES
-          - $DIGS_MYSQL_USER
-          - $DIGS_MYSQL_PASSWORD 
-    - Install Perl DBI.pm if not installed
+3. Create reference sequence library (RSL) and set up target database
 
+4. Create a control file for a DIGS project
 
-  2. Create reference sequence library and set up target sequence databases
+5. Run the DIGS screen based on the control file
 
-  3. Create control file for a DIGS project
+6. Interrogate the output of DIGS 
 
-  4. Run the DIGS screen based on the control file
+7. Update reference libraries and repeat steps 4+5 using updated information 
 
-  5. Interrogate the output of DIGS 
+**Step 1** and its sub-components are one-offs associated with initial set-up of the DIGS tool. 
 
-  6. Update reference libraries and repeat steps 4+5 using updated information 
+**Steps 2-3** refer to the set-up of individual DIGS projects, and will need to be repeated for each distinct screen.
 
-```
+**Steps 4-6** encapsulate the actual DIGS process. **Step 5** can entail analysis within the screening database (i.e. using [SQL](https://github.com/giffordlabcvr/DIGS-tool/blob/master/md/useful-sql.md), but may also entail the analysis of DIGS output in external programs (e.g. phylogeny packages, statistical analysis programs). Iterating on a DIGS project (**Step 6**) is optional. However, it is anticipated that many DIGS projects will be heuristic in nature, and these will commonly require iteration.
 
-
-
-
-
-
-
-
-
-
-Follow these steps to install the DIGS tool and use it for genome screening:
+## Breakdown of set-up steps:
 
 ### Step 1: Install and Configure DIGS
 
@@ -74,75 +65,4 @@ Follow these steps to install the DIGS tool and use it for genome screening:
    CREATE USER 'digs_user'@'localhost' IDENTIFIED BY 'password';
    GRANT ALL PRIVILEGES ON *.* TO 'digs_user'@'localhost';
    ```
-
-*Note: Step 1 is a one-time setup for the DIGS tool*
-
-
-### Step 2: Create Reference Sequence Library and Set Up Target Sequence Databases
-
-Prepare your reference sequences and target sequence databases.
-
-
-### Step 3: Create a Control File for a DIGS Project
-
-Use the provided template (`template.ctl`) to create a control file for your DIGS project. This step also needs to be repeated for each new project.
-
-### Step 4: Run the DIGS Screen Based on the Control File
-
-Execute the DIGS screen:
-
-   ```
-   perl run_digs.pl -c /path/to/control_file.ctl
-   ```
-
-### Step 5: Interrogate the Output of DIGS
-
-Analyze the results using SQL queries within the screening database or external analysis tools (e.g., phylogeny packages, statistical analysis programs).
-
-## Estimated Time for Setup and Screening
-
-### Step 1: Installing the Required Components for DIGS
-
-This step is typically straightforward but may vary depending on your platform:
-
-- **Linux/UNIX**: Installation should take a few minutes, especially on a bioinformatics server.
-- **Mac**: May require additional steps to install the `DBD::MySQL` Perl library. Refer to our wiki page for detailed instructions.
-- **Windows**: Not officially tested. Installation is theoretically possible as all required components (BLAST, MySQL, PERL) are available for Windows. Please contact us with your experience.
-
-Before setting up your pipeline, consider test-running DIGS using the included examples.
-
-
-### Step 2: Setting Up Your DIGS Screen
-
-Take time to choose your probes, references, and targets. Consider the question you hope to answer through screening and anticipate any cross-matching to irrelevant sequences.
-
-### Step 3: Creating a Control File
-
-This step should only take a few minutes using the provided template.
-
-### Step 4: Running the Screen
-
-Screening is computationally intensive and may take hours to days. Progress can be monitored in the DIGS output, but duration will depend on target file size and sequence match frequency.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
