@@ -2,15 +2,15 @@
 
 1. **[Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 2. **[[Background]]**
-3. **[[Overview]]**
-4. **[[Installation and Setup]]**
-5. **[[Getting Started]]**
+2. **[[Installation and Setup]]**
+3. **[[Getting Started]]**
 
 ## Overview
 
-1. **[[Investigation-Structure]]**
-2. **[[Exploration Phase]]**
-3. **[[Analysis Phase]]**
+1. **[[Overview]]**
+2. **[[Investigation-Structure]]**
+3. **[[Exploration Phase]]**
+4. **[[Analysis Phase]]**
 
 ## Components
 
