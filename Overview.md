@@ -13,7 +13,7 @@ The DIGS tool utilizes a screening approach based on two rounds of BLAST, a stra
 The second BLAST step is included because probe sequences can often cross-match to a wide range of homologous sequences in the initial BLAST screen. For example, consider a gene that has two paralogs, ‘X’ and ‘Y’.  Screening with a probe of type X may yield hits to both X and Y. Comparing hits to a library of representative reference sequences in the second BLAST step provides an efficient means for users to discriminate which hits are more like X’s and which are more like Y’s.
 
 
-[[images/DIGS-screen-generic22.png]]
+[[images/DIGS-screen-generic.png]]
 
 
 
