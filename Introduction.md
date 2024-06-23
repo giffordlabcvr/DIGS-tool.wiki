@@ -9,3 +9,12 @@ BLAST-based approaches are particularly useful for investigating genomic feature
 While systematic BLAST screens of genome databases are crucial for many comparative genomics investigations, efficiently implementing these procedures and integrating them into bioinformatics workflows can be technically challenging.
 
 The Database-Integrated Genome-Screening (DIGS) tool aims to provide a robust and extensible framework for systematic, BLAST-based in silico screens of molecular sequence databases and for interrogating the resulting data. 
+
+
+### Input Data Components
+
+1. **Target Database (TDb):** A collection of whole genome sequence or transcriptome assemblies serving as the target for similarity searches.
+2. **Query Sequences (Probes):** Input sequences for similarity searches of the Target Database.
+3. **Reference Sequence Library (RSL):** Represents the genetic diversity associated with the genome feature(s) under investigation.
+
+
