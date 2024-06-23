@@ -1,4 +1,4 @@
-Molecular sequence data are highly information rich, and are now being generated much faster than they can be analysed. Consequently, the immense quantities of genome data accumulating in public databases are largely comprised of sequences that are at best incompletely understood.
+Molecular sequence data are highly information rich, and are now being generated much faster than they can be analysed. Consequently, the immense quantities of genome data accumulating in public databases are largely comprised of DNA sequences that are at best incompletely understood.
 
 **Systematic, sequence similarity search-based genome screening** is a powerful approach for for exploring this 'dark genome' in silico. This approach extends the basic [sequence similarity search](https://blast.ncbi.nlm.nih.gov/) by: 
 
