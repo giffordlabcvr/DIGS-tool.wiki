@@ -2,6 +2,6 @@
 
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
-**[Introduction](#Introduction)**
+**[[Introduction]]**
 
 
