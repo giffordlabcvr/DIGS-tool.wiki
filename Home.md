@@ -1,6 +1,6 @@
 [[images/UserGuideCover.png]]
 
-[[logo_digs.png]]
+[[images/logo_digs.png]]
 
 **Systematic, sequence similarity search-based genome screening** is a powerful approach for identifying and characterising genome features in silico. This approach extends the basic [sequence similarity search](https://blast.ncbi.nlm.nih.gov/) by: 
 
