@@ -21,7 +21,7 @@
 2. **[[Project Database]]**
 3. **[[Merging Contiguous Hits]]**
 4. **[[Example SQL]]**
-5. **[[Re-Classify Results]]**
+5. **[[Re Classify Results]]**
 6. **[[Iteration]]**
 
 ## Extra
