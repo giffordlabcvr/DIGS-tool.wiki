@@ -1,4 +1,4 @@
-# Database querying examples
+Examples of SQL queries used to interrogate DIGS projects databases:
 
 **How many rows in the `digs_results` table?**
 
