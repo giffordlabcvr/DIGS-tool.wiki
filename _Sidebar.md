@@ -5,9 +5,12 @@
 3. **[[Overview]]**
 4. **[[Installation and Setup]]**
 5. **[[Getting Started]]**
-6. **[[Investigation-Structure]]**
-7. **[[Exploration Phase]]**
-8. **[[Analysis Phase]]**
+
+## Overview
+
+1. **[[Investigation-Structure]]**
+2. **[[Exploration Phase]]**
+3. **[[Analysis Phase]]**
 
 ## Components
 
