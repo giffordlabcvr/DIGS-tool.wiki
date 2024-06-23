@@ -1,5 +1,3 @@
-## Installation and set-up
-
 ### The DIGS tool
 
 The latest version of the DIGS tool can be obtained as a zip archived from the main [DIGS-tool project page](http://giffordlabcvr.github.io/DIGS-tool/).
