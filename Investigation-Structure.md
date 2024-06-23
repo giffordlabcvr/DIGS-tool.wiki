@@ -9,7 +9,7 @@ Comparative studies using database-integrated genome screening (DIGS) entail sep
 
 As shown above, this process is usually iterative - at least to some degree - since analysis of screening results often reveals new information that can be used to design more informative or comprehensive screens.
 
-### [**3.2 Exploration phase: Setting up and running an *in silico* screen**](#setUpAndRunScreen)
+### Exploration phase: Setting up and running an *in silico* screen
 
 DIGS is a **project-based framework** in which investigations are centered around a **genome feature** of interest. Any genome feature can be investigated in principle, so long as it contains sufficient sequence conservation to be reliably detected in a similarity search.
 
@@ -32,7 +32,7 @@ Sequences that match to the query ('**hits**') can then be extracted and **class
 > 
 > Here, the genome features being investigated are a set of related genes. In **step (1)** a sequence from the reference library is selected and used as a 'probe' or 'query' in a BLAST-based search of a chosen target database. In **step (2)**, sequences identified in this search are extracted and classified via BLAST-based comparison to the reference library. These searches provide a way to effectively 'delve in' to genomic databanks and recover related sequences and as such, they provide a means to survey unmapped regions of the genomic 'landscape'.
 
-### **3.3 Analysis phase: Inspecting results and exporting data for comparative analysis**
+### Analysis phase: Inspecting results and exporting data for comparative analysis
 
 In DIGS, a similarity search-based screening pipeline is linked to a **relational database management system (RDBMS)**, and the outputs of screening are captured in a **project-specific relational database**.
 
