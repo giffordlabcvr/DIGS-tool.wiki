@@ -1,6 +1,4 @@
-## **3. Structure of a DIGS-based investigation**
-
-### 3.1 Overview
+## Structure of a DIGS-based investigation**
 
 Comparative studies using database-integrated genome screening (DIGS) entail separate 'exploration' and 'analysis' phases, with each of these phases being split into two component parts as follows:
 
