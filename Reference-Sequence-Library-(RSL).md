@@ -9,10 +9,6 @@ However, depending on the kind of investigation being performed, it may also con
 - Sequences that do not derive from the genome feature under investigation, but can provide useful information about the locus in which it occurs.
 - Sequences representing genome features that are not relevant to the investigation, but are sufficiently similar to them to generate 'false positive' matches.
 
-Screening entails selecting particular sequences from the reference library for use as '**probes**' in a BLAST search of a specific '**target database**'.
-
-Sequences that match to the query ('**hits**') can then be extracted and **classified**. A convenient way of rapidly classifying or 'genotyping' hits is via BLAST-based comparison to the reference library, as indicated in the illustration below.
-
 [[images/FASTA-format.png]]
 
 The DIGS tool uses a simple rule to capture data from the headers of FASTA-formatted reference (and probe) sequences; headers should be structured so as to define two hierarchical name elements; ‘name’ and ‘gene_name’, separated by an underscore. In the example shown above these are a virus name and a gene name. Other two-level hierarchical naming schemes (e.g. species & gene name, gene-subdomain name) can also be used, providing the same scheme is used consistently throughout the project. Reference sequences should be stored in a file, the path to which will be specified in the DIGS control file.
