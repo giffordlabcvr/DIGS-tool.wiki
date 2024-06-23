@@ -19,8 +19,8 @@
 
 ## Extra
 
-1. **[[Archive-and--Restore-DBs]]**
-2. **[[Usage-Examples]]**
+1. **[[Archive-and-Restore-DBs]]**
+2. **[[Usage Examples]]**
 3. **[[Extend-Project-DB-Schema]]**
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
