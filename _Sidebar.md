@@ -16,7 +16,8 @@
 
 1. **[[Running a Screen]]**
 2. **[[Merging]]**
-3. **[[Iteration]]**
+3. **[[Example SQL]]**
+4. **[[Iteration]]**
 
 ## Extra
 
@@ -26,7 +27,6 @@
 4. **[[FAQ]]**
 5. **[[NCBI-taxonomy-DB]]**
 6. **[[Disclaimer]]**
-7. **[[Example SQL]]**
 
 ## Development
 
