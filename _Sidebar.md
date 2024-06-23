@@ -2,6 +2,9 @@
 
 **[Home](http://giffordlabcvr.github.io/DIGS-tool/)**
 
+**[Introduction](#Introduction)**
+
+
 - [**Installation & Set-up**](#Setup)
   - [Software requirements](#installSoftware)
   - [Program-specific environment variables](#environmentVariables)
