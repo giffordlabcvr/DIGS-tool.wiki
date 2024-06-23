@@ -1,3 +1,6 @@
+DIGS project databases have a core schema consisting of five tables. Of these, only three core tables are relevant to the typical DIGS user, the remaining two (indicated in grey) are used internally by the DIGS tool and can be ignored under ordinary circumstances.
+
+
 ### `searches_performed` table
 
 Records the details of BLAST searches that have been performed in this DIGS project.
