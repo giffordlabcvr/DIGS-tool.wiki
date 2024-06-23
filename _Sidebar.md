@@ -7,7 +7,7 @@
 ## Overview
 
 1. **[[DIGS Concept]]**
-2. **[[Investigation-Structure]]**
+2. **[[Investigation Structure]]**
 3. **[[Exploration Phase]]**
 4. **[[Analysis Phase]]**
 
