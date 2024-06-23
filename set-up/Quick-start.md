@@ -1,18 +1,43 @@
-
-
-
-
-# DIGS Tool
-
-Welcome to the GitHub repository for the DIGS tool - a software framework for implementing database-integrated genome-screening (DIGS).
-
-## Overview
-
-DIGS is an approach for performing comparative genomic research in silico. It entails using sequence similarity search tools (e.g., BLAST) to recover sets of related nucleotide sequences from molecular sequence databases. These data are then further investigated using a relational database in combination with other analysis tools.
-
-
-
 ## Quick Start
+
+**Quick start**
+
+Steps involved in installing the DIGS tool and using it to perform DIGS:
+
+```
+  1. Install and configure DIGS 
+
+     - Download the DIGS tool
+     - Install PERL, BLAST, and MySQL
+     - Create a MySQL user for DIGS
+     - Set environment variables
+          - $DIGS_HOME
+          - $DIGS_GENOMES
+          - $DIGS_MYSQL_USER
+          - $DIGS_MYSQL_PASSWORD 
+    - Install Perl DBI.pm if not installed
+
+
+  2. Create reference sequence library and set up target sequence databases
+
+  3. Create control file for a DIGS project
+
+  4. Run the DIGS screen based on the control file
+
+  5. Interrogate the output of DIGS 
+
+  6. Update reference libraries and repeat steps 4+5 using updated information 
+
+```
+
+
+
+
+
+
+
+
+
 
 Follow these steps to install the DIGS tool and use it for genome screening:
 
