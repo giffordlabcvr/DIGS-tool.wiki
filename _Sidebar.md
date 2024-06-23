@@ -15,7 +15,8 @@
 ## Process
 
 1. **[[Running a Screen]]**
-2. **[[Iteration]]**
+2. **[[Merging]]**
+3. **[[Iteration]]**
 
 ## Extra
 
