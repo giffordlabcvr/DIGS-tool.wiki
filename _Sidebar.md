@@ -3,7 +3,8 @@
 1. **[Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 2. **[[Background]]**
 3. **[[Overview]]**
-4. **[[Getting Started]]**
+4. **[[Installation and Setup]]**
+5. **[[Getting Started]]**
 
 ## Components
 
