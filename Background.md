@@ -1,12 +1,8 @@
-Sequence similarity search tools, such as the Basic Local Alignment Search Tool (BLAST), are essential for biological sequence analysis. These tools detect regions of local similarity between molecular sequences and are invaluable for various purposes. They can be used to characterize a locus in detail, helping to identify the coordinates of specific sequence features at the protein or nucleic acid level (e.g., conserved protein motifs, oligonucleotide primer sites). 
+Molecular sequence data are highly information rich, and are now being generated much faster than they can be analysed. Consequently, the immense quantities of genome, transcriptome, and metagenome data accumulating in public databases contain multitudes of gene, pseudogene, transposon, virus, and non-coding element sequences that have not been yet been identified, or are only poorly described.
 
-The basic functions of BLAST can be expanded into comprehensive investigative strategies for comparative analysis of genes and genomes. This might involve using different combinations of probe sequences and target databases or integrating BLAST searches with other sequence analysis methods (e.g., phylogenetic or statistical analysis).
+Database-integrated genome screening (DIGS) is an approach for exploring the dark genome using sequence similarity search tools. In DIGS, the output of sequence similarity-based searches is captured in a relational database. This allows for the interrogation and manipulation of output data using structured query language (SQL). In addition, it provides all the benefits of a relational database management system (RDBMS) with respect to features such as data recoverability, multi-user support and network access. 
 
-Similarity searches enable researchers to selectively recover similar – thus potentially related – sequences from the vast quantity of sequences held within sequence databases. These searches they serve as a 'search engine' for retrieving similar sequences from databases, which may indicate evolutionary relationships. This function is particularly useful for comparative and evolutionary studies, especially given the rapid accumulation of sequence data.
 
-BLAST-based approaches are particularly useful for investigating genomic features that are poorly annotated in public databases, such as small RNAs, pseudogenes, transposable elements, highly duplicated gene families, and endogenous viral elements (EVEs). More broadly, BLAST searches can underpin heuristic in silico investigations, where the overall strategy is loosely defined and requires multiple iterations of trial and error, using new information from each iteration to refine the approach.
-
-While systematic BLAST screens of genome databases are crucial for many comparative genomics investigations, efficiently implementing these procedures and integrating them into bioinformatics workflows can be technically challenging.
 
 
 
