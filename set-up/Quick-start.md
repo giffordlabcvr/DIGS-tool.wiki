@@ -65,3 +65,15 @@ This should only take a few minutes. You can use the template example ('template
 
 Similarity search based screening is a computationally intensive procedure, and can take hours to days to complete. The DIGS output will show how far along the screen is in terms of queries executed, but bear in mind that the length of time each query takes will depend on the size of the target file and the scarcity/abundance of sequences matching the probe in the target file. 
 
+
+
+
+
+
+
+
+
+
+
+
+
