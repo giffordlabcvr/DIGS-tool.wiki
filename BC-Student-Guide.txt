@@ -1,0 +1,485 @@
+Background
+
+
+The screening tool is DIGS-tool, developed by Rob Gifford and his colleagues at the MRC-University of Glasgow Centre For Virus Research. The program combines local BLAST search tools, perl functions, and the MySQL database management system to allow the user to set up highly customized screens whose results can be queried in multiple ways. For example, whereas a typical BLAST search through the NCBI website allows one to screen a database or genome assembly with a probe sequence, DIGS-tool can use multiple probes to screen specific regions, such as a particular chromosome, and then compares the results to a reference library in order to classify the hits. The ability to screen on the Clavius server greatly expands our capacity to examine ERV diversity and distribution, as well as the dynamics of ERV expansions and their possible impacts on speciation events.
+
+The developers of DIGS-tool have published a guide to installation of the program on a local drive. However, there are potential snags at various steps that I have attempted to address here. I have provided detailed instructions for setting up the required directory structure, path and environment variables, and downloading genomic data. With DIGS-tool installed locally, the user can perform searches on a laptop. However, genomic data can overwhelm the hard-drive capacity of a laptop. For example, the ~6.4 billion base pairs of the diploid human genome takes up ~1.5 GB of memory--a sizable chunk of a typical 4 GB hard-drive. This limitation can be overcome by performing screens on a server, where screens can be scaled up and automated. I have worked with the administrator of the Clavius server, Tony Schreiner, to set up DIGS on Clavius. I provide instructions for setting up the required directory structure and path and environment variables for screening via the server.
+
+Included are walk-throughs of sample screens in both environments.
+
+
+
+
+
+
+
+How DIGS-tool works
+
+As a simple example, let's say we want to screen human chromosome 2 for ERVs of all types known to exist in the human genome. We would download the sequence for the chromosome and place it in a particular directory, in fasta format, to serve as the target of the screen. We would then decide which sequences we want to use as probes – perhaps the RT region from a representative gammaretrovirus and betaretrovirus, to start. We would also set up a reference library, which should contain ERV RT sequences representing all known families of human ERVs. The hits that DIGS finds will then be compared with the reference sequences in order to classify them. The results will be stored as tables in a mysql database.
+
+The DIGS program must be given information on the identities and locations of the target, probe, and reference sequences, as well as the username and password for the mysql server, the name of the mysql database in which to place the results of the screen, and a few parameters for the blast search. All of this information is placed in a short text file known as the control file.
+
+The command to run the DIGS program requires the user to specify the control file. In the first step of a screen, DIGS finds the target files and formats the target genome sequence to make it more manageable for the screen. The second step is the screen itself, in which DIGS uses the specified probe set to screen the formatted target sequence, and compares the hits with the reference set. The results of this step are placed in tables in a mysql database that the user can examine and query afterwards. 
+
+
+Installation of DIGS-tool on a mac operating system
+
+This guide is based on installation on mac OS 10.13.6, High Sierra. If you can get DIGS-tool installed and working on a mac, then installation and use of DIGS-tool on a server requires only a few adjustments. In both environments, installation and interaction with DIGS-tool is done within a UNIX environment. However, not more than a basic familiarity with commands for making directories and navigating between them is required. 
+
+
+Preparation: 
+
+1) Folders: Open up the “terminal” application (applications/utilities) to start a command line session.
+Set up two directories: one for the DIGS program files, and one for the Genome files that DIGS-tool will screen. The examples in this document assume you have created each directory within your home directory, using the following commands:
+
+cd ~
+mkdir DIGS
+mkdir Genomes
+
+The tilde sign, ~, is shorthand for /User/your_user_name/, which is your home directory.
+
+Check to see which perl version you have, and where it is located (keep a note):
+
+which perl
+perl -v
+
+2) Developer tools: Check to see if you have mac developer tools installed already (which you need for DIGS installation and many other tasks):
+
+xcode-select -p
+
+If they are installed, you'll see something like: /Library/Developer/CommandLineTools
+
+If you see nothing, install them:
+	
+xcode-select --install
+
+3) Shell environment: You need in your home directory a simple file to store various settings that you use during a typical session at the terminal. Sometimes a file named .bash_profile already exists, but newer macs often lack this file, and typically a user will create a file called simply ‘.profile’ for this purpose. The dot indicates that it is a “hidden” file. For example, the command that lists the contents of a directory, ‘ls’, will not display hidden files unless you add the ‘-a’ flag. Imagine that every time you leave your physical desk, your stapler, pens, calendar, lamp, etc are all swept away into some box and put in a closet. You can think of .profile as containing the instructions for how to set up your desk every time you start a new work session—where to find the stapler, and where to place it, for example. The .profile file contains your “environment variables”. 
+
+Use the cd command to navigate to your home directory (cd ~), and then look at the contents, including the hidden files:
+
+ls -a 
+
+Whether .profile exists or not, open it up for editing by typing:
+
+nano .profile
+
+(If it didn’t exist already, this command creates a new file with that name). Now you can place instructions about your environment in the file. The first instruction you’ll add is where to look for various commands and programs, including mysql:
+
+export PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin:$PATH"
+
+Since mysql is not yet installed, place a hash sign (#) in front of that line for now (the hash tells the shell program to ignore that line), so that you do not get an error message telling you that the file does not exist.
+
+You'll also need to set some variables that will tell DIGS-tool where to find the directories that contain the genome to be screened, and the sequences for the probes and reference library. If you created (above) a DIGS directory and a Genomes directory within your home directory, you'll use the following commands and paths, which you should place in your .profile file:
+
+export PATH="${PATH}:~/DIGS/" 
+export DIGS_HOME=~/DIGS/            
+export PATH="${PATH}:~/Genomes/" 
+export DIGS_GENOMES=~/Genomes/
+
+To tell the system to use these variables, type:
+
+source .profile
+
+Whenever you open a new terminal session or make changes to .profile, you'll need to tell the shell to "source" your .profile file in order to use DIGS-tool. If you are not in your home directory, just type: source ~/.profile
+
+4) Homebrew: Homebrew is a “package manager" that can be used to install all kinds of useful programs. It automatically sets many of the path and environment variables required for a program, and places program files in the correct directories. Install Homebrew by entering at the prompt:
+
+ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+After installation, run this command:
+
+	brew doctor
+
+The “doctor” might give some recommendations, such as changing the order of paths to directories containing programs. It's useful to take a screenshot of the recommendations for later, in case you run into snags.
+
+
+
+Installation of blast and mysql
+
+Now use Homebrew to install blast:
+
+	brew install blast
+
+Next, install mysql:
+
+	brew install mysql
+Open up your .profile file and remove the # from the line giving the path to the mysql files:
+nano ~/.profile	(delete the #) control-x, then type 'y' when prompted, and enter to save
+Remember to activate the file by typing:
+source ~/.profile
+Now you'll set a password for the user 'root' by running the following command and responding to the prompts. It is recommended that you choose to allow remote access, and do not remove the test database.
+mysql_secure_installation
+Mysql includes both a "server" for the database, and a "client" for interacting with the database. Start the mysql server:
+mysql.server start
+Test that the client works by typing:
+
+mysql -u root -p
+
+Create a test database by typing at the mysql prompt [It is possible that creating a "test" database will be necessary for the DBD and DBI installations to work]:
+
+CREATE database test; [Note: mysql commands always end with a semicolon, except the ‘exit’ command]
+
+To check that it worked, type: SHOW databases; You should see a database named 'test', among others. Then type:   exit
+
+
+Installation of DBI and DBD::mysql
+
+DIGS-tool is written in perl, and in order for the program to interact with mysql, a couple of extra components need to be installed: DBI  and DBD::mysql, in that order.
+
+Back at the terminal prompt, enter:
+
+sudo -H cpan DBI::DBD DBD::mysql
+(If this does not work for you, try sudo cpan DBD::mysql DBI)
+
+Now look at the contents of a folder in your home directory called '.cpan/build/':
+
+ls ~/.cpan/build/
+	
+Hopefully you'll see a DBD and a DBI folder that look something like this (yours will have different numbers and letters)
+DBD-mysql-4.046-znvxdv/	DBI-1.641-lL9fy4/
+ 
+Navigate to the DBD-mysql... directory (remember, yours will have different letters at the end):
+cd DBD-mysql-4.046-znvxdv/
+then type:
+
+perl Makefile.PL 	
+
+###"--testuser='your_mysql_username' --testpassword='YOUR_PASSWORD'" may not be necessary, but using ExtUtils-MakeMaker might###
+
+Now you'll use some of those developer tools you installed to configure the DBD module. Enter each of the next three commands separately:
+
+make 
+make test 
+sudo make install
+
+Now you'll want to add a couple more variables to your ~/.profile file. Open it in the "nano" editor and add the variables for the mysql user and password: 
+
+nano ~/.profile
+
+and add these two lines, keeping 'root' as user, but indicating your own password:
+
+export DIGS_MYSQL_USER=root
+export DIGS_MYSQL_PASSWORD=yourpassword
+
+Remember to save and then source.
+
+
+Downloading and testing DIGS-tool
+
+Now go to the Github page for DIGS-tool (https://github.com/giffordlabcvr/DIGS-tool), click on the green "clone or download" button, and choose the ZIP file (the file is named digs-tool.master.zip). In Finder (the smiling two-toned square-faced icon, probably at the bottom left of your screen), move the zip file from the Downloads folder to the new DIGS folder. It may have automatically unzipped upon downloading. If not, you can either double-click the file to unzip it, or go to ~/DIGS/digs-tool.master.zip and type: 
+
+gunzip digs-tool.master.zip 
+
+In either case, just make sure that the collection of files that includes “digs_tool.pl” is contained directly within your “DIGS” directory and not in the “digs-tool-master” folder. Test that the program is executable by entering (from within the DIGS directory that contains the file):
+
+./digs_tool.pl -h
+
+This should open up the "help" screen for DIGS-tool.
+
+Explore the DIGS directories.  In addition to the perl file that executes the program, digs_tool.pl, you'll see README.md, and three directories, “example/”, “modules/”, and “test/”. The first thing we'll do is run a test. In the “example/” folder there is a file, "example_run.ctl". This file gives DIGS instructions for individual screens: which mysql database to create, which probes and references to use, and the location of the genome sequence to screen, for example.  Open the file with the command "less", which allows you to look at the contents without changing them:
+
+less ~/DIGS/example/example_run.ctl
+
+You will need to customize the file by adding a mysql user and password, and check that the paths to the probes (query), references, and target sequence (the genome to be screened) are correct. Look at the path to the query sequences:
+
+./example/libraries/erv_rt_probes.faa 
+
+The '.' represents the current directory, which in this case is assumed to be the directory in which the digs_tool.pl resides, ~/DIGS/.  To see if the file "erv_rt_probes.faa" exists where the control file says it does:
+
+cd ~/DIGS/example/libraries/
+ls	You should see erv_rt_probes.faa listed, as well as erv_rt_references.faa.
+
+The target genome: Remember that in your .profile you told DIGS to look for target sequences in the directory, Genomes, that you made. DIGS requires that the target genome sequences be found several levels down within the Genomes directory, with intermediate directories that indicate the class, species, and source of the genomic sequence. The genome to be screened in the example file is found in the "target/" directory. If you keep navigating down from that directory using 'ls' then 'cd' commands, you'll find the directory structure is "Mammalia/Homo_sapiens/assembly/hg19/chrY.fa", which does not match the path given in the example_run.ctl file ("Mammalia/Homo_sapiens/complete/goldenpath_hg19/chrY.fa").  Since you need to move the file into your Genomes directory anyway, you may as well create the path that is in the control file so that you do not have to change it. 
+
+So go to your ~/Genomes directory and use the mkdir command to add “Homo_sapiens”, then cd into Homo_sapiens and mkdir “complete”; cd into complete and mkdir “goldenpath_hg19”. Then move chrY.fa from its current location into your goldenpath_hg19 folder. I suggest first navigating back to the directory that contains chrY.fa, and from there:
+
+mv chrY.fa ~/Genomes/Mammalia/Homo_sapiens/complete/goldenpath_hg19/ 
+
+A benefit of doing it this way is that you can use tab-complete as you type the path, which will verify that you set up the directories properly. Before doing each screen, it's a good habit to go to the directory that contains the genome sequence (here, chrY.fa), and type "pwd" to see the path. Then make sure that the path matches what you specify in the control file.  For example, if we go to the new directory that now contains chrY.fa and type "pwd", we get:
+
+/Users/jhenzy/Genomes/Mammalia/Homo_sapiens/complete/goldenpath_hg19
+
+ Remember that "/Users/jhenzy" -- my home directory -- is shortened to "~/", and we told DIGS to look for the target within the ~/Genomes directory.  Therefore DIGS goes to ~/Genomes, and from there follows the path given in the control file:
+
+Mammalia/Homo_sapiens/complete/goldenpath_hg19
+
+Got it? :o)
+
+
+The control file: Before we run the test, we also have to edit the control file to include our user and password info for mysql:
+
+nano ~/DIGS/example/example_run.ctl
+
+Under the line that contain "mysql_server...", add:
+
+mysql_username=root;
+mysql_password=    ; (put your password there)
+
+Notice that the mysql database name is “example_db”. Each time we do a screen, we’ll change the name of the database, but for the example screen, just leave this as it is. Hit control-x, the 'y' to save. 
+
+Formatting the target sequence for screening: Now let's run a test. First, cd into ~/DIGS. The first step of the program formats the genome sequence so that it can be screened. If it works, this step results in a collection of files with different extensions such as .nin, .nog, and .nsd among others. The command to execute the digs_tool.pl program includes a menu step (-m=1, 2, 3, or 4), and specifies an input (-i), which is the control file. So, for the first step, enter:
+
+./digs_tool.pl -m=1 -i=example/example_run.ctl
+
+You'll be prompted a few times. Choose 'y' for yes . . .
+
+After DIGS is finished, navigate to the directory that has chrY.fa, and you'll see several additional files, which represent the formatted sequence.
+
+ls ~/Genomes/Mammalia/Homo_sapiens/complete/goldenpath_hg19/
+
+chrY.fa  chrY.fa.nhr  chrY.fa.nin  chrY.fa.nog  chrY.fa.nsd  chrY.fa.nsi  chrY.fa.nsq
+
+Run a screen: Step 2 performs the screen. Again, be sure to run the command from the DIGS directory, changing the menu step to 2:
+
+./digs_tool.pl -m=2 -i=example/example_run.ctl
+
+Interact with the mysql database: When the screen finishes, open up a second terminal screen and start a mysql session by entering:
+
+mysql -u root -p (you'll then be prompted for your mysql password)
+
+(If this command does not work, it may be because your mysql server has not started. Use the command, mysql.server start; also, be sure you have sourced your .profile file.)
+
+At the mysql prompt, enter this command:
+
+SHOW databases; (remember, all mysql commands end with a semicolon)
+
+In the list of databases you should see "example_db", which was specified in the example control file. Mysql created this database when it ran the screen. Tell mysql to switch to this database:
+
+USE example_db;
+
+Then type:
+
+SHOW tables;
+
+You'll see four tables that DIGS created. The sequences that resulted from the screen are in the table, 'digs_results'. 
+To see all the information in the table, use this command:
+
+SELECT * FROM digs_results;
+
+You'll see along the top rows the types of information given, such as assigned_name, sequence_length, extract_start, etc. Let's look at a table showing the assigned name, sequence length, e-value exponent, and %identity of the hits:
+
+SELECT assigned_name, sequence_length, evalue_exp, identity FROM digs_results ORDER BY identity;
+
+You could look at the positions of the hits on the chromosome with:
+
+SELECT assigned_name, extract_start, extract_end FROM digs_results ORDER BY extract_start;
+
+Note that you can use tab-complete within mysql, which helps to avoid typos and other errors. For more commands, see this cheatsheet.
+
+
+Installation and use of DIGS-tool on the Clavius server
+
+Connecting: In order to work on the server, you need an account, which you can set up with Tony Schreiner (Sr. Unix System Administrator), Higgins Hall 412. Once you have your username and temporary password, you can log onto the system from a campus computer by entering at the terminal:
+
+ssh username@clavius.bc.edu
+
+
+
+From off campus you'll need to supply the port:
+
+ssh -p 22022 username@clavius.bc.edu
+
+Setting up: When you log on, you’ll be in your home directory on the server (which is different from the home directory on your computer). You’ll need to set up your files like you did on your computer. Most of the commands you used at your own terminal will also work at the server's terminal. For example, you can create and edit files with 'nano'.
+
+Start by creating in your home directory a DIGS directory and a Genomes directory. A blast program and mysql are already installed on the server, but you need to include info on how to interact with these programs in a .profile file. The information you need in your server .profile is shown in the appendix (see ...). Note that the mysql database on clavius requires use of the username "digs" and the password "digs-tool". 
+
+Moving DIGS-tool from your computer to the server: Clavius has an early version of DIGS-tool as a module, but it's easier just to download it from github and unzip it in your DIGS directory, similar to how you did it on your mac. The difference is that after you download the digs zip file to your mac, you'll need to copy the zip file to the server. It's easiest to do this with two terminal windows open – one for your mac session, and the other for the server session. Use the command 'scp' to copy files from your mac to the server. 
+
+
+
+For example, to copy the digs-tool-master.zip file from your mac to the DIGS directory on the server, go to your mac terminal, navigate to the Downloads folder, and enter:
+
+scp digs-tool-master.zip username@clavius.bc.edu:~/DIGS/
+
+You'll be asked for your clavius password, after which the file will transfer (Note: If you are working from off campus, you need to connect to BC via VPN in order to transfer files). Then you can use the 'gunzip' command to unzip the file. 
+
+If the file was automatically unzipped after you downloaded it from github, you’ll need to copy the digs-tool-master folder and all of its contents to the server, using the ‘-r’ flag (for “recursive”). To accomplish this task, enter:
+
+scp -r digs-tool-master/ username@clavius.bc.edu:~/DIGS/
+
+Make sure that the file "digs_tool.pl" is in your DIGS/ directory, and remember to 'source' your .profile file. Now, see if you get the DIGS help screen when you enter:
+
+./digs_tool.pl -h
+
+
+Control file on the server: Your control file for DIGS sessions on the server will be a little different from the control file you use for the mac. First of all, the database name has to start with "digs_". The mysql_username has to be "digs" and the password, "digs-tool". Other than that, everything is the same. Remember to be sure you have supplied the correct paths to the probes, references, and target genome (See Appendix).
+
+Perform a screen just as you do on the mac. When you check the results in the mysql database, remember to use the username and password for that database, and not your local version.
+
+
+
+
+How to download genome sequences
+
+Now that you’ve successfully screened chromosome Y for ERVs, you can try the screen using a different chromosome. Remember to make a new control file with a new name, changing the name of the database and the target path. 
+
+There are numerous sites with genomic data, but for ease of use a good place to start is the UC Santa Cruz site:
+
+hgdownload.cse.ucsc.edu
+
+
+Let’s download just one chromosome from the human hg38 build. The information page tells us that the sequence for each chromosome is in compressed files labeled “chr*.fa.gz” (where ‘*’ is a wildcard, standing in for any character). I’ll use a command called ‘rsync’ to download the zipped file for chromosome 7 into the directory from which I issue the command (represented by a dot, ‘.’). This can be performed on the mac or on Clavius:
+
+rsync -aP rsync://hgdownload.cse.ucsc.edu/goldenPath/hg38/chromosomes/chr7.fa.gz .
+
+Then I’ll unzip the file:
+
+gunzip chr7.fa.gz
+
+Use the list command ‘ls’ to see that the directory now contains an unzipped file, ‘chr7.fa’.
+
+Another test screen: Now we can create a control file to guide a screen of chromosome 7. Using the nano editor, we’ll change the name of the mysql database (‘chr7LTR_db’, or ‘digs_chr7LTR_db’ if digging on Clavius), the path to the target sequence (‘Mammalia/Homo_sapiens/complete/goldenpath_hg38/chr7.fa’), and the name of the ctl file (‘ltr_chr7.ctl’). If you’ve been performing the examples given above, your “Genomes” directory currently contains this this path:
+
+Mammalia/Homo_sapiens/complete/goldenpath_hg19
+
+So now you’ll want to go to the “complete” directory and make within it a directory called “goldenpath_38”, since chr7 was downloaded from a later build of the human genome assembly.  
+
+Now go back to the directory with “chr7.fa” in it, and move it to the new directory. Remember to use tab-complete as you type in the path to make sure you created it correctly:
+
+mv chr7.fa ~/Genomes/Mammalia/Homo_sapiens/complete/goldenpath_hg38/
+
+Run the first step of digs_tool.pl to format the database (remember to issue the command from with DIGS/): 
+
+./digs_tool.pl -m=1 -i=./ctl/ltr_chr7.ctl
+
+Check the bottom level of the Genomes directory to make sure there are now a bunch of additional chr7 files with different extensions.
+
+Now we can run the screening step:
+
+./digs_tool.pl -m=2 -i=./ctl/ltr_chr7.ctl
+
+When the screen is finished, open a mysql session and follow the steps you took for the example screen. Did it work?
+
+Trying your own screen
+
+You can set up your own screen, using your own sequences-of-interest. The probe(s) will be used as the query sequence in a blast search, and the resulting hits will be compared to the sequences of the reference library you supply. 
+
+If you take a look at the fasta-formatted sequences in the example probes and reference sequence files, you'll see that the names of the sequences have two parts separated by an underscore (_). DIGS requires that the sequences be named consistently, with the first part containing one type of useful information, and the second part another type. For example, the first part could be the species, and the second could be the gene name, as in ">Canis_TLR4" and ">Felis_TLR4". In the example files, the first part is the name of a retrovirus, and the second part is the gene name.
+
+
+
+
+
+
+
+APPENDIX
+
+***********************************************************************(
+Setting up the .profile file for use of DIGS-tool on your mac
+***********************************************************************
+export PATH="/usr/local/bin:$PATH" 	
+
+export PATH=/Users/jhenzy/ncbi-blast-2.2.24+/bin:${PATH}
+
+export PATH="/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/mysql/bin:$PATH"
+
+export PATH="${PATH}:~/DIGS/" 		#specifies where the DIGS files live
+export DIGS_HOME=~/DIGS/          
+
+export PATH="${PATH}:~/Genomes/"  	#specifies location of genome sequences
+export DIGS_GENOMES=~/Genomes/	
+
+export DIGS_MYSQL_USER=root			#allows DIGS access to mysql database
+export DIGS_MYSQL_PASSWORD=peanut
+***********************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***********************************************************************
+CONTROL FILE FOR USE ON MAC
+***********************************************************************
+Begin SCREENDB;
+        db_name=chr7LTR_db;
+        mysql_server=localhost;
+        mysql_username=root;
+        mysql_password=yourpassword;
+ENDBLOCK;
+
+BEGIN SCREENSETS;
+        output_path=./example/tmp_jh/;
+        query_na_fasta=./libraries/LTR_probes.faa;
+        reference_na_fasta=./libraries/LTR_references.faa;
+        seq_length_minimum=60;
+        bitscore_min_blastn=40;
+        defragment_range=100;
+ENDBLOCK;
+
+BEGIN TARGETS;
+        Mammalia/H_s/Complete/goldenpath_hg38/chr7.fa
+ENDBLOCK;
+***********************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***********************************************************************(
+Setting up the .profile file for use of DIGS-tool on the Clavius server
+***********************************************************************
+module load ncbi-blast+				#loads blast module for DIGS session
+
+export PATH="${PATH}:~/DIGS/"
+export DIGS_HOME=~/DIGS/
+
+export PATH="${PATH}:~/Genomes/"
+export DIGS_GENOMES=~/Genomes/
+
+
+export DIGS_MYSQL_USER=digs			#allows access to server's mysql
+export DIGS_MYSQL_PASSWORD=digs-tool
+***********************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
