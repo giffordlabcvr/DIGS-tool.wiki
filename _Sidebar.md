@@ -11,7 +11,7 @@
 3. **[[Exploration Phase]]**
 4. **[[Analysis Phase]]**
 
-## Components
+## Input Components
 
 1. **[[Target Database (tDB)]]**
 2. **[[Reference Sequence Library (RSL)]]**
