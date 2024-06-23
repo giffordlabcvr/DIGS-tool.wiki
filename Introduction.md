@@ -18,7 +18,16 @@ While systematic BLAST screens of genome databases are crucial for many comparat
 
 Similarity searches enable researchers to selectively recover similar – thus potentially related – sequences from the vast quantity of sequences held within sequence databases. In database-integrated genome-screening (DIGS), the output of similarity search-based genome 'screens' is captured in a relational database. This facilitates the implementation of automated screens that can be performed on a large scale, and allows for the interrogation and manipulation of output data using structured query language (SQL).
 
-The Database-Integrated Genome-Screening (DIGS) tool aims to provide a robust and extensible framework for systematic, BLAST-based in silico screens of molecular sequence databases and for interrogating the resulting data. The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)) to perform sequence similarity searches. BLAST takes a nucleotide or polypeptide sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
+The Database-Integrated Genome-Screening (DIGS) tool aims to provide a robust and extensible framework for systematic, BLAST-based in silico screens of molecular sequence databases and for interrogating the resulting data. The DIGS tool uses the *basic local alignment search tool* ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)) to perform sequence similarity searches. 
+
+
+## Features
+
+- **Sequence Similarity Search**: Integrate tools like BLAST to find related nucleotide sequences.
+- **Relational Database Integration**: Store and manage large sets of sequence data efficiently.
+- **Data Analysis**: Utilize a range of tools to analyze and visualize genomic data.
+- **Comparative Genomics**: Perform in-depth comparative studies across different genomes.
+
 
 [[images/DIGS-screen.png]]
 
