@@ -1,10 +1,3 @@
-## Features
-
-- **Sequence Similarity Search**: Integrate tools like BLAST to find related nucleotide sequences.
-- **Relational Database Integration**: Store and manage large sets of sequence data efficiently.
-- **Data Analysis**: Utilize a range of tools to analyze and visualize genomic data.
-- **Comparative Genomics**: Perform in-depth comparative studies across different genomes.
-
 
 **Using sequence similarity searches and strategically chosen reference datasets to explore genomic 'dark matter'**
 
