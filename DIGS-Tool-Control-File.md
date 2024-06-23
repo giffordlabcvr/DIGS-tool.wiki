@@ -39,7 +39,8 @@ The SCREENSETS block sets paths and parameters for BLAST-based screening:
 - Paths to probe and reference libraries.
 - Thresholds for BLAST significance.
 
-For a complete description of all possible parameters, refer to the DIGS tool wiki.
+BLAST takes a nucleotide or polypeptide sequence as query input and efficiently searches target databases for similar sequences. Results are reported in the form of a ranked list of ‘hits’, each associated with a statistical significance. 
+
 
 #### TARGETS Block
 
