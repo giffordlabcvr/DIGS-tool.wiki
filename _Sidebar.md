@@ -7,14 +7,16 @@
 ## Components
 
 1. **[[Project-Database]]**
-3. **[[Target-Database-(tDB)]]**
-4. **[[Reference-Sequence-Library-(RSL)]]**
-5. **[[Selecting-Probes]]**
-6. **[[DIGS-Tool-Control-File]]**
+2. **[[Target-Database-(tDB)]]**
+3. **[[Reference-Sequence-Library-(RSL)]]**
+4. **[[Selecting-Probes]]**
+5. **[[DIGS-Tool-Control-File]]**
 
 ## Process
 
-**[[Running-a-Screen]]**
+1. **[[Running-a-Screen]]**
+
+## Extra
 
 
 
