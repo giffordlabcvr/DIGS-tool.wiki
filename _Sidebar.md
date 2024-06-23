@@ -7,7 +7,7 @@
 
 ## Overview
 
-1. **[[Database-Integrated Genome Screening]]**
+1. **[[Database‐Integrated-Genome-Screening]]**
 2. **[[Investigation-Structure]]**
 3. **[[Exploration Phase]]**
 4. **[[Analysis Phase]]**
