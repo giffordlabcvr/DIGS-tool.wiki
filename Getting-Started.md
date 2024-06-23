@@ -4,7 +4,7 @@
 
 The latest version of the DIGS tool can be obtained as a zip archived from the main [DIGS-tool project page](http://giffordlabcvr.github.io/DIGS-tool/).
 
-### Requirements
+### Additional Software
 
 The DIGS tool requires [PERL](https://www.perl.org/), the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system (RDBMS). 
 
