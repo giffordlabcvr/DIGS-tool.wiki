@@ -1,5 +1,3 @@
-## Overview of the screening process
-
 ### Input Data Components
 
 1. **Target Database (TDb):** A collection of whole genome sequence or transcriptome assemblies serving as the target for similarity searches.
