@@ -4,7 +4,7 @@ The DIGS tool requires [PERL](https://www.perl.org/), the basic local alignment 
 
 The tool can be installed on any system that runs these programs, but some details may vary across platforms.
 
-Installing the DIGS tool on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [‘Terminal’](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [‘SequelAce’](https://sequel-ace.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
+Installing the DIGS tool on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [Terminal](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [SequelAce](https://sequel-ace.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
 
 An ideal computing environment for installing the DIGS tool is a shared LINUX server that has BLAST, PERL and MySQL installed. Some consideration should be given to disk space and processing capacity in relation to the size of the intended screen (i.e. in terms of the anticipated number of BLAST searches and the size of the target sequence databases).
 
