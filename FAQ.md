@@ -10,3 +10,6 @@ DIGS has also been used to investigate the evolutionary history of vertebrate ge
 
 The DIGS tool is designed for use with assembled sequence data (i.e. not short read data).
 
+## Can the DIGS tool be installed on Windows computers?
+
+So far, we are not aware of DIGS being successfully installed on Windows PCs. However, since Windows (10 and above) has a LINUX/UNIX subsystem implementation on these platforms may be possible.
