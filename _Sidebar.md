@@ -26,8 +26,8 @@
 1. **[[Running a Screen]]**
 2. **[[Project Database]]**
 3. **[[Database Querying]]**
-4. **[[Extend Project DB Schema]]**
-5. **[[Reclassify Results]]**
+4. **[[Extending the Project DB Schema]]**
+5. **[[Reclassifying Results]]**
 6. **[[Merging Contiguous Hits]]**
 
 ## Reference
