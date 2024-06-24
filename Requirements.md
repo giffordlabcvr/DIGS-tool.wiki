@@ -1,16 +1,14 @@
-## Requirements
-
 The DIGS tool requires [PERL](https://www.perl.org/), the basic local alignment search tool ([BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastHome)), and the [MySQL](http://www.mysql.com/) relational database management system (RDBMS). 
 
 The tool can be installed on any system that runs these programs, but some details may vary across platforms.
 
-Installing the DIGS tool on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [‘Terminal’](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [‘SequelPro’](http://sequelpro.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
+Installing the DIGS tool on a networked server will allow remote access to DIGS databases via an SSH shell and/or MySQL GUI client. On Macintosh systems, for example, the [Terminal](https://en.wikipedia.org/wiki/Terminal_%28OS_X%29) and [SequelAce](https://sequel-ace.com/) applications can be used to interact remotely with the DIGS tool and it's associated screening databases. 
 
 An ideal computing environment for installing the DIGS tool is a shared LINUX server that has BLAST, PERL and MySQL installed. Some consideration should be given to disk space and processing capacity in relation to the size of the intended screen (i.e. in terms of the anticipated number of BLAST searches and the size of the target sequence databases).
 
 ### Perl
 
-Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](http://dbi.Perl.org/) (database interface) module installed. Installing the DBI module is usually straightforward. However, there are some well recognized issues using this Perl module on Macintosh computers. This guide includes [instructions](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installing-DIGS-on-your-mac) for resolving these issues should they arise.
+Perl is a high-level, general-purpose, interpreted programming language. The DIGS tool requires Perl with the [DBI](http://dbi.Perl.org/) (database interface) module installed. Installing the DBI module is usually straightforward. However, there are some well recognized issues using this Perl module on Macintosh computers. This wiki includes a [guide](https://github.com/giffordlabcvr/DIGS-tool/wiki/Installation-Guide-for-OS-X) for resolving these issues should they arise.
 
 ### BLAST
 
@@ -29,37 +27,3 @@ Information regarding the installation of MySQL on LINUX can be found [here](htt
 ### MySQL GUI client
 
 A MySQL client with a graphical user interface (GUI) - e.g. [Sequel Ace](https://sequel-ace.com/) - is a useful tool for interacting with screening databases. 
-
-
-## Breakdown of Installation Steps:
-
-### Step 1: Install and Configure DIGS
-
-1. **[Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool**
-
-
-2. **Install required software**:
-
-    - [PERL](https://www.perl.org/)
-    - [BLAST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
-    - [MySQL](https://dev.mysql.com/downloads/mysql/)
-
-3. **Set environment variables**:
-
-   ```
-   export DIGS_HOME=/path/to/digs
-   export DIGS_GENOMES=/path/to/genomes
-   ```
-4. **Install Perl DBI.pm module** (if not already installed):
-
-   ```
-   cpan install DBI
-   ```
-
-5. **Create a MySQL user for DIGS:**:
-
-   ```
-   CREATE USER 'digs_user'@'localhost' IDENTIFIED BY 'password';
-   GRANT ALL PRIVILEGES ON *.* TO 'digs_user'@'localhost';
-   ```
-

@@ -2,7 +2,10 @@
 
 1. **[Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 2. **[[Background]]**
-3. **[[Installation and Setup]]**
+3. **[[Requirements]]**
+4. **[[Installation]]**
+5. **[[Screen Setup]]**
+6. **[[Timeframe]]**
 
 ## Overview
 
@@ -25,18 +28,18 @@
 3. **[[Merging Contiguous Hits]]**
 4. **[[Database Querying]]**
 5. **[[Extend Project DB Schema]]**
-6. **[[Re‐Classify-Results]]**
+6. **[[Reclassify Results]]**
 
 ## Reference
 
 1. **[[Example SQL]]**
-2. **[[Archive and Restore DBs]]**
+2. **[[Archive & Restore Project DBs]]**
 
 ## Further Information
 
 1. **[[FAQ]]**
 2. **[[NCBI taxonomy DB]]**
-3. **[[Mac-Installation]]**
+3. **[[Installation-Guide-for-OS-X]]**
 
 ## Source Code
 
