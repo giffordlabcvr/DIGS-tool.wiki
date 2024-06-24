@@ -25,10 +25,10 @@
 
 1. **[[Running a Screen]]**
 2. **[[Project Database]]**
-3. **[[Merging Contiguous Hits]]**
-4. **[[Database Querying]]**
-5. **[[Extend Project DB Schema]]**
-6. **[[Reclassify Results]]**
+3. **[[Database Querying]]**
+4. **[[Extend Project DB Schema]]**
+5. **[[Reclassify Results]]**
+6. **[[Merging Contiguous Hits]]**
 
 ## Reference
 
