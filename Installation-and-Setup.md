@@ -1,5 +1,3 @@
-## Breakdown of Installation Steps:
-
 ### Step 1: Install and Configure DIGS
 
 1. **[Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool**
