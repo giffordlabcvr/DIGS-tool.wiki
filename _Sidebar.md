@@ -4,7 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
-5. **[[Timeframe for Setup & Screening]]**
+5. **[[Timeframe]]**
 
 ## Overview
 
