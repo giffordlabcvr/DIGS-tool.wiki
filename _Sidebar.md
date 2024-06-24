@@ -37,7 +37,7 @@
 
 1. **[[FAQ]]**
 2. **[[NCBI taxonomy DB]]**
-3. **[[Mac-Installation]]**
+3. **[[Installation-Guide-for-OS-X]]**
 
 ## Source Code
 
