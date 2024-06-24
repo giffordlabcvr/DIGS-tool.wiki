@@ -3,6 +3,7 @@
 1. **[Home](https://github.com/giffordlabcvr/DIGS-tool/wiki)**
 2. **[[Background]]**
 3. **[[Installation and Setup]]**
+4. **[[Timeframe-for-Setup-&-Screening]]**
 
 ## Overview
 
