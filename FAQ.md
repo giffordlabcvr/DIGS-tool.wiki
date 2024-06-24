@@ -12,4 +12,4 @@ The DIGS tool is designed for use with assembled sequence data (i.e. not short r
 
 ## Can the DIGS tool be installed on Windows computers?
 
-So far, we are not aware of DIGS being successfully installed on Windows PCs. However, since Windows (10 and above) has a LINUX/UNIX subsystem implementation on these platforms may be possible.
+The DIGS tool was developed for use with LINUX/UNIX systems. So far, we are not aware of DIGS being successfully installed on Windows PCs. However, since Windows (10 and above) has a LINUX/UNIX subsystem, implementation on these platforms may be possible.
