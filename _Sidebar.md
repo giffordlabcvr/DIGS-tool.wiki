@@ -28,7 +28,7 @@
 3. **[[Merging Contiguous Hits]]**
 4. **[[Database Querying]]**
 5. **[[Extend Project DB Schema]]**
-6. **[[Re‐Classify-Results]]**
+6. **[[Reclassify Results]]**
 
 ## Reference
 
