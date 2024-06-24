@@ -1,4 +1,4 @@
-## Installation Steps
+## Steps
 
 1. **[Download](https://github.com/giffordlabcvr/DIGS-tool/zipball/master) the DIGS tool**
 
