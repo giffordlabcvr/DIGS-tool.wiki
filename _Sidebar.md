@@ -31,7 +31,7 @@
 ## Reference
 
 1. **[[Example SQL]]**
-2. **[[Archive and Restore DBs]]**
+2. **[[Archive & Restore Project DBs]]**
 
 ## Further Information
 
