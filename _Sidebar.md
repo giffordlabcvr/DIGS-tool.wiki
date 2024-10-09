@@ -4,8 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
-5. **[[Screen Setup]]**
-6. **[[Timeframe]]**
+5. **[[Getting Started]]**
 
 ## Overview
 
